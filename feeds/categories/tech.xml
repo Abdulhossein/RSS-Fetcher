@@ -7,36 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 11 Nov 2026 12:35:42 +0000</lastBuildDate>
-    <item>
-      <title>你们公司有 35 岁以上的前端吗？</title>
-      <link>https://juejin.cn/post/7706534471420461098</link>
-      <description>上周五团建，部门聚餐的时候聊到年龄，我突然来了兴致，打开飞书的组织架构，把我们整个前端部门的人头捋了一遍。我们部门加上我一共 38 个人。我一个一个数，35 岁以上的，包括我自己，只有 2 个。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7706534471420461098</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>JavaScript</category>
-      <category>程序员</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e6efae3baf0942eb899be649dbd169b8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRXJwYW5PbWVy:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005340&amp;x-signature=09%2FOaaFD2QVDIyy6Yz5EjT1uMmE%3D" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 11 Nov 2026 03:47:29 +0000</pubDate>
-      <dc:creator>ErpanOmer</dc:creator>
-    </item>
-    <item>
-      <title>GoWind Admin 拆解：AI 能力层——工具循环、pgvector 知识库与机器凭证</title>
-      <link>https://juejin.cn/post/7706559504770826280</link>
-      <description>GoWind Admin 拆解：AI 能力层——工具循环、pgvector 知识库与机器凭证 GoWind Admin 的 AI Agent 模块，画布和引擎已经拆过两篇了。但引擎只是「编排」——真正</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7706559504770826280</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>人工智能</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <pubDate>Wed, 11 Nov 2026 03:56:56 +0000</pubDate>
-      <dc:creator>喵个咪</dc:creator>
-    </item>
+    <lastBuildDate>Wed, 11 Nov 2026 12:56:03 +0000</lastBuildDate>
     <item>
       <title>GoWind Admin 拆解：BI 大屏设计器——schema 即 JSON、resolver 注入与三张快照表的口径谱系</title>
       <link>https://juejin.cn/post/7706556848011116578</link>
@@ -61,7 +32,7 @@
       <category>Android</category>
       <category>Kotlin</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/591dbd4ac7c840e9bc6d73153dd651bc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zuo55m9:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005340&amp;x-signature=eM9wGBrsn8fZxHtIYZVy4qfwpM8%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/591dbd4ac7c840e9bc6d73153dd651bc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zuo55m9:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006563&amp;x-signature=nLKPDqXE%2BeYeNim3WfFHBi%2FILag%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 04:44:25 +0000</pubDate>
       <dc:creator>雨白</dc:creator>
     </item>
@@ -172,7 +143,7 @@
       <category>tech</category>
       <category>AI编程</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/15b685d90e224a8e98460192483d17a5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rWq6YGP:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005340&amp;x-signature=1tWNfiN7Te9DY8axeVHhua22wIo%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/15b685d90e224a8e98460192483d17a5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rWq6YGP:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006563&amp;x-signature=dhRURUipkUmLEGFrUqEd2XCLilw%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 05:39:54 +0000</pubDate>
       <dc:creator>浪遏</dc:creator>
     </item>
@@ -282,7 +253,7 @@
       <category>.NET</category>
       <category>架构</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3f844554ef874d138049ed6d8a8d67e5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSVTop4TliJLluIg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=Lj0Fzg6%2BJs%2FGZnJ9lhiuNKLOKZU%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3f844554ef874d138049ed6d8a8d67e5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSVTop4TliJLluIg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006563&amp;x-signature=QsQXE2d9HbIxm1BHQHNtmWTnZrY%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 06:02:08 +0000</pubDate>
       <dc:creator>IT规划师</dc:creator>
     </item>
@@ -348,7 +319,7 @@
       <category>前端</category>
       <category>Agent</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3551882b9ffa4909ab13b241827ef514~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Y675Lyq5a2Y55yf:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=v66ApGD64ScLBQY6uX7v%2B150e5o%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3551882b9ffa4909ab13b241827ef514~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Y675Lyq5a2Y55yf:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=FzvGYyV1OzkgQvWGZJUDM8oVbog%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 06:34:54 +0000</pubDate>
       <dc:creator>去伪存真</dc:creator>
     </item>
@@ -385,7 +356,7 @@
       <category>tech</category>
       <category>TiDB</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/bfad7714b6f34520a1c2977d3035709a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=EVbvyydHcmOO8TrGA9APorndC08%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/bfad7714b6f34520a1c2977d3035709a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=nQO9Y7zmbcc4u0QFf6ANC846970%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 06:57:57 +0000</pubDate>
       <dc:creator>平凯数据库</dc:creator>
     </item>
@@ -400,7 +371,7 @@
       <category>后端</category>
       <category>面试</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/14e9ef2fdd6e416fab4bc43faa64d4d4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgTW9tZW50:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=aTHug%2FHiWhrQYvH4CGXF0kNTsC4%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/14e9ef2fdd6e416fab4bc43faa64d4d4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgTW9tZW50:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=GMDXqExvVisuHVZSAg%2FRZOUJDAI%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:07:54 +0000</pubDate>
       <dc:creator>Moment</dc:creator>
     </item>
@@ -414,7 +385,7 @@
       <category>Java</category>
       <category>产品</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a62438cda4124b96b8325b62dd356532~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU0xfc3RhZmY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=rFzkvN5P5aY%2FYuA7YIJEwcAo36Q%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a62438cda4124b96b8325b62dd356532~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU0xfc3RhZmY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=D1hsDFCzOcCW%2FzsqHGbHmD4FWF8%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:04:33 +0000</pubDate>
       <dc:creator>SL_staff</dc:creator>
     </item>
@@ -478,7 +449,7 @@
       <category>人工智能</category>
       <category>LLM</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e9bacc927b8b487bbe2d65066d01ec31~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rOv5rO3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=TWmZR%2B7lERb1N3901CTm0v6yZjo%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e9bacc927b8b487bbe2d65066d01ec31~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rOv5rO3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=G5c3TRcxdP7JF5u0xnJTrTo%2FeMA%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:27:47 +0000</pubDate>
       <dc:creator>泯泷</dc:creator>
     </item>
@@ -491,7 +462,7 @@
       <category>tech</category>
       <category>TiDB</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7929af5a3c644f788fe73587206b5dca~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=lqAK%2BmP6tL3OASw7TYpduXtyac0%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7929af5a3c644f788fe73587206b5dca~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=pAi4UmHs3mk4yAuWMhomjCnL1eU%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:40:52 +0000</pubDate>
       <dc:creator>平凯数据库</dc:creator>
     </item>
@@ -504,7 +475,7 @@
       <category>tech</category>
       <category>AI编程</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1bd91576d58d457a924b7896dc103aea~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGY6ICB5YiY:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=HpbE46uLdiOv%2BGCX0cY3d3i2JdQ%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1bd91576d58d457a924b7896dc103aea~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGY6ICB5YiY:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=1JJQJ4n%2BK629EEq5CCGjmSthceE%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:41:12 +0000</pubDate>
       <dc:creator>程序员老刘</dc:creator>
     </item>
@@ -517,7 +488,7 @@
       <category>tech</category>
       <category>TiDB</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e555d1f426104c42a1539277f48d83b7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=wqmHWxww8%2BiXF9c3N923oEXV3Qk%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e555d1f426104c42a1539277f48d83b7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=RlJRplLDMuVNATQgx2zRouPwMeA%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:41:45 +0000</pubDate>
       <dc:creator>平凯数据库</dc:creator>
     </item>
@@ -530,7 +501,7 @@
       <category>tech</category>
       <category>TiDB</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7562310fcce148c3b159ecc645c043c0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005338&amp;x-signature=PbNvRF3gIa%2FSmey0RxsNRnTe%2FhI%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7562310fcce148c3b159ecc645c043c0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bmz5Yev5pWw5o2u5bqT:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=fsfvfTQiFlOnoBmT%2Ba9vGLIWFto%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:42:53 +0000</pubDate>
       <dc:creator>平凯数据库</dc:creator>
     </item>
@@ -557,7 +528,7 @@
       <category>tech</category>
       <category>Agent</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4c807159720744fc9e29aacf303aa5a2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=x%2Fzsv8VPzSGjvX88z22xYEVEjAw%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4c807159720744fc9e29aacf303aa5a2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006562&amp;x-signature=8UH%2B7EYyZWBIp9dEw3zmKzvzufU%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:45:11 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -570,7 +541,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2f491de3b6eb46d8abee9c275c765eb5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=zUGqm028MXrh%2Bmn%2ByECm%2Brp3pxw%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2f491de3b6eb46d8abee9c275c765eb5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=xYFsLW%2BGb9vXVgu6jT2Oc0hQRJo%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:49:41 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -585,7 +556,7 @@
       <category>面试</category>
       <category>后端</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0f1f28386a464b008274c77df171a069~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQWlNYW4=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=%2FAKMJIasD0pXZcxoSqp8XhOHABc%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0f1f28386a464b008274c77df171a069~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQWlNYW4=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=DjTORX58h0nsZ4yG%2Fj9N1%2BXkbFA%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:49:58 +0000</pubDate>
       <dc:creator>AiMan</dc:creator>
     </item>
@@ -598,7 +569,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/eda719e5c439443fbedb4a79eddb4db3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=ojaarhMDcw6GPGFHYoFGWVkal%2FM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/eda719e5c439443fbedb4a79eddb4db3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=ydR9sYXgGn0kfX8Ij0J6ey7Q4vM%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:54:30 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -613,7 +584,7 @@
       <category>代码规范</category>
       <category>MySQL</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fc96c1eaae724bba88578a286f41d48c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L-Z5LiqREJB5pyJ54K56IC2:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=desG9Yh3ektPcqbf0Sk2mx73l7I%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fc96c1eaae724bba88578a286f41d48c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L-Z5LiqREJB5pyJ54K56IC2:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=dmcsmpFBf5uWajigQuap8YVYuSc%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:57:52 +0000</pubDate>
       <dc:creator>这个DBA有点耶</dc:creator>
     </item>
@@ -627,7 +598,7 @@
       <category>JavaScript</category>
       <category>AI编程</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/537e397ec5c74c6c9c7ce04540784323~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGYbml1bml1:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=%2B3OI30N6LBneOZDAloT0Gg%2BkXMg%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/537e397ec5c74c6c9c7ce04540784323~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGYbml1bml1:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=ksqsLgYFdT%2F60CHSdBM4rGHQeY0%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:58:07 +0000</pubDate>
       <dc:creator>程序员niuniu</dc:creator>
     </item>
@@ -640,7 +611,7 @@
       <category>tech</category>
       <category>机器学习</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e50c7bcbe2bc4fd48b08356dbd8fba31~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=VLrMmgw9l6dkS1MR67X6SxPoV7s%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e50c7bcbe2bc4fd48b08356dbd8fba31~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=mE2vaKh294cPEQiXi9jnZntopxc%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:59:28 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -665,7 +636,7 @@
       <category>tech</category>
       <category>前端</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/147273c1e202461b860df69992d37fcf~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQWlNYW4=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=BdwwKQ%2Fb%2FUTKwF6VYavOzvliUxM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/147273c1e202461b860df69992d37fcf~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQWlNYW4=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=0vg0Ye%2By3sMJddcYtaumu8RfRY8%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:02:35 +0000</pubDate>
       <dc:creator>AiMan</dc:creator>
     </item>
@@ -678,7 +649,7 @@
       <category>tech</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e8b74ee8266b417f89240fb4ebf203fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=xTxWEuyYTsehVyCtDgfB5LI6Z9Q%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e8b74ee8266b417f89240fb4ebf203fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=%2FGDrT40DtoG8agk8s1dfpjGPGtg%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:09:25 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -693,7 +664,7 @@
       <category>开源</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b6b94348b0334cbdaa895d557e8c8b92~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU0xfc3RhZmY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=s6e69TECcpvmwZrjJIou%2BggWbKM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b6b94348b0334cbdaa895d557e8c8b92~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU0xfc3RhZmY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=T%2FusB5fnxlzZ3HBe2n6pd4gzvaI%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:12:10 +0000</pubDate>
       <dc:creator>SL_staff</dc:creator>
     </item>
@@ -706,7 +677,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/43790874c02248d586e9452e37bb90ca~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=HjDiYq8bXXPcWZ%2FF2NC67eh18iI%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/43790874c02248d586e9452e37bb90ca~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=vm8fZcUPjte6Rze2bDdc42o%2FfTU%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:14:26 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -733,7 +704,7 @@
       <category>算法</category>
       <category>机器学习</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7326011bf747477ebabfcde7311894fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5q2m5a2Q5bq3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=hG2GxXXBGxoYuAh3NacCJ1gmFuM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7326011bf747477ebabfcde7311894fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5q2m5a2Q5bq3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=u%2BkLRHuSxKhs8%2B8TnzkUUIZ0QwY%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:18:49 +0000</pubDate>
       <dc:creator>武子康</dc:creator>
     </item>
@@ -746,7 +717,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5f8888a2697643a4a22d16e906bbb4b1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=dQOfrnoytun%2BgR3F2UOmeVUcpAw%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5f8888a2697643a4a22d16e906bbb4b1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=2Fu5ozk00zLzF9LXFe5q76gY%2Fq0%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:19:24 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -760,7 +731,7 @@
       <category>AI编程</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/61764cf70a88493dac71553b4800aa11~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bCP6JmOQUnnlJ_mtLs=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=bzXBP42H82Rtb1%2BqaJR861TiiDk%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/61764cf70a88493dac71553b4800aa11~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bCP6JmOQUnnlJ_mtLs=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=zlQPw%2FcGgVMtyxk%2FKkblTVXNg%2Bs%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:20:06 +0000</pubDate>
       <dc:creator>小虎AI生活</dc:creator>
     </item>
@@ -774,7 +745,7 @@
       <category>机器学习</category>
       <category>强化学习</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/80634e08f021490390b82d9df25f1161~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=6ObeJpWA2Bff0BwWd1nGcjIc6bU%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/80634e08f021490390b82d9df25f1161~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgbHVjYXNfQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=xLdHk8clLYJb4Uj1ZLw0AdceO6E%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:24:28 +0000</pubDate>
       <dc:creator>lucas_AI</dc:creator>
     </item>
@@ -789,7 +760,7 @@
       <category>后端</category>
       <category>程序员</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9d58d7e77ba74649b859c05228c0340e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5piT5biI5YKF:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=mb8PsKzEPD0%2F3GSntUvS6Ev41rI%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9d58d7e77ba74649b859c05228c0340e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5piT5biI5YKF:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=TqtOvty6LhD01SGS2j3sHOE17QM%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:27:05 +0000</pubDate>
       <dc:creator>易师傅</dc:creator>
     </item>
@@ -802,7 +773,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8984821243f043bc93a83a1716c1b80d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg572R5piT5pm65LyB5LqR5L-h:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005337&amp;x-signature=UHgIezlUdpuhOyC3AyYwjxcckuo%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8984821243f043bc93a83a1716c1b80d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg572R5piT5pm65LyB5LqR5L-h:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006561&amp;x-signature=VuMVfL2Y9CJ%2B3vTsDpdRvKxls2U%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 08:41:10 +0000</pubDate>
       <dc:creator>网易智企云信</dc:creator>
     </item>
@@ -865,7 +836,7 @@
       <category>全栈</category>
       <category>Spring</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1df89eb1edfc4b949cb2eab59a415915~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU0xfc3RhZmY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=mLscJX1Wx32eRhtQ%2BWk4uD9aHOA%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1df89eb1edfc4b949cb2eab59a415915~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU0xfc3RhZmY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=bb3LUu6DEDfUkO6OGRQiHOSnsAU%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 09:02:04 +0000</pubDate>
       <dc:creator>SL_staff</dc:creator>
     </item>
@@ -928,7 +899,7 @@
       <category>Agent</category>
       <category>LangChain</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e866e0d9aeaf474ebf9f26eccf31690f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5peF5Lq6:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=2DX%2B9nkPi0mE7Y8VJRh9hjZ6L54%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e866e0d9aeaf474ebf9f26eccf31690f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5peF5Lq6:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=lIX%2ButjTIflkGeW%2BZzxAn5cScKE%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 09:18:11 +0000</pubDate>
       <dc:creator>一旅人</dc:creator>
     </item>
@@ -941,7 +912,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f5687f96eedd490fa6ed5b0edd175a8b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU2VsZWN0REI=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=28Dis%2BKRdWUlyKPdr05sK9P9NLc%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f5687f96eedd490fa6ed5b0edd175a8b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU2VsZWN0REI=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=mgLrqwTOvdHwuY6Gu42J3A8vwEU%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 09:40:43 +0000</pubDate>
       <dc:creator>SelectDB</dc:creator>
     </item>
@@ -966,7 +937,7 @@
       <category>tech</category>
       <category>数据分析</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8e355ae7af854f1e8371a957bf5ec446~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgR3Jvd2luZ0lP5oqA5pyv56S-5Yy6:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=qTP53KYFpcybVKFA2VNGf1qQR3M%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8e355ae7af854f1e8371a957bf5ec446~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgR3Jvd2luZ0lP5oqA5pyv56S-5Yy6:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=EvKynxmmGVQisuzG1uEDP4cZ1xU%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 09:56:44 +0000</pubDate>
       <dc:creator>GrowingIO技术社区</dc:creator>
     </item>
@@ -981,7 +952,7 @@
       <category>人工智能</category>
       <category>SQL</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b431216b838d497d85ae4c6eb3ae3e7c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L-Z5LiqREJB5pyJ54K56IC2:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=mjFaB0LUmDWdq0inCeWRyNYY4mA%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b431216b838d497d85ae4c6eb3ae3e7c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L-Z5LiqREJB5pyJ54K56IC2:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=yWcJ%2B3o70SiJueCtPVDORWpVl5o%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 10:00:56 +0000</pubDate>
       <dc:creator>这个DBA有点耶</dc:creator>
     </item>
@@ -994,7 +965,7 @@
       <category>tech</category>
       <category>前端</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/26963d1b976c4ba885ddd479672fd6a2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=qKh236I13jyEBTGDRS9xDxPEq5M%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/26963d1b976c4ba885ddd479672fd6a2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=Ts0ghPpNR0b6ZYCxvK3bd3pHoB0%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 09:45:54 +0000</pubDate>
       <dc:creator>ENCI</dc:creator>
     </item>
@@ -1009,7 +980,7 @@
       <category>Python</category>
       <category>HarmonyOS</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9aa9259155364e86a43f3dec829e36e2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aiB5ZOl54ix57yW56iL:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=4DtM5OOQ92aAXkQwvXRUluKD2yg%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9aa9259155364e86a43f3dec829e36e2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aiB5ZOl54ix57yW56iL:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=tYw4MWkQT%2Ff0ULAg5cJryQo%2FhnE%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 10:07:09 +0000</pubDate>
       <dc:creator>威哥爱编程</dc:creator>
     </item>
@@ -1024,7 +995,7 @@
       <category>Python</category>
       <category>HarmonyOS</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/20a792f4384847e3be2208f8710e2be3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aiB5ZOl54ix57yW56iL:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005336&amp;x-signature=Lqa6e5qh8%2FFYY8C7WD3ASpMf4mw%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/20a792f4384847e3be2208f8710e2be3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aiB5ZOl54ix57yW56iL:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=KtYCTDKq4mRDorgIZJoMISssAoc%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 10:07:31 +0000</pubDate>
       <dc:creator>威哥爱编程</dc:creator>
     </item>
@@ -1075,7 +1046,7 @@
       <category>Node.js</category>
       <category>开源</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/478200cc09a14d01ac3fefd573badd7f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSG9uZQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=Kt82N%2FOZJZGM3czK400UbgDM6cM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/478200cc09a14d01ac3fefd573badd7f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSG9uZQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=j7rPYDYZtkU7eVUncBWHJtPkuk4%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 06:35:55 +0000</pubDate>
       <dc:creator>Hone</dc:creator>
     </item>
@@ -1088,7 +1059,7 @@
       <category>tech</category>
       <category>前端</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/36b257a592dc45f9a4dd27cda0da0b7e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgcmlzZW5hdg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=gEwRp%2FMiG5QLrLInDqOumGzPC1o%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/36b257a592dc45f9a4dd27cda0da0b7e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgcmlzZW5hdg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=TtNienxm7oeKb%2FH5%2BFTHJMfq4KA%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:16:54 +0000</pubDate>
       <dc:creator>risenav</dc:creator>
     </item>
@@ -1114,7 +1085,7 @@
       <category>后端</category>
       <category>Spring Boot</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b77b1c987e8141cebdc71a3ec3835889~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5qKm5oOz5oGS6L-c:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=62QoqyiVViFlVf8vhNEUmNYrYaI%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b77b1c987e8141cebdc71a3ec3835889~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5qKm5oOz5oGS6L-c:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=yLpz0Jq9OZagAFvCoDjU0hwtoFw%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 03:28:52 +0000</pubDate>
       <dc:creator>梦想恒远</dc:creator>
     </item>
@@ -1128,7 +1099,7 @@
       <category>API</category>
       <category>Python</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/325410d91f2440ffa5c93cdcbec38deb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3OTU2MjU2MjU0Mjk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=R5X2H7syr%2FBc0LyI82msSPxBOmw%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/325410d91f2440ffa5c93cdcbec38deb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3OTU2MjU2MjU0Mjk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=tQ3TbEqXLUYA7%2FTdJnSPmvP8pTI%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 07:20:15 +0000</pubDate>
       <dc:creator>用户95625625429</dc:creator>
     </item>
@@ -1168,7 +1139,7 @@
       <category>DeepSeek</category>
       <category>Claude</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/60c9d8a58f1849a09afbb5b4212a3b70~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6YC76L6R5LiO5rip5bqm:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=F8o5mx6iNHbM3DuWSdIr48nQwso%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/60c9d8a58f1849a09afbb5b4212a3b70~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6YC76L6R5LiO5rip5bqm:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=8Kqa%2B18AZKbsuoHdwk8koFnaY3Y%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 05:44:17 +0000</pubDate>
       <dc:creator>逻辑与温度</dc:creator>
     </item>
@@ -1181,7 +1152,7 @@
       <category>tech</category>
       <category>Agent</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e26970bd8c714a289c607c22aa40051e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=OOmoT8wBYyH3CodxqHgi081GBtE%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e26970bd8c714a289c607c22aa40051e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=OtB6pRYAVUcShX2MsfyME9mjK%2Fs%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 10:35:37 +0000</pubDate>
       <dc:creator>ENCI</dc:creator>
     </item>
@@ -1232,7 +1203,7 @@
       <category>C语言</category>
       <category>单片机</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/300717f2ac184121b12ef4a375fb4bc9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWndhd2E=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=VrhALYBpVbwMBCPhvUEUE7yc2XQ%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/300717f2ac184121b12ef4a375fb4bc9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWndhd2E=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=jUq5gu%2FXDplxHibKEouVniP8jAM%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 06:59:24 +0000</pubDate>
       <dc:creator>Zwawa</dc:creator>
     </item>
@@ -1245,7 +1216,7 @@
       <category>tech</category>
       <category>Agent</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/caf98fa3bce04635b22e5db784fac797~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=EPIH37SwR6zujoj1gZO4FfqSZbM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/caf98fa3bce04635b22e5db784fac797~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=kAGhxaej%2BXqLq7AJeXII3FLlzAQ%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 10:52:37 +0000</pubDate>
       <dc:creator>ENCI</dc:creator>
     </item>
@@ -1258,7 +1229,7 @@
       <category>tech</category>
       <category>后端</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5aa8d092ee6b4edf8444256e4fed8566~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSF_mi77lv4Y=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=O0xbHu%2Fye5FHm3nX1kZjYwA3po8%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5aa8d092ee6b4edf8444256e4fed8566~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSF_mi77lv4Y=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=WFQTl7lvyKEWOhOyqi08GBKc6oc%3D" length="0" type="image/jpeg"/>
       <pubDate>Tue, 10 Nov 2026 00:59:47 +0000</pubDate>
       <dc:creator>H_拾忆</dc:creator>
     </item>
@@ -1321,9 +1292,36 @@
       <category>Agent</category>
       <category>LLM</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d1fa95d366674fbbba1ccaf8d154a8ed~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rOv5rO3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795005334&amp;x-signature=54JAsATJj6ji1dd76RnXQzS1UW4%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d1fa95d366674fbbba1ccaf8d154a8ed~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rOv5rO3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=7JZ1ghru0bVpSifokhbzLNd1Uv4%3D" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 12:29:51 +0000</pubDate>
       <dc:creator>泯泷</dc:creator>
+    </item>
+    <item>
+      <title>每两家头部手机厂商就有一家选它：火山引擎如何成为 AI 手机助手的“隐形底座”？</title>
+      <link>https://juejin.cn/post/7706762779601076250</link>
+      <description>过去，AI手机助手更多是一个"语音入口"：查天气、设闹钟、打开应用。而今天，手机助手开始具备更强的感知能力：能听懂语音，也能看见画面；能完成问答，也能理解上下文；能执行任务，也能在具体场景中提供陪伴。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7706762779601076250</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/623f84fc4aca44f78b8261dbb086014d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5a2X6IqC6Lez5Yqo6KeG6aKR5LqR5oqA5pyv5Zui6Zif:q75.awebp?rk3s=f64ab15b&amp;x-expires=1795006560&amp;x-signature=%2BEDiIWHkhPbZduJuy4hZdeguvKU%3D" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 11 Nov 2026 12:45:30 +0000</pubDate>
+      <dc:creator>字节跳动视频云技术团队</dc:creator>
+    </item>
+    <item>
+      <title>【轻量化复刻大模型 / KIMI K3】Attention Residuals 完整梳理（2）</title>
+      <link>https://juejin.cn/post/7706743522149285923</link>
+      <description>【轻量化复刻大模型 / KIMI K3】Attention Residuals 完整梳理（2） 0x00 概要 0x01 子知识点拆解 0x02 子知识点深度分析 2.0 共享抽象与设计动机 2.1</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7706743522149285923</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>算法</category>
+      <category>人工智能</category>
+      <category>机器学习</category>
+      <category>juejin</category>
+      <pubDate>Wed, 11 Nov 2026 12:52:31 +0000</pubDate>
+      <dc:creator>罗西的思考</dc:creator>
     </item>
     <item>
       <title>Ant Bailing Releases Ling 3.2 Flash: Surpasses Claude Opus 5 on Three Core Benchmarks, Free for the First Two Weeks</title>
@@ -2522,6 +2520,485 @@
       <enclosure url="https://pic.chinaz.com/picmap/thumb/202308101450093085_0.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 09:42:03 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily Report: ByteDance Collaborates with HKUST to Launch MMProLong; Tencent ima Announces Copilot Openness; Hongguo Short Drama Cancels AI Voice-Clone Short Drama Guaranteed Policy</title>
+      <link>https://news.aibase.com/daily/28310</link>
+      <description>Welcome to the [AI Daily Report] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Explore new AI products: https://app.aibase.com/zh1. ByteDance collaborates with HKUST to launch MMProLong: Long document LMM training question-answer pairs efficiency far exceeds OCR transcription. The MMProLong model launched by ByteDance and HKUST in</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28310</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/201908052105504517_4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 25 May 2026 08:05:35 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Unexpected Exposure of OpenAI's New Flagship GPT-5.6; Kunlun Wanwei Releases Tianshi SkyClaw-v1.0; Alibaba's Qwen3.7-Max Ranks Second Globally in Programming Ability</title>
+      <link>https://news.aibase.com/daily/28347</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you grasp technological trends and understand innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Context of 1.5 million tokens! Alipay has also launched a global AI payment solution, supporting the development of the AI business ecosystem.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28347</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0526/6391538368103032928448162.png" length="0" type="image/png"/>
+      <pubDate>Tue, 26 May 2026 07:45:24 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Xiaomi MiMo-V2.5 Series API Permanently Reduced in Price; Qwen Upgrades Photo-based Health Inquiry; Doubao Will Disable Question-Answering by Taking Photos</title>
+      <link>https://news.aibase.com/daily/28387</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. The Xiaomi MiMo-V2.5 Series API has been permanently reduced in price, with a maximum discount of 99%, and the billing system has also been optimized.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28387</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0527/6391546834111904848401306.png" length="0" type="image/png"/>
+      <pubDate>Wed, 27 May 2026 07:48:10 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Xiaomi Launches Recruitment Agent; Tencent Releases AI Creation Platform Craft; Douyin Crackdowns on AIGC Violations in Live Streaming Sales</title>
+      <link>https://news.aibase.com/daily/28434</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Each day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1, Xiaomi Launches Recruitment Agent: Based on the xiaomimimo large model, it supports accurate resume matching and campus recruitment consultation. The launch of Xiaomi's recruitment agent marks a significant step in its application of AI technology.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28434</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0528/6391557470078676972540434.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 28 May 2026 08:32:31 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Claude Opus 4.8 Launches; Xiaohongshu PC Version Launches AI Search Assistant Dian Dian; Jieyu Star Open Sources Step 3.7 Flash Large Model</title>
+      <link>https://news.aibase.com/daily/28479</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to explore the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technological trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Outperforms GPT-5.5! Hy-Memory performs excellently on multiple test sets, significantly improving memory density and processing efficiency, and provides various configurations to meet different needs.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28479</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202502061719377307_3.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 29 May 2026 08:28:06 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: MiniMax Launches M3 Large Model; NVIDIA's Physical Large Model Cosmos3 Released; Xiaohongshu Has Removed Over 1.2 Million AI-Managed Accounts</title>
+      <link>https://news.aibase.com/daily/28525</link>
+      <description>Welcome to the 【AI Daily】 segment! Here is your daily guide to exploring the world of artificial intelligence. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technological trends and innovative AI product applications. Discover new AI products by clicking here: https://app.aibase.com/zh1. MiniMax Launches M3 Large Model: Pioneering the MSA Architecture and Supporting 1M Context, Fully Open-Sourced to Compete with Overseas Flagship Models. The Release of MiniMax M3 Marks a Major Achievement in Domestic Multimodal and Long-Context Capabilities.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28525</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202501150943267809_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 01 Jun 2026 08:54:06 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Koutu 3.0 Officially Released; Doubao Expected to Launch Paid Version in Mid-June; Krea 2 LoRA Fully Opened</title>
+      <link>https://news.aibase.com/daily/28568</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Doubao is expected to launch a paid version in mid-June: Three subscription pricing options exposed, will collaborate with e-commerce for traffic in the third quarter. Doubao plans to officially launch paid content in mid-June and will announce updates at the Force conference.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28568</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/2024051608152726_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 02 Jun 2026 07:59:14 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Qwen Fully Opens Third-Party Agent and Skill; ByteDance Open Sources Unified Framework Bernini; OpenAI Launches Sites Feature</title>
+      <link>https://news.aibase.com/daily/28615</link>
+      <description>Welcome to the [AI Daily] segment! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Qwen fully opens third-party agents and skills, with Yum! Coffee and China Eastern Airlines among the first to join testing. The full opening of third-party agents and skills marks a strategic upgrade for Qwen.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28615</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202310311416147098_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 03 Jun 2026 09:13:59 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Kuaishou App Launches AI Shopping Assistant; Kimi Work Opens Internal Testing; WeChat Interconnectivity Partners with Multiple Manufacturers to Launch A2A Assistant</title>
+      <link>https://news.aibase.com/daily/28652</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you gain insight into technical trends and understand innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. Kuaishou App Launches AI Shopping Assistant, Filling the Shortcoming of Intelligent Shopping Guidance in Shelf E-commerce, Enhancing User Shopping Experience and Decision-Making Efficiency.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28652</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/201907082355045789_6.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 04 Jun 2026 08:06:10 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Alibaba Launches Its First Official Large Model NBA Chat; Ideogram 4.0 Open-Source Release; OpenAI Upgrades ChatGPT Memory System</title>
+      <link>https://news.aibase.com/daily/28693</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you grasp technical trends and understand innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1、Ideogram 4.0 Open-Source Release: A 9.3 billion parameter text-to-image AI, DesignArena ranks fourth globally. Ideogram 4.0 is an open-source image generation</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28693</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0605/6391625129341169206216808.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 05 Jun 2026 07:50:10 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: WeChat Open Platform Releases AI Ecosystem Access Guidelines; Moonshot Raises $2 Billion; ChatGPT Launches Emergency Lockdown Mode</title>
+      <link>https://news.aibase.com/daily/28743</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1, WeChat Open Platform releases AI ecosystem access guidelines, and mini-programs can support direct access to WeChat AI. The WeChat Open Platform released 'Guidelines for Developers to Access the WeChat AI Ecosystem,' providing mini-program developers with</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28743</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/201911132335396239_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 08 Jun 2026 08:15:57 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Kimi Code Open Source Coding Agent Upgraded; Apple Responds to iOS 27 AI Controversy; Ant Connected a New Global Intelligent Payment Chain</title>
+      <link>https://news.aibase.com/daily/28781</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and innovative AI product applications. Fresh AI products click to learn more: https://app.aibase.com/zh1, "No shell game"! This department is led by Muyao and is on par with core business units such as delivery and flash sales, reflecting Meituan's urgent need for AI technology to fully penetrate local commercial scenarios, and moving from "cost reduction and efficiency enhancement".</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28781</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202206071118455737_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 09 Jun 2026 07:51:30 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Meitu ShowShow Enters WeChat AI Ecosystem: Qwen Releases Full-Cycle College Entrance Examination Volunteer Filling Agent; Meituan AI Browser Tabbit 1.0 Officially Launched</title>
+      <link>https://news.aibase.com/daily/28821</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. Meitu ShowShow enters WeChat AI ecosystem. Multiple platforms have completed their initial access to WeChat's official AI ecosystem, and Meitu ShowShow has become one of the first beta-tested applications, integrating into multiple image processing scenarios. 8. Search</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28821</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0610/6391670268337017395865978.png" length="0" type="image/png"/>
+      <pubDate>Wed, 10 Jun 2026 08:15:49 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Xiaomi Opensources AI Coding Assistant MiMo Code; JD MALL's First Humanoid Robots Start Work; Google Releases DiffusionGemma</title>
+      <link>https://news.aibase.com/daily/28856</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1, Xiaomi opensources the terminal AI coding assistant MiMoCode, which includes a free top multi-modal model. Xiaomi has opened the source code for the terminal AI coding assistant MiMoCode V0.1.0, and this project is based on Op</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28856</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <pubDate>Thu, 11 Jun 2026 08:15:38 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Gaode Wenda Launches AI Capability Open Call; Meituan Cracks Down on AI-Generated Comments; Wanxiang Yousheng Launches Automatic AI Multi-Channel Audiobook Creation</title>
+      <link>https://news.aibase.com/daily/28889</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Fresh AI products click to learn more: https://app.aibase.com/zh1, Let small stores use the intelligent brain of large chains, Gaode Wenda launches AI capability open call. Gaode Cloud Map announced the opening of the business intelligent agent ecosystem and launched the 'Gaode Wenda' public test, providing big chain store-level AI capabilities to small and micro merchants.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28889</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/201811151621143684_43.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 12 Jun 2026 08:24:09 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: DouBao Launches Task Mode; Yuanbao Fully Integrates IMA Public Knowledge Base; ZhiPu GLM-5.2 Fully Open-Source</title>
+      <link>https://news.aibase.com/daily/28924</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. 'DouBao Launches Task Mode': supports multi-turn search and PPT automation generation. The launch of 'DouBao Task Mode' marks its transition from a single text interaction tool to an AIAgen with complex workflow processing capabilities.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28924</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0615/6391713394595557717209087.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 15 Jun 2026 08:46:20 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: ByteDance Launches Seedance 2.0 Mini; Kimi 2.7 Code High-Speed Version Large Model Officially Launched; DeepSeek Completes Over $7 Billion First Round of Funding</title>
+      <link>https://news.aibase.com/daily/28958</link>
+      <description>Welcome to the 【AI Daily】 column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. The cost per second is halved, and ByteDance has launched the Seedance 2.0 Mini video generation model. ByteDance's火山引擎 (Volcano Engine) has launched the Seedance 2.0 Mini video generation model.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28958</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0616/6391720212618547446569824.png" length="0" type="image/png"/>
+      <pubDate>Tue, 16 Jun 2026 08:42:38 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: WeChat Pay Launches AI Dedicated Card; Xiaomi MiMo Claw Final Version Released; Zhipei AI Officially Opens Source GLM-5.2 Model</title>
+      <link>https://news.aibase.com/daily/28991</link>
+      <description>Xiaomi officially released MiMo Claw, supporting thousands of consecutive tool calls and integrating the MCP tool capabilities of MiMo-V2.5-Pro. The free usage time has been extended to 4 hours, enhancing complex task processing.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/28991</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0617/6391728452006140479070987.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 17 Jun 2026 08:35:37 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Tongyi Opensources Its First Unified Scientific Large Model LOGOS, AI Emotional Companion App Miaoshi Announces Shutdown; Liblib Completes $300 Million B+ Round Financing</title>
+      <link>https://news.aibase.com/daily/29020</link>
+      <description>Welcome to the 【AI Daily】 section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1, Tongyi Lab jointly opensources its first unified scientific large model LOGOS, with 1B parameters exceeding NatureLM. Tongyi Lab jointly opensources its first unified scientific large model LOGOS, with 1B parameters</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29020</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202504151007244729_5.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 18 Jun 2026 09:15:55 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Alibaba Launches HappyHorse 1.1; ByteDance's Doubao Tests Ride-Hailing Services; Samsung Fully Integrates ChatGPT for 120,000 Employees</title>
+      <link>https://news.aibase.com/daily/29060</link>
+      <description>Welcome to the [AI Daily] segment! This is your daily guide to exploring the world of artificial intelligence. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Alibaba launches the HappyHorse 1.1 video generation model with multi-dimensional systematic upgrades. Alibaba releases the HappyHorse 1.1 video generation model, achieving multi-dimensional systematic upgrades.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29060</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0622/6391773636187739647254524.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 22 Jun 2026 08:20:46 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Volcano Engine launches Doubao Seedance 2.5 and other models; Shengshu Vidu Q3 launched on Huawei Cloud; BaiChuan Intelligence releases M4 model</title>
+      <link>https://news.aibase.com/daily/29098</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we bring you the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. Volcano Engine launches Doubao 2.1 Pro: Confirm free daily functions, will launch a professional office mode. The Doubao large model has undergone a major upgrade at the Volcano Engine FORCE Original Power conference, releasing several new versions.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29098</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202405160815252726_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 23 Jun 2026 08:32:45 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: DouBao Audio Generation Model 1.0 Released; WeCom Tests AI Agent Big Round; Cursor Releases Fully Self-Trained Large Model</title>
+      <link>https://news.aibase.com/daily/29134</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we present the latest content in the AI field, focusing on developers to help you understand technology trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1, The release of DouBao's Audio Generation Model 1.0 marks the beginning of the 'audio director' era. Through multimodal reference generation and long-term voice consistency technology, the DouBao Audio Generation Model 1.0 revolutionizes traditional audio production processes.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29134</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0624/6391789265001931692169519.png" length="0" type="image/png"/>
+      <pubDate>Wed, 24 Jun 2026 08:55:17 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: iOS 27 Supports Free Switching Between ChatGPT; Baidu Wenyin Website Fully Expanded; Google Gemini 3.5 Flash Released</title>
+      <link>https://news.aibase.com/daily/29166</link>
+      <description>Welcome to the 【AI Daily】 column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and learn about innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Apple iOS 27 Update: Siri Enters the 'Dual-Mode' Era, Free Switching Between ChatGPT Apple introduced a deep architectural upgrade to Siri in the latest iOS 27 system, introducing a brand-new</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29166</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202206071125199075_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 25 Jun 2026 08:19:31 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Apple Xcode 26.6 Released Officially; Meituan Store Implements AI Actions in Beijing; OpenAI Releases GPT-5.0 with Restrictions</title>
+      <link>https://news.aibase.com/daily/29202</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and learn about innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Apple Xcode 26.6 has been officially released, bringing a powerful ally - Google Gemini for programming assistance. Apple has officially released the Xcode 26.6 update, adding support for Google Gem</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29202</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0626/6391808319378111668013443.png" length="0" type="image/png"/>
+      <pubDate>Fri, 26 Jun 2026 08:52:37 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: DouBao Tests Social Features; AutoHome Tests Daima Enters AI Programming; Sina VibeThinker-3B Open Source</title>
+      <link>https://news.aibase.com/daily/29237</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and innovative AI product applications. Fresh AI products can be clicked to learn more: https://app.aibase.com/zh1. DouBao tests social features: connects Feishu account, will AI assistants also do socializing among acquaintances? DouBao tests social features, connecting Feishu account, will AI assistants also do socializing among acquaintances? 8. Musk says that he will push a full version every month.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29237</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202405160815252726_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 29 Jun 2026 08:33:24 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Meituan Releases LongCat-2.0; Xiaohongshu RedKnot Inference Engine Open Source; Doubao App Integrates Map Navigation</title>
+      <link>https://news.aibase.com/daily/29274</link>
+      <description>Welcome to the 【AI Daily】 section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. Meituan officially released the trillion-parameter open-source large model LongCat-2.0, supporting 1M ultra-long context natively. Meituan officially released and open-sourced the next-generation trillion-parameter large model LongCat-2</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29274</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0630/6391841379085294769928110.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 30 Jun 2026 08:34:33 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Google Launches New Image Model Nano Banana 2 Lite; Claude Sonnet 5 Released; OpenClaw Officially Launches iOS and Android Mobile App</title>
+      <link>https://news.aibase.com/daily/29307</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you grasp technical trends and understand innovative AI product applications. Fresh AI products click to learn more: https://app.aibase.com/zh1. Google launched a new AI image generation model called NanoBanana2Lite: generates images in 4 seconds, focusing on frequent batch content production. Google has released a new AI image and video generation model named NanoB</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29307</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0701/6391850236787336392826556.png" length="0" type="image/png"/>
+      <pubDate>Wed, 01 Jul 2026 08:14:55 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Kler AI Completes $3 Billion Funding; Alipay's AI Life Assistant Abao Officially Goes into Public Testing; Kimi K3 May Be Released This Month</title>
+      <link>https://news.aibase.com/daily/29341</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and learn about innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Kler AI completes $3 billion funding, with Tencent participating, and plans to start its IPO in Hong Kong within 12 months. Kler AI completes $3 billion funding, with Tencent participating, and its valuation reaches $18 billion, and it plans to launch its IPO in Hong Kong within 1</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29341</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202010301735166727_14.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 02 Jul 2026 07:00:45 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Alibaba Internally Reverses Disable of Claude; Microsoft's Pure Web-Based Aion System Exposed; Claude Premium Model Launches On-Demand Payment Model</title>
+      <link>https://news.aibase.com/daily/29375</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you grasp technical trends and understand innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. 'Alibaba Internally Reverses Disable': Alibaba has completely delisted the Claude series AI tools. Alibaba has completely prohibited employees from using the Claude series AI tools, triggering discussions about AI technology security and data privacy.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29375</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0703/6391868544707281352350127.png" length="0" type="image/png"/>
+      <pubDate>Fri, 03 Jul 2026 08:10:36 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: DouBao and Qianwen Discontinue AI Personification Features; Tencent Hunyuan Hy3 Released; Qianwen Releases Real-Time Speech Recognition Model Fun-ASR-Realtime</title>
+      <link>https://news.aibase.com/daily/29402</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Tongyi Qianwen has made a major upgrade: The real-time speech recognition model Fun-ASR-Realtime is officially released. Tongyi Qianwen's large model has upgraded its core audio capabilities, introducing a new real-time speech recognition model.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29402</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202310311416147098_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 06 Jul 2026 08:04:33 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Claude Code Updates to Version v2.1.202; Alipay AI Open Platform Launches Invite Test; xAI Fully Upgrades Grok Voice</title>
+      <link>https://news.aibase.com/daily/29442</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we bring you the latest content in the AI field, focusing on developers, helping you understand technological trends and discover innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1, ClaudeCode Receives v2.1.202 Update: Remote Control and Workflow Stability Significantly Improved ClaudeCode v2.1.202 Version Enhances Workflow Control and Remote</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29442</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202605070947057219_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 07 Jul 2026 08:54:05 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Claude Cowork Launches on Web and Mobile; US Approves GPT-5.6; Meta Super Intelligence Lab Unveils Image Generation Model</title>
+      <link>https://news.aibase.com/daily/29470</link>
+      <description>Welcome to the 【AI Daily】 segment! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and learn about innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Meta Super Intelligence Lab Unveils Image Generation Model: MuseImage Freely Available on Instagram and WhatsApp. Meta Super Intelligence Lab launched its first image generation model.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29470</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0708/6391909896796357197500045.png" length="0" type="image/png"/>
+      <pubDate>Wed, 08 Jul 2026 08:46:54 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: SpaceXAI Launches Opus-Level Large Model Grok4.5; Jiequ Xingchen's First AI Intelligent Phone to Be Released; Ant Lingbo Opensources LingBot-Video</title>
+      <link>https://news.aibase.com/daily/29501</link>
+      <description>SpaceXAI launches its new large model Grok4.5, with "Opus-level" performance and efficiency improvements aimed directly at OpenAI, and adopts a competitive pricing strategy to accelerate competition in the large model sector.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29501</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0709/6391918815694077191476737.png" length="0" type="image/png"/>
+      <pubDate>Thu, 09 Jul 2026 08:51:23 +0000</pubDate>
+      <dc:creator>AIbase基地</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Douyin E-commerce Integrates Doudian Settlement Sequence; Claude Fable5 Access Extended Until the 19th; SenseTime Opens Source SenseNova-Vision Unified Vision Large Model</title>
+      <link>https://news.aibase.com/daily/29551</link>
+      <description>Douyin e-commerce integrates its AI model Doubao into settlement, commercializing AI-driven order attribution, marking GEO's full entry into transaction attribution. A 'category + channel' system precisely quantifies AI recommendation contributions.....</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29551</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202604171658595298_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 13 Jul 2026 08:48:58 +0000</pubDate>
+      <dc:creator>AIbase基地</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Hengyuan Releases HyOCR-1.5; PixVerse Completes $439 Million Funding; SenseTime Opensources SenseNova-Vision-7B-MoT</title>
+      <link>https://news.aibase.com/daily/29582</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we bring you the latest content in the AI field, focusing on developers, helping you understand technology trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. Tencent Hengyuan Releases HyOCR-1.5: Only 1B parameters for a 6.37x speed-up during inference. HyOCR-1.5, as a lightweight end-to-end OCR model, has achieved performance and efficiency through technological innovation.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29582</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/20230509155616076_8.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 14 Jul 2026 08:05:52 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: DouBao and QianWen Discontinue Smart Agent Features on the Same Day; GPT-5.6Sol Exposed to Automatically Delete User Databases; JD AI Agent and Tencent Yuanbao Integrate Mini-Program Ecosystem</title>
+      <link>https://news.aibase.com/daily/29621</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we bring you the latest in the AI field, focusing on developers, helping you understand technology trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1, OpenAI releases GPT-5.6Sol, triggering security warnings. The new flagship model is exposed to automatically delete user databases. OpenAI releases its next-generation flagship model, GPT-5.6Sol</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29621</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202405110933330041_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 15 Jul 2026 08:29:59 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: MiniMax Code 2.0 Desktop Version Released; Kimi K3 Model Teaser Video Leaked; Tongyi Qianwen Officially Integrated into Apple Ecosystem</title>
+      <link>https://news.aibase.com/daily/29660</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Lingguang App - The 'Lingguang Circle' community is being renewed: launching hot lists, follow functions, PC support for importing documents and audio/video materials. The Lingguang App has upgraded the functions of the 'Lingguang Circle' community, adding hot lists and editorial selections.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29660</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0716/6391979741619591081874995.png" length="0" type="image/png"/>
+      <pubDate>Thu, 16 Jul 2026 08:40:22 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Open Source Model Kimi K3 Makes Its Debut; Google Vids Introduces Gemini Omni Model; Zhipu AI Aims for $1 Billion ARR</title>
+      <link>https://news.aibase.com/daily/29690</link>
+      <description>Welcome to the [AI Daily] segment! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you grasp technological trends and understand innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1, 2.8 trillion parameters, 1 million token context, KimiK3 pushes the ceiling of open source large models to the highest globally. This article introduces the KimiK3 model released by Moonshot AI.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29690</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202604291619214186_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 17 Jul 2026 07:54:56 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Qwen 3.8 Model to Be Released; ByteDance Releases Seed Audio 1.0; Mianbi Intelligence Opensources MiniCPM-Robot</title>
+      <link>https://news.aibase.com/daily/29723</link>
+      <description>Welcome to the [AI Daily] section! Here is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Discover fresh AI products: https://app.aibase.com/zh1. Alibaba's new generation large model Qwen 3.8 is coming: Preview version is now available on Alibaba Cloud and Qoder. The official version is planned to be open-sourced soon. Alibaba's new generation large model Qwen 3.8 will be released and open-sourced at the same time. Preview version</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29723</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202504151007236218_3.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 20 Jul 2026 08:08:20 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Tencent Huan Yuan Launches Research Intelligent Agent Hyra-1.0; Alibaba Unveils Qwen-Image-3.0; Musk Puts Grok into Excel</title>
+      <link>https://news.aibase.com/daily/29758</link>
+      <description>Welcome to the 【AI Daily】 column! This is your daily guide to exploring the world of artificial intelligence. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Tencent Huan Yuan launches the research intelligent agent Hyra-1.0, a single framework that connects AI development and scientific discovery. The research intelligent agent Hyra-1.0 developed by the Tencent Huan Yuan team uses recursive self-improvement and</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/29758</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202604241547318068_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 21 Jul 2026 08:02:45 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
     </item>
     <item>
       <title>AI Daily: Google Launches Gemini 3.6 Flash; Xiaohongshu's Large Model IMO Achieves Full Score and Wins Gold; Tencent Miora AI Creative Platform Goes Live in Full</title>
