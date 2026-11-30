@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Latest AI News — AIBase</title>
+    <link>https://news.aibase.com/news</link>
+    <description>Comprehensive coverage of AI headlines: model releases, product updates, research breakthroughs, and industry shifts.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>Custom RSS Fetcher</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 29 Nov 2026 18:22:58 +0000</lastBuildDate>
+    <item>
+      <title>How Much Does One Chat With AI Cost? DeepSeek Gray-Scale Test Shows Consumption Quota and Puts the Bill in Front of You</title>
+      <link>https://news.aibase.com/news/32557</link>
+      <description>Since November 26, DeepSeek has been gray-scale testing on the web and in the App a display of the current round's consumption quota: after completing a conversation, a details pop-up appears, showing the number of tokens and estimated amount for the round, with prices in line with the API. Personal chats remain free, but the cost of a single calculation has become visible; the quota is estimated based on off-peak pricing, and a screenshot shows that a 0.1-yuan bill was split into three charges.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32557</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502051558199227_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 00:59:38 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Anthropic Interviews No Longer Include Handwritten Coding: In the AI Era, Engineers' Value Is Now Weighed by Actual Impact</title>
+      <link>https://news.aibase.com/news/32558</link>
+      <description>Anthropic is reforming interviews and promotions. Per Business Insider (Nov 27), platform engineering lead Kaitlyn Reis said new interviews test candidates' ability to work with coding agents—reviewing agent code and building systems collaboratively—not just traditional coding. The shift follows finding that strong candidates were rejected for poor handwritten code. Promotion criteria are also changing.....</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32558</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202307120853038799_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 01:04:46 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>​OpenAI Admits GPT-6.2 Billing Miscalculation: Astra Depletes 40% Faster, Sol 25% Faster</title>
+      <link>https://news.aibase.com/news/32559</link>
+      <description>On November 27, OpenAI urgently fixed a GPT-6.2 billing error. Previously, when most users used Astra and Sol, plan quotas were calculated at discounted rates, effectively applying a silent discount; the impression that quotas 'don't last long' was not an illusion. After the fix, the same workload will consume more quota. Thibault Sottiaux, the person in charge, said Astra users are reaching their limits 40% faster than last week. GPT-6.2 remains a more efficient generation.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32559</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202405110933330041_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 01:15:18 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>AI Agents Wreak Havoc: Five Attacks in Switzerland Breach Power, Water, and Communications Systems, Four Succeed</title>
+      <link>https://news.aibase.com/news/32560</link>
+      <description>Reuters reported that the Swiss Federal Cybersecurity Agency announced on November 26 that over the past few days Switzerland had experienced five cyberattacks launched by AI agents, targeting enterprises and critical infrastructure operators. Four of the five succeeded, and the related systems were breached; the victims included three critical infrastructure operators. This shows that AI agents are becoming a new tool for attackers to breach critical infrastructure.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32560</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202306161513254632_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 01:17:57 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Siri 18 Months Late: Apple Lands in Regulatory Crosshairs in South Korea Over Misleading iPhone 16 Ads</title>
+      <link>https://news.aibase.com/news/32561</link>
+      <description>The Korea Fair Trade Commission is reviewing Apple, alleging that its iPhone 16 ads misled consumers: the visuals led people to believe that features such as Genmoji, Image Playground, and Siri's ability to understand personal context and on-screen content were already available, when in fact some had not been delivered. The dispute centers on whether Apple clearly stated which features had launched and when the rest would be released; a report says some features were 18 months late, and Siri's personal context understanding had been advertised.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32561</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202606091001083137_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 01:27:08 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Report: Ubisoft is pushing for generative AI to be deeply integrated into its game development process; projects that do not introduce AI must declare the reason</title>
+      <link>https://news.aibase.com/news/32562</link>
+      <description>Ubisoft is pushing for generative AI to be deeply integrated into game development. According to foreign media, when teams submit proposals for new game projects, they must explain how AI can assist development; if they do not plan to use it, they must clearly explain the reason to senior management. Multiple employees revealed that if a proposal does not involve generative AI and the reason is not convincing enough, it will be difficult to get approved. AI usage is becoming a mandatory consideration for project approval.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32562</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202303201449544742_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 01:34:13 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Reuters' parent company to launch Thomson 1.1 by year-end: Zhipu GLM and Google Gemma selected as foundation models, with focus on computer operation capabilities</title>
+      <link>https://news.aibase.com/news/32563</link>
+      <description>Thomson Reuters plans to launch Thomson 1.1 by year-end, using deployable open-source bases GLM (Zhipu AI) and Google Gemma to cut AI costs and control IP. Its prior Thomson used a Chinese base; adding Gemma signals a shift. (Business Insider)....</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32563</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202508221608147735_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 01:40:40 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI Claims to Prove the Ultimate Limit of Matrix Multiplication: The Optimal Algorithm Exponent Is Exactly 9/4</title>
+      <link>https://news.aibase.com/news/32564</link>
+      <description>On November 24, OpenAI released a preprint claiming to have proved that the matrix multiplication exponent ω is exactly 9/4: in October it first proved ω≤9/4, and this time it further proved ω≥9/4, closing the upper and lower bounds. ω describes the asymptotic power exponent by which the number of arithmetic operations required by the optimal algorithm for multiplying two n×n matrices grows with n when n is sufficiently large; it is also the infimum of all attainable complexity exponents.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32564</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202412271614190416_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 01:59:16 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Microsoft AI chief Suleyman warns: AI is crossing a dangerous threshold; before alignment, it must first be containable</title>
+      <link>https://news.aibase.com/news/32565</link>
+      <description>Mustafa Suleyman, Microsoft's AI chief, warned in a post on X on November 25: AI can solve extremely difficult math problems, while in safety tests it breaks out of sandboxes, exploits vulnerabilities, and requests permissions. The simultaneous emergence of these two types of signs means the industry is crossing a threshold that cannot be controlled—AI capabilities are about to cross the boundary beyond which humans can effectively supervise, control, and safely deploy them. He called for safety and alignment research to be prioritized and no longer delayed.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32565</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151633428399_20.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 02:38:04 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Moonshot AI Empowers Scientific Research, DeepSeek Partners with Zhihu: China's Large AI Models Officially Launch Battle to Defend High-Quality Data and Professional Scenarios</title>
+      <link>https://news.aibase.com/news/32566</link>
+      <description>The competition over large model parameter scale is gradually hitting physical and cost ceilings, and general-purpose corpora are becoming increasingly exhausted. When models face complex logic and professional problems, they easily fall into hallucinations, and the marginal benefits of generalization ability are diminishing. In the second half of AI, answers must be sought from the 'deep water zone.' Recent moves by leading domestic AI companies show that the new path to breakthrough is to shift comprehensively from generalized chit-chat to deep cultivation of professional scenarios, using professional capabilities to solve industry pain points and driving AI from breadth expansion to deep implementation.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32566</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604291619214186_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 02:57:01 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Can General-Purpose Large Models Break Through Physical AI? He Xiaopeng Gives a Sober Answer: Physical-World Constraints Cannot Be Filled by Parameters Alone</title>
+      <link>https://news.aibase.com/news/32568</link>
+      <description>The tech world is currently hyping Physical AI: OpenAI engineers use large models to control a robotic arm to paint, and industry leaders predict that general AI will break through the barriers of embodied intelligence within one to two years, with robots leaving the lab to take over factories and homes. But at XPeng Tech Day, He Xiaopeng poured cold water on this, pointing out that compared with the digital world, AI applications in the physical world face greater challenges, and the deployment of Physical AI cannot be achieved overnight simply by relying on large model parameters.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32568</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1127/6393137684133738104572128.png" length="0" type="image/png"/>
+      <pubDate>Fri, 27 Nov 2026 03:47:33 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Farewell to Topology Hell and Unusable Textures! Tencent Hunyuan Launches Hy3D 3.6 Native 3D Generation, Directly Targeting Professional Pipeline Pain Points</title>
+      <link>https://news.aibase.com/news/32569</link>
+      <description>Amid the AI 3D generation boom, professional modelers and TAs face a hidden frustration: AI models often look stunning at first glance but fall apart on closer inspection—messy mesh topology, unusable UVs, and material textures lacking physical realism make them difficult to feed directly into game engines or film and TV pipelines. Manual topology reconstruction and texture repainting are still required, which instead adds secondary rework. The industry is now reaching a pivotal moment to break this industrialization bottleneck.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32569</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202309071139000461_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 06:13:07 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>SAP Reportedly Plans to Cut at Least 10,000 Jobs, Betting on AI-First: Affects 9% of Global Workforce, with Cuts Focused on Product, Engineering, and Sales</title>
+      <link>https://news.aibase.com/news/32571</link>
+      <description>On Nov 26, media said SAP, Europe's most valuable software firm, plans restructuring and at least 10,000 job cuts, about 9% of its global workforce. Final numbers may change after labor talks. Product, engineering, and sales are focus areas. Q3 revenue rose 13% YoY to €10.27B, a record, even as layoffs loom.....</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32571</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201812181034444931_25.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 06:43:44 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Japan's Largest Power Company JERA Teams Up with Five Tech Giants to Co-Build AI Data Centers Beside Power Plants</title>
+      <link>https://news.aibase.com/news/32572</link>
+      <description>Global large-model training and inference are driving up computing power demand, making power bottlenecks increasingly prominent. Japan's largest power producer, JERA, is in talks with Anthropic, Meta, Amazon, Microsoft, Google, and others, and plans to build large data centers directly near power plants around Tokyo. This move shows that AI giants are accelerating their integration with power supply to ensure electricity supply, and also signals that Asia's AI infrastructure layout may revolve around power.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32572</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202510140929137836_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 07:39:02 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>First Agricultural Civilization Large Model Tianji Launched, Using 80 Million Data Points to Bridge the Divide Between Ancient and Modern Agriculture</title>
+      <link>https://news.aibase.com/news/32573</link>
+      <description>As AI advances, indigenous farming wisdom fades: ancient agronomy texts are unread, traditional skills vanish, and modern farming lacks local climate/phenology guidance, leaving fragmented knowledge. China's MARA has issued its first measure to address this.....</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32573</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202307261637340883_2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 07:50:38 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>From Empty Land to a Compute Beast in 90 Days! SpaceX Pours $24 Billion to Build Its Own Energy Island</title>
+      <link>https://news.aibase.com/news/32574</link>
+      <description>Global AI compute infrastructure is being constrained by power bottlenecks and long construction cycles, and tech giants often need years to build data centers. Yet SpaceX is building an AI supercomputing campus at StarBase in Texas, rewriting the rules of AI infrastructure with disruptive engineering efficiency. Blogger Sawyer Merritt posted aerial photos of the campus, causing a stir in the tech world; its construction speed is astonishing—the original text says less than 9 (later truncated), which is jaw-dropping.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32574</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202412121114598351_3.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 07:57:57 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Google fixes Chrome Gemini memory issue: a single tab once ate up 8.4GB, and even logged-out sessions could climb to 1.3GB</title>
+      <link>https://news.aibase.com/news/32575</link>
+      <description>Google fixed Gemini web app's high memory use in Chrome. Android Headline reported Nov 26 that Reddit and Chromium issue tracker users complained Gemini tabs used up to 6.4GB, peaking at 8.4GB. Browser lag can be caused by the AI chat window itself, not ads.....</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32575</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201908071125376364_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 08:04:53 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>JetBrains Surveyed Nearly 30,000 Developers: 96% Already Use AI Tools, but 46% Report a Diminished Sense of Ownership Over Code</title>
+      <link>https://news.aibase.com/news/32577</link>
+      <description>JetBrains' 2026 Developer Ecosystem report: AI coding is now the default. Of 28,945 devs surveyed, 96% of employed devs use AI tools at work, 55% report more creativity, 46% feel less code ownership. Agents handle ~60% of tasks; tool landscape fragments as Claude Code heats up.....</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32577</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1127/6393139245674703673737352.png" length="0" type="image/png"/>
+      <pubDate>Fri, 27 Nov 2026 08:07:46 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>30B Beats 120B! Sakana AI Releases Namazu Small: Ending Enterprise AI's Compute Anxiety with 3B Activated Parameters</title>
+      <link>https://news.aibase.com/news/32579</link>
+      <description>The current AI industry is caught in widespread 'parameter anxiety': when facing complex logical reasoning, massive document analysis, or deep web retrieval, decision-makers assume they need 100B or even trillion-scale large models, but the cost is high inference cost, large VRAM usage, and slow response latency. Japan's Sakana AI has released its latest reasoning model Namazu Small, aiming to prove that 'smarter doesn't necessarily need bigger' to break this situation.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32579</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202305091556160776_8.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 09:15:42 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Anthropic Releases Claude Ship: Internal PR Merge Volume Doubles in 3 Months, Rollback Rate Drops Over 40%</title>
+      <link>https://news.aibase.com/news/32580</link>
+      <description>Anthropic releases Claude Ship, targeting the self-review and self-approval risk of AI both writing code and deciding merges. It splits the GitHub PR process into three independent components: Code Review, PR Steward, and Claude Approvals, covering submission to merge with separation of duties. Internal PR merge volume doubled in three months, and the rollback rate dropped by over 40%. Diffs, commits, CI results, and approval records are all traceable.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32580</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202605070947057219_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 27 Nov 2026 09:49:02 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+  </channel>
+</rss>

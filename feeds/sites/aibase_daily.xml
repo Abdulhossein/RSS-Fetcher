@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>AI Daily Brief — AIBase</title>
+    <link>https://news.aibase.com/daily</link>
+    <description>Daily digest of AI industry news in 3 minutes: model releases, product updates, and market trends.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>Custom RSS Fetcher</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 29 Nov 2026 18:22:23 +0000</lastBuildDate>
+    <item>
+      <title>AI Daily: MiniMax New Model M3.1-Flash-Preview Launches; OpenAI to Introduce a Permanent AI Assistant; Claude Sonnet 5.5 Begins Beta Testing</title>
+      <link>https://news.aibase.com/daily/31385</link>
+      <description>Welcome to the [AI Daily] section! This is your daily guide to exploring the world of artificial intelligence. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and learn about innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. OpenAI may launch a permanent AI assistant codenamed "O," expected to be officially released on September 29th. OpenAI plans to introduce a new product codenamed "O" at the OpenAIDevDay.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31385</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202405110933330041_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 28 Sep 2026 07:55:54 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Kling4.0 Will Be Released; Doubao to Launch an Independent Personal Assistant App; Tencent Secretly Explores Digital Human Game Partner 'Egg' Dimension</title>
+      <link>https://news.aibase.com/daily/31418</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technological trends and innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Kling4.0 Will Be Released: Supports 8000 Tokens and Stereophonic Lip Sync. The comprehensive upgrade of Kling4.0 provides creators with more powerful features, including realistic visuals,</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31418</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/0929/6392627309283250503404090.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Sep 2026 07:53:30 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: DouBao Launches Independent AI Personal Assistant App, Xiao Dou; Gemini Skills Open to Free Users; OpenAI Releases Autonomous Agent Dots</title>
+      <link>https://news.aibase.com/daily/31441</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technological trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. The independent AI personal assistant app "Xiao Dou" for DouBao has been confirmed: aiming to build a comprehensive intelligent ecosystem. The launch of DouBao's independent AI personal assistant app "Xiao Dou" marks its deep layout in the personal assistant field, and</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31441</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202405160815252726_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 30 Sep 2026 08:34:50 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Anthropic Launches Claude Haiku 5.5; WorkBuddy Launches Independent File Browser; Muse Now Available on iPad</title>
+      <link>https://news.aibase.com/daily/31477</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Each day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. Anthropic launches Claude Haiku 5.5: The cost of small models is reduced by 75%, and the reasoning intensity can now be adjusted by itself. Anthropic has launched Claude Ha</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31477</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202310180948538535_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 08 Oct 2026 08:51:03 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Google Cloud Launches General Gemini Agent; Doupo App Launches Life Payment Function; Kuaishou Releases AI Video Modification Governance Notice</title>
+      <link>https://news.aibase.com/daily/31508</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technology trends and innovative AI product applications. Fresh AI products click to learn more: https://app.aibase.com/zh1. Google Cloud has officially launched a new General Gemini Agent at the "Gemini at Work 2026" conference, which can autonomously decompose and execute complex multi-step tasks.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31508</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202312070835429226_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 09 Oct 2026 08:37:44 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Shengshu Technology Releases Vidu Q4 Preview Version; Alibaba Qoder Launches Fast Mode for the First Time; Tencent Cloud Open Sources TeamAI</title>
+      <link>https://news.aibase.com/daily/31542</link>
+      <description>Welcome to the [AI Daily] section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you grasp technical trends and understand innovative AI product applications. Click to learn more about new AI products: https://app.aibase.com/zh1. Shengshu Technology officially releases Vidu Q4 Preview, significantly improving video generation quality and supporting multimodal references and high-resolution output.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31542</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1010/6392722571874404365849446.png" length="0" type="image/png"/>
+      <pubDate>Sat, 10 Oct 2026 08:00:45 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: OpenAI Expands Memory for GPT-6.1Sol; Ant Fin Light Begins New Beta Test; Vipshop Launches Self-Developed AI Assistant AI Xiao Wei</title>
+      <link>https://news.aibase.com/daily/31569</link>
+      <description>Welcome to the [AI Daily] column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Discover new AI products: https://app.aibase.com/zh1. OpenAI Expands Memory for GPT-6.1Sol: Default context up to 500,000, long texts no longer billed separately. OpenAI has made significant adjustments to GPT-6.1Sol,</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31569</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202405110933330041_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 12 Oct 2026 08:57:29 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Kler AI Brings Kling4.0 to Hollywood; QwenGo Opens for Trial Applications; 1688 Fully Integrates with AI E-commerce Workstation Accio</title>
+      <link>https://news.aibase.com/daily/31608</link>
+      <description>Welcome to the 【AI Daily】 column! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technical trends and innovative AI product applications. Fresh AI products: https://app.aibase.com/zh1. Kler AI brings Kling4.0 to Hollywood: AI video is turning from a toy into a production line for enterprises. The article discusses how Kler AI showcased Kling4</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/31608</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202307141649266632_5.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 13 Oct 2026 07:58:34 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Double 11 Tokens Listed on E-commerce Platforms; DeepSeek Open-Sources Super-agent Architecture; Meituan LongCat Releases LongCat-2.5</title>
+      <link>https://news.aibase.com/daily/32022</link>
+      <description>Welcome to the [AI Daily] section! This is your daily guide to exploring the world of artificial intelligence. Every day we bring you hot topics in the AI field, focusing on developers to help you discern technology trends and learn about innovative AI product applications. 2. DeepSeek open-sources Super-agent architecture: using classic computer system concepts to break through the single-session agent bottleneck. This architecture introduces system concepts such as scheduling, caching, compute-storage separation, and watchdog into the underlying Agent layer, using Router/Worker two-layer decoupling and event-driven design to improve multi</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32022</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202011051529434110_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 02 Nov 2026 08:03:08 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Tencent Hunyuan releases Hyra 2.0; SenseTime releases SenseNova 6.8 Flash; AI virtual lovers officially placed in the adult section by Apple</title>
+      <link>https://news.aibase.com/daily/32056</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we present hot topics in AI, focusing on developers and helping you gain insight into technology trends and learn about innovative AI product applications. For fresh AI products, click to learn more: https://app.aibase.com/zh1. 1. Tencent Hunyuan makes a major release of Hyra 2.0, enabling AI Agents to fully participate in scientific large models and hardcore R&amp;D. Hyra 2.0 drives AI scientific research from single-problem solving to tool development, three-layer Ag</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32056</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201908052105504517_4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 03 Nov 2026 08:44:41 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Baidu releases Physical AI World Model Apollo World; Tencent Hy4 official version debuts; Alibaba Cloud launches AI investment research workbench Qovest</title>
+      <link>https://news.aibase.com/daily/32090</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we bring you hot topics in the AI field, focusing on developers and helping you understand technology trends and learn about innovative AI product applications. For new AI products, click to learn more: https://app.aibase.com/zh 1. Baidu released its Physical AI World Model ApolloWorld for the first time; nearly 100 Apollo Go robotaxis are operating with the new architecture. Baidu ApolloWorld models traffic participants as autonomous</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32090</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202004082215180815_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 04 Nov 2026 09:19:52 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: iOS 27.3 beta officially integrates Qwen; Doubao Work connects to third-party models for the first time; Lei Jun shares video of Xiaomi robot doing housework</title>
+      <link>https://news.aibase.com/daily/32121</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we present trending content in the AI field, focusing on developers to help you understand technology trends and learn about innovative AI product applications. Click to learn about fresh AI products: https://app.aibase.com/zh1. 1. iOS 27.3 beta officially integrates Alibaba Qwen, replacing the role of ChatGPT. This article reports that Apple's iOS 27.3 beta in China will AppleIntellig</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32121</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202504151007255440_8.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 05 Nov 2026 08:39:40 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Kimi Hosted Agents Released; Google Releases Omni 1.2 Flash; Taobao MNN Team Open-Sources MNN-Pocket-0.3B</title>
+      <link>https://news.aibase.com/daily/32153</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we bring you hot topics in the AI field, focusing on developers to help you gain insight into technology trends and learn about innovative AI product applications. Click to learn about new AI products: https://app.aibase.com/zh1. 1. Moonshot AI makes a big move! However, cross-platform collaboration and AI-generated content provenance mechanisms still need to be strengthened to curb the resurgence of illegal activities.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32153</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202604291619214186_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 06 Nov 2026 07:58:54 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Jensen Huang steps down as NVIDIA president; Spark Speech Large Model SparkAudio 1.0 officially launches API service; Google launches Gemini4Hydrogen</title>
+      <link>https://news.aibase.com/daily/32319</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we bring you trending topics in AI, focus on developers, and help you gain insight into tech trends and learn about innovative AI product applications. Click to learn about new AI products: https://app.aibase.com/zh1. NVIDIA founder Jensen Huang steps down as president. This article reveals the complex dual crisis of geopolitics and personal ethics behind Jensen Huang's resignation, highlighting that AI computing power has become the focus of great power competition. The official clarifies the model matrix</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32319</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202606031122196331_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 13 Nov 2026 08:56:02 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: DeepSeek limits usage due to insufficient compute; Alibaba Qwen releases Qwen4-Max; Tencent Hunyuan releases Hy4flash model; Doubao App launches store-finding feature</title>
+      <link>https://news.aibase.com/daily/32342</link>
+      <description>AI Daily focuses daily on AI hotspots, technology trends, and innovative product applications. This issue highlights: Doubao App launches its "Find a Store" feature; merchants can mark locations on maps in batches, and users can complete store finding, price comparison, group-buy ordering, and one-click navigation within AI chat, forming a closed loop. Doubao integrates map layers into AI chat, consolidating the process from information acquisition to in-store consumption in a single interface and shortening the consumption path.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32342</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1116/6393043555004248562833377.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 16 Nov 2026 09:12:45 +0000</pubDate>
+      <dc:creator>AIbase基地</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Gemini Notebook Launches Website Generation Feature; Anthropic to Impose Strict Stock Sale Restrictions on Employees; Apple Smart Glasses Prototype Leaked</title>
+      <link>https://news.aibase.com/daily/32359</link>
+      <description>This issue of AI Daily rounds up AI hot topics, developer trends, and innovative applications. The top story is Sam Altman responding to Jensen Huang's departure, saying NVIDIA and the AI industry will be fine, aiming to stabilize market expectations and emphasizing that AI demand and revenue have not been affected by the personnel turmoil; it also combines NVIDIA's hundred-billion-dollar-scale guarantee for OpenAI data centers, demonstrating industry confidence.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32359</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/thumb/2026/1117/26111704370311764296.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 17 Nov 2026 08:37:07 +0000</pubDate>
+      <dc:creator>AIbase基地</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Tencent open-sources Hy4 flash; Microsoft releases image model MAI Image 2.7; OpenAI officially announces GPT-6.2 Astra and Sol</title>
+      <link>https://news.aibase.com/daily/32384</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we present trending topics in the AI field, focusing on developers, helping you understand technology trends and learn about innovative AI product applications. Click to learn about new AI products: https://app.aibase.com/zh1. Tencent has open-sourced Hy4flash: a 224B large model placed on GitHub, available for everyone to download. Tencent Hunyuan enters open source with cost-effectiveness, and Hy4flash's 224B sparse architecture only</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32384</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1118/6393061303550504992194639.png" length="0" type="image/png"/>
+      <pubDate>Wed, 18 Nov 2026 08:13:49 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Volcano Engine Launches SeedRealtime 1.0 API; Tencent Sharply Cuts Yuanbao Investment; OpenAI's First AI Hardware May Ship by Year-End</title>
+      <link>https://news.aibase.com/daily/32414</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we present trending topics in the AI field, focusing on developers, helping you gain insight into technology trends and learn about innovative AI product applications. For fresh AI products, click to learn more: https://app.aibase.com/zh1. 1. Volcano Engine launches the Doubao real-time audio and video call model SeedRealtime1.0 API. Volcano Engine officially launches the Doubao real-time audio and video call model SeedRealtime1</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32414</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202609031357441837_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 19 Nov 2026 08:47:14 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: ChatGPT launches real-time dictation; Google homepage adds AI search sidebar; WeChat to mandate AI short dramas submit generation proof starting in December</title>
+      <link>https://news.aibase.com/daily/32445</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we present the hottest content in the AI field, focusing on developers, helping you gain insight into technology trends and learn about innovative AI product applications. Click to learn about fresh AI products: https://app.aibase.com/zh1. 1. ChatGPT voice input gets a major upgrade: launches real-time dictation, removes the 10-minute limit, and is gradually rolling out across all platforms. OpenAI adds a real-time dictation feature to ChatGPT, enabling speaking while...</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32445</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202412271704357904_2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 20 Nov 2026 08:13:30 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: SenseTime open-sources SenseNova U1.6; GPT-6.2 Sol fully lands on ChatGPT; Anthropic launches Claude Ship beta</title>
+      <link>https://news.aibase.com/daily/32501</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we present hot topics in the AI field, focusing on developers to help you gain insight into technology trends and learn about innovative AI product applications. Click to learn about new AI products: https://app.aibase.com/zh 1. Say goodbye to gacha-style AI image generation! Its 'independent testing feeds back into the main platform' strategy is pragmatic, but cross-scenario execution reliability and the depth of the third-party service ecosystem still await verification.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32501</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1124/6393112571444445815551576.png" length="0" type="image/png"/>
+      <pubDate>Tue, 24 Nov 2026 08:26:06 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+  </channel>
+</rss>

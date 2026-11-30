@@ -1,0 +1,7 @@
+ai {
+    https://www.youtube.com/@maryamsadeghi-ai
+}  
+
+war {
+    https://www.youtube.com/@Golden_Simorgh
+}

@@ -263,7 +263,8 @@ def build_rss(
     """Build a standards-compliant RSS 2.0 feed and return it as a string."""
     fg = FeedGenerator()
     fg.title(title)
-    fg.link(href=link if _is_http_url(link) else _default_feed_link(), rel="alternate")
+    fg.link(href=link if _is_http_url(link)
+            else _default_feed_link(), rel="alternate")
     fg.description(description or title)
     fg.language(language or "en")
     fg.lastBuildDate(datetime.now(timezone.utc))
@@ -409,7 +410,8 @@ README_LINKS_END = "<!-- AUTO:FEED-LINKS:END -->"
 
 
 def _md_ref(prefix: str, name: str) -> str:
-    slug = re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-") or "unnamed"
+    slug = re.sub(r"[^a-z0-9]+", "-", (name or "").lower()
+                  ).strip("-") or "unnamed"
     return f"{prefix}-{slug}"
 
 
@@ -423,9 +425,10 @@ def _raw_feed_base() -> str:
     repo = os.environ.get("GITHUB_REPOSITORY", "Abdulhossein/RSS-Fetcher")
     if not _SAFE_REPO.fullmatch(repo):
         repo = "Abdulhossein/RSS-Fetcher"
-    ref = os.environ.get("GITHUB_REF_NAME") or os.environ.get("GITHUB_REF", "main")
+    ref = os.environ.get("GITHUB_REF_NAME") or os.environ.get(
+        "GITHUB_REF", "main")
     if ref.startswith("refs/heads/"):
-        ref = ref[len("refs/heads/") :]
+        ref = ref[len("refs/heads/"):]
     if not _SAFE_REF.fullmatch(ref) or ".." in ref:
         ref = "main"
     return f"https://raw.githubusercontent.com/{repo}/refs/heads/{ref}"
@@ -480,7 +483,8 @@ def update_readme(
     feeds_block = "\n".join(rows)
 
     text = README_PATH.read_text(encoding="utf-8")
-    text = _replace_marked(text, README_FEEDS_START, README_FEEDS_END, feeds_block)
+    text = _replace_marked(text, README_FEEDS_START,
+                           README_FEEDS_END, feeds_block)
     text = _replace_marked(
         text, README_LINKS_START, README_LINKS_END, "\n".join(links)
     )
@@ -578,7 +582,8 @@ def run() -> None:
             )
             out_path = _safe_feed_path(SITES_DIR, plugin.name)
             if out_path is None:
-                print(f"  ⚠ Unsafe plugin name '{plugin.name}' – skipped write")
+                print(
+                    f"  ⚠ Unsafe plugin name '{plugin.name}' – skipped write")
                 continue
             _write_text(out_path, rss_content)
             print(f"  ✓ sites/{plugin.name}.xml  ({len(items)} items)")

@@ -7,14 +7,31 @@ root) to fetch the HTML listing pages. This bypasses Cloudflare even when
 plain requests / curl_cffi / cloudscraper are blocked, because it falls back
 to real browser engines (Playwright / Selenium / undetected-chromedriver).
 
+In addition to the listing pages, this now visits each article's own page
+to pull the FULL body text, which is used for two things:
+    - <content:encoded>  -- the complete article, as simple paragraph HTML
+    - <description>      -- a short, informative summary generated from the
+                             full text with a pure-Python (no AI, no network
+                             call) extractive summarizer, instead of the
+                             site's own short excerpt
+
+If the full-text fetch fails for a given article (bot-blocked, article
+removed, etc.) the plugin falls back to the listing page's excerpt exactly
+as before, so a single failed article never breaks the whole run.
+
 Prefixed with `_` so rss_fetcher's loader skips it.
 """
 
 from __future__ import annotations
 
+import pickle
+import re
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
+from html import escape as _html_escape
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 from urllib.parse import urljoin
@@ -35,10 +52,41 @@ except ImportError as e:
         f"Original error: {e}"
     )
 
+try:
+    import requests as _requests
+except ImportError:  # pragma: no cover - requests is a project-wide dependency
+    _requests = None
+
 
 # ---- Session state: cache which bypass method actually worked ----
 _WORKING_METHOD = None
 _WORKING_METHOD_NAME: Optional[str] = None
+
+# ---- Module-level article full-text cache (shared across the 4 plugins) ----
+# keyed by article URL; value is (summary, content_html). Persisted to
+# cache/drweil_articles.pkl so repeat runs don't re-fetch every article.
+_ARTICLE_TEXT_CACHE: Dict[str, tuple[Optional[str], Optional[str]]] = {}
+_ARTICLE_CACHE_PATH = _PROJECT_ROOT / "cache" / "drweil_articles.pkl"
+_ARTICLE_CACHE_LOCK = threading.Lock()
+
+
+def _load_article_cache() -> None:
+    global _ARTICLE_TEXT_CACHE
+    try:
+        if _ARTICLE_CACHE_PATH.exists():
+            with open(_ARTICLE_CACHE_PATH, "rb") as fh:
+                _ARTICLE_TEXT_CACHE = pickle.load(fh)
+    except Exception as e:
+        print(f"[drweil] failed to load article cache: {e}")
+
+
+def _save_article_cache() -> None:
+    try:
+        _ARTICLE_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        with open(_ARTICLE_CACHE_PATH, "wb") as fh:
+            pickle.dump(_ARTICLE_TEXT_CACHE, fh)
+    except Exception as e:
+        print(f"[drweil] failed to save article cache: {e}")
 
 
 def _looks_valid(html: Optional[str]) -> bool:
@@ -52,20 +100,210 @@ def _looks_valid(html: Optional[str]) -> bool:
         return False
     if "just a moment" in low and "challenge" in low:
         return False
+    # Persian Cloudflare interstitial ("چند لحظه صبر کنید..." = "wait a
+    # moment...") served to some regions instead of the English one.
+    if "چند لحظه صبر کنید" in html:
+        return False
     return True
+
+
+# ===========================================================================
+# Cloudflare clearance session (headed undetected-chromedriver pass)
+# ===========================================================================
+# drweil.com serves a Persian Cloudflare interstitial ("چند لحظه صبر کنید...")
+# to some regions/IPs. Headless browsers never solve it, but ONE headed
+# undetected-chromedriver pass earns a `cf_clearance` cookie (~1 year expiry).
+# We cache that cookie + the browser's real User-Agent (the UA MUST match the
+# browser that earned the cookie) and reuse them with a plain requests.Session
+# for every listing/article page. On 403/challenge we re-earn the cookie.
+# ---------------------------------------------------------------------------
+_CF_SESSION: Optional["_requests.Session"] = None
+_CF_UA: Optional[str] = None
+_CF_LOCK = threading.Lock()
+_CF_EARN_ATTEMPTED = False  # only launch the headed browser once per process
+_CF_CACHE_PATH = _PROJECT_ROOT / "cache" / "drweil_cf.pkl"
+# Only DEFINITIVE challenge markers. `challenge-platform` / `cf-chl` are NOT
+# included: Cloudflare injects the challenge-platform script into every page
+# it serves (even after clearance), so those would make valid pages look like
+# challenges and the headed pass would never "clear".
+_CF_CHALLENGE_MARKERS = (
+    "چند لحظه صبر کنید",          # Persian interstitial title
+    "cf-browser-verification",
+    "checking your browser",
+    "just a moment",
+)
+
+
+def _is_challenge(html: Optional[str]) -> bool:
+    if not html:
+        return True
+    low = html.lower()
+    return any(m in low for m in _CF_CHALLENGE_MARKERS)
+
+
+def _load_cf_session() -> bool:
+    """Restore a previously-earned cf_clearance cookie + UA from cache/."""
+    global _CF_SESSION, _CF_UA
+    try:
+        if not _CF_CACHE_PATH.exists():
+            return False
+        with open(_CF_CACHE_PATH, "rb") as fh:
+            data = pickle.load(fh)
+        cookie = data.get("cf_clearance")
+        ua = data.get("ua")
+        if not cookie or not ua:
+            return False
+        sess = _requests.Session()
+        sess.cookies.set("cf_clearance", cookie, domain=".drweil.com")
+        sess.headers.update({
+            "User-Agent": ua,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
+        })
+        _CF_SESSION = sess
+        _CF_UA = ua
+        return True
+    except Exception as e:
+        print(f"[drweil] failed to load cached cf session: {e}")
+        return False
+
+
+def _save_cf_session(cookie: str, ua: str) -> None:
+    try:
+        _CF_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        with open(_CF_CACHE_PATH, "wb") as fh:
+            pickle.dump({"cf_clearance": cookie, "ua": ua}, fh)
+    except Exception as e:
+        print(f"[drweil] failed to cache cf session: {e}")
+
+
+def _earn_cf_session() -> bool:
+    """
+    Run ONE headed undetected-chromedriver pass against drweil.com to solve
+    the Cloudflare challenge and capture cf_clearance + the real UA. Returns
+    True on success and populates the module-level _CF_SESSION/_CF_UA.
+    """
+    global _CF_SESSION, _CF_UA, _CF_EARN_ATTEMPTED
+
+    if _CF_EARN_ATTEMPTED:
+        return False
+    _CF_EARN_ATTEMPTED = True
+
+    try:
+        import undetected_chromedriver as uc
+    except ImportError:
+        print("[drweil] undetected_chromedriver not installed — "
+              "cannot earn cf_clearance")
+        return False
+
+    for attempt in range(1, 4):
+        driver = None
+        try:
+            # ChromeOptions objects cannot be reused across uc.Chrome() calls.
+            options = uc.ChromeOptions()
+            options.add_argument("--window-size=1280,900")
+            options.add_argument("--disable-blink-features=AutomationControlled")
+            options.add_argument("--no-first-run")
+            options.add_argument("--no-default-browser-check")
+            # Headed (not headless) — headless never solves this challenge.
+            driver = uc.Chrome(options=options)
+            driver.get("https://www.drweil.com/")
+
+            # Wait until the Persian challenge disappears (up to ~60 s).
+            deadline = time.time() + 60
+            while time.time() < deadline:
+                try:
+                    src = driver.page_source
+                except Exception:
+                    src = ""
+                if not _is_challenge(src):
+                    break
+                time.sleep(2)
+
+            src = driver.page_source
+            if _is_challenge(src):
+                print(f"[drweil] attempt {attempt}: challenge not cleared")
+                continue
+
+            cookie = None
+            for c in driver.get_cookies():
+                if c.get("name") == "cf_clearance" and c.get("value"):
+                    cookie = c["value"]
+                    break
+            if not cookie:
+                print(f"[drweil] attempt {attempt}: no cf_clearance cookie")
+                continue
+
+            ua = driver.execute_script("return navigator.userAgent")
+            if not ua:
+                print(f"[drweil] attempt {attempt}: could not read UA")
+                continue
+
+            sess = _requests.Session()
+            sess.cookies.set("cf_clearance", cookie, domain=".drweil.com")
+            sess.headers.update({
+                "User-Agent": ua,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "en-US,en;q=0.9",
+            })
+            _CF_SESSION = sess
+            _CF_UA = ua
+            _save_cf_session(cookie, ua)
+            print(f"[drweil] ✓ earned cf_clearance (attempt {attempt})")
+            return True
+        except Exception as e:
+            print(f"[drweil] attempt {attempt} failed: {e}")
+        finally:
+            if driver is not None:
+                try:
+                    driver.quit()
+                except Exception:
+                    pass
+            time.sleep(5)
+
+    return False
+
+
+def _cf_fetch(url: str) -> Optional[str]:
+    """Fetch a URL through the cached cf_clearance requests session."""
+    if _CF_SESSION is None:
+        return None
+    try:
+        resp = _CF_SESSION.get(url, timeout=30)
+        if resp.status_code == 200 and not _is_challenge(resp.text):
+            return resp.text
+        return None
+    except Exception as e:
+        print(f"[drweil] cf session request failed for {url}: {e}")
+        return None
 
 
 def _fetch_html(url: str) -> Optional[str]:
     """
-    Fetch HTML through antibot_bypass, reusing the method that worked before.
+    Fetch HTML, preferring the cached cf_clearance session (fast path),
+    then falling back to the antibot METHODS loop, and re-earning the
+    cookie on 403/challenge.
 
     We deliberately do NOT call antibot_bypass.get_html() because its cache
     key is per-domain (drweil.com.pkl), which would return page 1's HTML for
-    every paginated URL. We drive METHODS ourselves and validate content.
-    """
-    global _WORKING_METHOD, _WORKING_METHOD_NAME
+    every paginated/article URL. We drive METHODS ourselves and validate
+    content instead.
 
-    # Fast path — reuse previously successful method
+    The headed cookie-earning pass runs only once per process (guarded by
+    _CF_EARN_ATTEMPTED and _CF_LOCK). After the cookie is earned, all
+    subsequent fetches use the plain requests.Session with that cookie + UA.
+    """
+    global _WORKING_METHOD, _WORKING_METHOD_NAME, _CF_SESSION
+
+    # Fast path 1 — cached cf_clearance session (no browser needed)
+    if _CF_SESSION is not None:
+        html = _cf_fetch(url)
+        if _looks_valid(html):
+            return html
+        print("[drweil] cf session returned challenge/error — re-earning…")
+        _CF_SESSION = None
+
+    # Fast path 2 — reuse previously successful antibot method
     if _WORKING_METHOD is not None:
         try:
             html = _WORKING_METHOD(url)
@@ -78,7 +316,7 @@ def _fetch_html(url: str) -> Optional[str]:
         _WORKING_METHOD = None
         _WORKING_METHOD_NAME = None
 
-    # Slow path — try every method
+    # Slow path — try every antibot method
     for method in antibot_bypass.METHODS:
         name = method.__name__
         try:
@@ -90,13 +328,201 @@ def _fetch_html(url: str) -> Optional[str]:
         if _looks_valid(html):
             _WORKING_METHOD = method
             _WORKING_METHOD_NAME = name
-            print(f"[drweil] ✓ {name} worked")
+            print(f"[drweil] OK {name} worked")
             return html
 
         size = len(html) if html else 0
-        print(f"[drweil] ✗ {name} ({size} bytes)")
+        print(f"[drweil] FAIL {name} ({size} bytes)")
+
+    # Last resort — earn a fresh cf_clearance cookie with a headed browser
+    # and retry through the session. Guarded by a lock so concurrent
+    # full-text workers don't all launch browsers at once.
+    with _CF_LOCK:
+        if _CF_SESSION is None:
+            if not _earn_cf_session():
+                return None
+        html = _cf_fetch(url)
+        if _looks_valid(html):
+            return html
+        _CF_SESSION = None
 
     return None
+
+
+# ===========================================================================
+# Full-article extraction (new)
+# ===========================================================================
+# Tried in order; the first one that yields a reasonably long block of text
+# wins. "[itemprop='articleBody']" is tried first because the listing pages
+# already use schema.org BlogPosting microdata, and WordPress sites built on
+# the same schema almost always mark the body the same way on the article
+# page itself. The rest are generic WordPress/blog fallbacks in case that
+# particular page doesn't carry the microdata.
+_ARTICLE_BODY_SELECTORS = (
+    '[itemprop="articleBody"]',
+    "div.entry-content",
+    "div.post-content",
+    "div.article-content",
+    "div.single-post-content",
+    "div.article-body",
+    "div.content-body",
+    "article",
+)
+
+# Stripped out of whatever body container we find, before pulling text —
+# navigation, share buttons, related-content blocks, ads, comments, etc.
+_STRIP_SELECTORS = (
+    "script", "style", "noscript", "iframe", "form", "nav", "aside",
+    ".share", ".sharing", ".social-share", ".social-icons", ".share-buttons",
+    ".related-posts", ".related-articles", ".you-may-also-like",
+    ".newsletter-signup", ".newsletter", ".advertisement", ".ad", ".ads",
+    ".author-bio", ".comments", "#comments", ".tags", ".post-tags",
+)
+
+MIN_BODY_CHARS = 200  # below this, treat the selector match as a false hit
+
+
+def _clean_article_container(container) -> None:
+    for sel in _STRIP_SELECTORS:
+        for el in container.select(sel):
+            el.decompose()
+
+
+def _extract_full_article(html: str) -> Optional[Dict[str, str]]:
+    """
+    Parse an article page and return its full body as both plain text
+    (for summarization) and simple paragraph HTML (for <content:encoded>).
+    Returns None if no recognizable article body is found.
+    """
+    soup = BeautifulSoup(html, "lxml")
+
+    container = None
+    for sel in _ARTICLE_BODY_SELECTORS:
+        found = soup.select_one(sel)
+        if found and len(found.get_text(strip=True)) >= MIN_BODY_CHARS:
+            container = found
+            break
+
+    if container is None:
+        return None
+
+    _clean_article_container(container)
+
+    paragraphs: List[str] = []
+    for el in container.find_all(["p", "li", "h2", "h3", "blockquote"]):
+        text = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+        if text:
+            paragraphs.append(text)
+
+    if not paragraphs:
+        # Container had no <p>/<li>/<h2-3> children at all (unusual markup) —
+        # fall back to raw line-split text rather than giving up entirely.
+        raw = container.get_text("\n", strip=True)
+        paragraphs = [
+            re.sub(r"\s+", " ", ln).strip()
+            for ln in raw.split("\n") if ln.strip()
+        ]
+        paragraphs = [p for p in paragraphs if p]
+
+    if not paragraphs:
+        return None
+
+    plain_text = "\n\n".join(paragraphs)
+    html_content = "".join(f"<p>{_html_escape(p)}</p>" for p in paragraphs)
+
+    return {"text": plain_text, "html": html_content}
+
+
+# ===========================================================================
+# Pure-Python extractive summarizer (English only -- these are
+# English-language sites, so no language detection is needed here)
+# ===========================================================================
+_STOPWORDS = {
+    "the", "a", "an", "and", "or", "but", "is", "are", "was", "were", "be",
+    "been", "being", "to", "of", "in", "on", "for", "with", "that", "this",
+    "it", "as", "at", "by", "from", "we", "you", "i", "they", "he", "she",
+    "its", "their", "our", "your", "so", "not", "do", "does", "did", "have",
+    "has", "had", "will", "would", "can", "could", "just", "about", "if",
+    "then", "than", "there", "here", "what", "which", "who", "when", "while",
+    "these", "those", "such", "also", "into", "more", "most", "some", "any",
+    "all", "each", "other", "over", "under", "after", "before", "between",
+}
+
+_SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
+_WORD_RE = re.compile(r"[A-Za-z']+")
+
+# Common abbreviations that end in a period but are NOT sentence
+# boundaries -- "Dr." shows up constantly on this particular site
+# ("Dr. Weil recommends...") and would otherwise get mis-split into an
+# orphan "Dr." fragment, silently dropping the honorific from summaries.
+_ABBREVIATIONS = (
+    "dr", "mr", "mrs", "ms", "prof", "sr", "jr", "st", "vs",
+    "etc", "e.g", "i.e", "fig", "no",
+)
+
+
+def _protect_abbreviations(text: str) -> str:
+    """Replace the space after a known abbreviation with a sentinel byte
+    so the sentence splitter (which only looks for whitespace) skips it."""
+    for abbr in _ABBREVIATIONS:
+        text = re.sub(
+            rf"\b({re.escape(abbr)})\.\s+",
+            lambda m: f"{m.group(1)}.\x00",
+            text,
+            flags=re.IGNORECASE,
+        )
+    return text
+
+
+def _split_sentences(text: str) -> List[str]:
+    protected = _protect_abbreviations(text.strip())
+    parts = _SENTENCE_SPLIT_RE.split(protected)
+    return [p.replace("\x00", " ").strip() for p in parts if p.strip()]
+
+
+def _tokenize_words(text: str) -> List[str]:
+    return [
+        w.lower() for w in _WORD_RE.findall(text)
+        if w.lower() not in _STOPWORDS and len(w) > 2
+    ]
+
+
+def summarize_article(text: str, max_sentences: int = 3) -> str:
+    """
+    Extractive summary with plain Python: score each sentence by the
+    frequency of its (non-stopword) words relative to the whole article,
+    with a small bonus for the opening sentences (articles tend to state
+    their point up front), then keep the top sentences in original order.
+    """
+    text = (text or "").strip()
+    if not text:
+        return ""
+
+    sentences = _split_sentences(text)
+    if len(sentences) <= max_sentences:
+        return " ".join(sentences)
+
+    freq: Dict[str, int] = {}
+    for w in _tokenize_words(text):
+        freq[w] = freq.get(w, 0) + 1
+    if not freq:
+        return sentences[0]
+
+    max_freq = max(freq.values())
+    for w in freq:
+        freq[w] = freq[w] / max_freq
+
+    scored = []
+    for idx, sent in enumerate(sentences):
+        words = _tokenize_words(sent)
+        score = (sum(freq.get(w, 0.0) for w in words) / len(words)) if words else 0.0
+        if idx < 2:
+            score *= 1.15  # lede bias
+        scored.append((idx, score, sent))
+
+    top = sorted(scored, key=lambda t: t[1], reverse=True)[:max_sentences]
+    top_in_order = sorted(top, key=lambda t: t[0])
+    return " ".join(s for _, _, s in top_in_order)
 
 
 class DrWeilBasePlugin:
@@ -116,6 +542,12 @@ class DrWeilBasePlugin:
     )
     MAX_PAGES = 6
     PAGE_DELAY = 1.5
+
+    # Full-text extraction settings. Can be overridden per-subclass if a
+    # particular feed should skip the extra per-article fetch.
+    FETCH_FULL_TEXT = True
+    FULLTEXT_DELAY = 1.0
+    SUMMARY_SENTENCES = 3
 
     def get_items(self) -> List[Dict[str, Any]]:
         items: List[Dict[str, Any]] = []
@@ -213,11 +645,17 @@ class DrWeilBasePlugin:
                 "title": "Cover image",
             })
 
+        content: Optional[str] = None
+        if self.FETCH_FULL_TEXT and link:
+            fulltext_description, content = self._fetch_full_article(link)
+            if fulltext_description:
+                description = fulltext_description
+
         return {
             "title":       title,
             "link":        link,
             "description": description or title,
-            "content":     None,
+            "content":     content,
             "pubDate":     pub_date,
             "author":      author,
             "guid":        link,
@@ -226,6 +664,47 @@ class DrWeilBasePlugin:
             "enclosures":  enclosures,
             "extra":       {},
         }
+
+    def _fetch_full_article(self, link: str) -> tuple[Optional[str], Optional[str]]:
+        """
+        Visit the article's own page, pull the full body, and return
+        (summary, content_html). Either element may be None if the fetch
+        or extraction failed -- callers should keep their existing
+        listing-page excerpt as a fallback in that case.
+
+        Results are cached in the module-level _ARTICLE_TEXT_CACHE so the
+        four DrWeil plugins share one fetch per article across runs.
+        """
+        with _ARTICLE_CACHE_LOCK:
+            if link in _ARTICLE_TEXT_CACHE:
+                return _ARTICLE_TEXT_CACHE[link]
+
+        summary: Optional[str] = None
+        content_html: Optional[str] = None
+        try:
+            html = _fetch_html(link)
+            if html:
+                extracted = _extract_full_article(html)
+                if extracted:
+                    content_html = extracted["html"]
+                    summary = summarize_article(
+                        extracted["text"], max_sentences=self.SUMMARY_SENTENCES
+                    )
+                else:
+                    print(f"[{self.name}] no article body found on {link}")
+            else:
+                print(f"[{self.name}] full-text fetch failed for {link}")
+        except Exception as e:
+            print(f"[{self.name}] full-text extraction error on {link}: {e}")
+        finally:
+            # Be a polite crawler: one extra request per article on top of
+            # the listing-page requests, so pace it the same way.
+            time.sleep(self.FULLTEXT_DELAY)
+
+        with _ARTICLE_CACHE_LOCK:
+            _ARTICLE_TEXT_CACHE[link] = (summary, content_html)
+            _save_article_cache()
+        return summary, content_html
 
     @staticmethod
     def _image_mime(url: str) -> str:
@@ -257,14 +736,20 @@ class DrWeilBasePlugin:
         return datetime.now(timezone.utc)
 
 
+# ---- Module-load hook: restore cached cf session + article cache ----
+_load_article_cache()
+_load_cf_session()
+
+
 def run_interactive_test(plugin: "DrWeilBasePlugin", limit: int = 3) -> None:
     print("=" * 72)
     print(f"Interactive Test – {type(plugin).__name__}")
     print("=" * 72)
-    print(f"Plugin     : {plugin.name}")
-    print(f"URL        : {plugin.url}")
-    print(f"Categories : {plugin.categories}")
-    print(f"Methods    : {len(antibot_bypass.METHODS)}")
+    print(f"Plugin         : {plugin.name}")
+    print(f"URL            : {plugin.url}")
+    print(f"Categories     : {plugin.categories}")
+    print(f"Full-text      : {'on' if plugin.FETCH_FULL_TEXT else 'off'}")
+    print(f"Methods        : {len(antibot_bypass.METHODS)}")
     print("-" * 72)
 
     try:
@@ -288,6 +773,9 @@ def run_interactive_test(plugin: "DrWeilBasePlugin", limit: int = 3) -> None:
         print(f"Author      : {item.get('author')}")
         print(f"Categories  : {item.get('categories')}")
         print(f"Image       : {item.get('image')}")
+        content = item.get("content") or ""
+        print(f"Full text   : {len(content)} chars"
+              + (" (extracted)" if content else " (not available, used excerpt)"))
         desc = item.get("description") or ""
         if len(desc) > 200:
             desc = desc[:200] + " ..."

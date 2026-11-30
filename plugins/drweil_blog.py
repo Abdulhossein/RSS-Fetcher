@@ -62,6 +62,9 @@ def interactive_test():
         print(f"Date        : {item.get('pubDate')}")
         print(f"Categories  : {item.get('categories')}")
         print(f"Image       : {item.get('image')}")
+        content = item.get("content") or ""
+        print(f"Full text   : {len(content)} chars"
+              + (" (extracted)" if content else " (not available, used excerpt)"))
         desc = item.get("description") or ""
         if len(desc) > 200:
             desc = desc[:200] + " ..."
