@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:03:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:01:14 +0000</lastBuildDate>
     <item>
       <title>Baidu Open-Sources ERNIE 5.5 Flash Preview to Reshape Long-Horizon AI Programming Paradigm with Test-Driven Development</title>
       <link>https://news.aibase.com/news/32521</link>
@@ -215,7 +215,7 @@
     <item>
       <title>NVIDIA Open-Sources Nemotron-Labs-Image-30B-A3B Image Generation Model: 30B-Parameter MoE Architecture, Beats GPT Image2 on Multiple Benchmarks</title>
       <link>https://news.aibase.com/news/32540</link>
-      <description>NVIDIA has publicly released the weights for Nemotron-Labs-Image-30B-A3B on Hugging Face. The model uses a MoE architecture, with a total of 30 billion parameters and only 3 billion activated, making it more friendly to local hardware; it is an autoregressive image generation model and also the core raster rendering engine of the new framework Nemotron-Labs-VisualCreation. The framework upholds the concept of "pixels as code," and can both generate expressive images and also produce...</description>
+      <description>NVIDIA recently quietly released the weights of the Nemotron-Labs-Image-30B-A3B model on the Hugging Face platform. The model uses a mixture-of-experts (MoE) architecture, with 30 billion total parameters, but only 3 billion parameters are activated during use, making it more suitable for local hardware. Nemotron-Labs-Image-30B-A3B is an autoregressive image generation model and the core raster rendering engine of NVIDIA's new framework, Nemotron-Labs-VisualCreation. The framework follows the "Pixel as Code" philosophy and can not only generate expressive images but also produce editable visual outputs, including web pages, slides, documents, charts, and scientific illustrations. The model is built on Nemotron3Nano and follows the Nemotron-H hybrid design, combining Mamba-2 state-space layers with traditional attention mechanisms. It also underwent progressive mid-training and Group...</description>
       <guid isPermaLink="true">https://news.aibase.com/news/32540</guid>
       <category>Chinese</category>
       <category>tech</category>
@@ -659,7 +659,7 @@
     <item>
       <title>Claude Refuses to Assist with GTA6 PC Port, Developers Turn to Local AI</title>
       <link>https://news.aibase.com/news/32585</link>
-      <description>Anthropic has added restrictions to Claude, prohibiting it from assisting with remakes of existing video games, as well as potentially infringing game clones, reverse engineering, and similar activities. As a result, developers involved in the unofficial PC port of GTA6 can no longer use Claude for assistance. Previously, an Xbox installation package for GTA6 leaked, and some developers attempted to reverse engineer it and port it to PC. X user Pixel VI said that Claude has refused to assist with such porting attempts.</description>
+      <description>According to reports, Anthropic has imposed additional restrictions on Claude, barring it from assisting in recreating existing video games, as well as game clones, reverse engineering, and other work that may involve intellectual property infringement. As a result, developers involved in an unofficial PC port project for GTA 6 are unable to continue using Claude for related work. Previously, after the Xbox version installation package for GTA 6 leaked, some developers tried to port the game to PC through reverse engineering. According to X user Pixel VI, Claude now refuses to assist with such porting attempts. At the same time, game publisher Take-Two Interactive has issued DMCA takedown requests for more than 3,000 repositories on GitHub related to unauthorized PC ports made using the leaked Xbox files. Facing restrictions on cloud AI services and code repository takedowns, some...</description>
       <guid isPermaLink="true">https://news.aibase.com/news/32585</guid>
       <category>Chinese</category>
       <category>tech</category>
@@ -1019,7 +1019,7 @@
     <item>
       <title>Dou Xiaobao Pocket AI Terminal Released: Wear Doubao on Your Wrist Starting at 999 Yuan, with a Retractable and Rotating Camera</title>
       <link>https://news.aibase.com/news/32620</link>
-      <description>The Dou Xiaobao Pocket AI Terminal has been released, with a standard edition and a PANDAER co-branded edition. The 2GB+16GB model is priced at 999 yuan at retail and 799 yuan on crowdfunding, and will ship in mid-January 2027. The watch form factor supports wrist wearing, neck hanging, and handheld use, combining communication, photography, and AI interaction. The standard edition has cat ears, while the co-branded edition features panda elements. It has a square screen with a side knob and is aimed at teenagers. It has a retractable camera, a 2.14-inch AMOLED display (480×480), and can be used to view messages and more.</description>
+      <description>Dou Xiaobao Pocket AI Terminal officially launched, offering a standard version and a PANDAER co-branded edition. The 2GB+16GB version retails for 999 yuan and has a crowdfunding price of 799 yuan, with shipping starting in mid-January 2027. Although it takes the form of a watch, it can be worn flexibly: in addition to wrist wear, it also supports neck hanging and handheld use, so you can switch based on the scenario while covering communication, photography, and AI interaction. The standard version's shell features a cat-ear design, while the co-branded edition adds panda elements. Both come with a square screen and a side knob, aimed at teen users. The pull-out camera is a clever touch The screen is a 2.14-inch AMOLED (480 x 480), letting you view messages, use apps, and interact with the AI assistant. The camera is a pull-out 5MP single camera that rotates 90° forward and 90°...</description>
       <guid isPermaLink="true">https://news.aibase.com/news/32620</guid>
       <category>Chinese</category>
       <category>tech</category>
