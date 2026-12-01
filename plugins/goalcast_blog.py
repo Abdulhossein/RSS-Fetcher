@@ -41,6 +41,7 @@ from __future__ import annotations
 import json
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 from urllib.parse import urljoin
@@ -194,6 +195,11 @@ class GoalcastBlogPlugin(BasePlugin):
     MAX_PAGES = 20
     PAGE_DELAY = 1.0
 
+    # How many article pages to fetch concurrently when expanding short
+    # excerpts. The RSC payload can contain hundreds of posts, but we only
+    # expand the ones we actually keep (max_items), so this bounds the work.
+    SUMMARY_WORKERS = 6
+
     headers = {
         "User-Agent": (
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -244,6 +250,11 @@ class GoalcastBlogPlugin(BasePlugin):
                     unique.append(item)
                     if len(unique) >= self.max_items:
                         break
+                # Expand short excerpts concurrently, only for the items we
+                # actually keep. The RSC payload can hold hundreds of posts,
+                # so expanding every one serially would waste huge time on
+                # entries that get truncated away.
+                self._expand_summaries(unique)
                 print(f"[{self.name}] done: {len(unique)} items "
                       f"in {time.time() - started_at:.0f}s")
                 return unique
@@ -251,6 +262,35 @@ class GoalcastBlogPlugin(BasePlugin):
         # ---- Fallback: HTML paging (currently re-serves page 1) ----
         print(f"[{self.name}] RSC payload empty — falling back to HTML paging")
         return self._get_items_html_fallback(started_at)
+
+    def _expand_summaries(self, items: List[Dict[str, Any]]) -> None:
+        """Expand short excerpts for many items concurrently.
+
+        Each item's ``description`` is replaced with a longer summary pulled
+        from the article page when the listing excerpt is too short. The
+        fetch is done in a thread pool so the per-article network cost is
+        paid in parallel rather than serially.
+        """
+        if not items:
+            return
+
+        def _expand(item: Dict[str, Any]) -> None:
+            link = item.get("link")
+            if not link:
+                return
+            description = item.get("description") or ""
+            item["description"] = expand_summary(
+                description,
+                link,
+                lambda article_url: _http_get_with_retry(
+                    article_url, self.headers
+                ),
+                self.name,
+            )
+
+        workers = max(1, min(self.SUMMARY_WORKERS, len(items)))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            list(pool.map(_expand, items))
 
     def _get_items_html_fallback(
         self, started_at: float
@@ -296,6 +336,9 @@ class GoalcastBlogPlugin(BasePlugin):
                 break
             if page < self.MAX_PAGES:
                 time.sleep(self.PAGE_DELAY)
+
+        # Expand short excerpts concurrently for the items we kept.
+        self._expand_summaries(items)
 
         print(f"[{self.name}] done: {len(items)} items across "
               f"{pages_crawled} page(s) in {time.time() - started_at:.0f}s")
@@ -424,14 +467,6 @@ class GoalcastBlogPlugin(BasePlugin):
             extra["read_time_minutes"] = read_time
 
         description = (entry.get("excerpt") or title).strip()
-        description = expand_summary(
-            description,
-            link,
-            lambda article_url: _http_get_with_retry(
-                article_url, self.headers
-            ),
-            self.name,
-        )
 
         return {
             "title":       title,
@@ -521,14 +556,7 @@ class GoalcastBlogPlugin(BasePlugin):
             if read_time is not None:
                 extra["read_time_minutes"] = read_time
 
-            description = expand_summary(
-                description or title,
-                link,
-                lambda article_url: _http_get_with_retry(
-                    article_url, self.headers
-                ),
-                self.name,
-            )
+            description = description or title
 
             items.append({
                 "title":       title,

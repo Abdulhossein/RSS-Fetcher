@@ -119,7 +119,11 @@ def _looks_valid(html: Optional[str]) -> bool:
 # ---------------------------------------------------------------------------
 _CF_SESSION: Optional["_requests.Session"] = None
 _CF_UA: Optional[str] = None
+_CF_COOKIE: Optional[str] = None
 _CF_LOCK = threading.Lock()
+# Serializes the slow-path METHODS sweep so concurrent full-text workers
+# don't each launch a browser or duplicate the expensive method loop.
+_FETCH_LOCK = threading.Lock()
 _CF_EARN_ATTEMPTED = False  # only launch the headed browser once per process
 _CF_CACHE_PATH = _PROJECT_ROOT / "cache" / "drweil_cf.pkl"
 # Only DEFINITIVE challenge markers. `challenge-platform` / `cf-chl` are NOT
@@ -143,7 +147,7 @@ def _is_challenge(html: Optional[str]) -> bool:
 
 def _load_cf_session() -> bool:
     """Restore a previously-earned cf_clearance cookie + UA from cache/."""
-    global _CF_SESSION, _CF_UA
+    global _CF_SESSION, _CF_UA, _CF_COOKIE
     try:
         if not _CF_CACHE_PATH.exists():
             return False
@@ -162,6 +166,7 @@ def _load_cf_session() -> bool:
         })
         _CF_SESSION = sess
         _CF_UA = ua
+        _CF_COOKIE = cookie
         return True
     except Exception as e:
         print(f"[drweil] failed to load cached cf session: {e}")
@@ -183,7 +188,7 @@ def _earn_cf_session() -> bool:
     the Cloudflare challenge and capture cf_clearance + the real UA. Returns
     True on success and populates the module-level _CF_SESSION/_CF_UA.
     """
-    global _CF_SESSION, _CF_UA, _CF_EARN_ATTEMPTED
+    global _CF_SESSION, _CF_UA, _CF_COOKIE, _CF_EARN_ATTEMPTED
 
     if _CF_EARN_ATTEMPTED:
         return False
@@ -248,6 +253,7 @@ def _earn_cf_session() -> bool:
             })
             _CF_SESSION = sess
             _CF_UA = ua
+            _CF_COOKIE = cookie
             _save_cf_session(cookie, ua)
             print(f"[drweil] ✓ earned cf_clearance (attempt {attempt})")
             return True
@@ -265,11 +271,22 @@ def _earn_cf_session() -> bool:
 
 
 def _cf_fetch(url: str) -> Optional[str]:
-    """Fetch a URL through the cached cf_clearance requests session."""
-    if _CF_SESSION is None:
+    """Fetch a URL through the cached cf_clearance cookie + UA.
+
+    A fresh Session is built per call because requests.Session is not
+    thread-safe and the full-text workers fetch concurrently.
+    """
+    if _CF_COOKIE is None or _CF_UA is None:
         return None
     try:
-        resp = _CF_SESSION.get(url, timeout=30)
+        sess = _requests.Session()
+        sess.cookies.set("cf_clearance", _CF_COOKIE, domain=".drweil.com")
+        sess.headers.update({
+            "User-Agent": _CF_UA,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
+        })
+        resp = sess.get(url, timeout=30)
         if resp.status_code == 200 and not _is_challenge(resp.text):
             return resp.text
         return None
@@ -293,15 +310,16 @@ def _fetch_html(url: str) -> Optional[str]:
     _CF_EARN_ATTEMPTED and _CF_LOCK). After the cookie is earned, all
     subsequent fetches use the plain requests.Session with that cookie + UA.
     """
-    global _WORKING_METHOD, _WORKING_METHOD_NAME, _CF_SESSION
+    global _WORKING_METHOD, _WORKING_METHOD_NAME, _CF_SESSION, _CF_COOKIE
 
-    # Fast path 1 — cached cf_clearance session (no browser needed)
-    if _CF_SESSION is not None:
+    # Fast path 1 — cached cf_clearance cookie (no browser needed)
+    if _CF_COOKIE is not None:
         html = _cf_fetch(url)
         if _looks_valid(html):
             return html
         print("[drweil] cf session returned challenge/error — re-earning…")
         _CF_SESSION = None
+        _CF_COOKIE = None
 
     # Fast path 2 — reuse previously successful antibot method
     if _WORKING_METHOD is not None:
@@ -316,35 +334,40 @@ def _fetch_html(url: str) -> Optional[str]:
         _WORKING_METHOD = None
         _WORKING_METHOD_NAME = None
 
-    # Slow path — try every antibot method
-    for method in antibot_bypass.METHODS:
-        name = method.__name__
-        try:
-            html = method(url)
-        except Exception as e:
-            print(f"[drweil] {name} raised: {e}")
-            continue
+    # Slow path — try every antibot method. Serialized so concurrent
+    # full-text workers don't each launch a browser or duplicate the
+    # expensive method sweep; once one worker finds a working method the
+    # others take fast path 2.
+    with _FETCH_LOCK:
+        for method in antibot_bypass.METHODS:
+            name = method.__name__
+            try:
+                html = method(url)
+            except Exception as e:
+                print(f"[drweil] {name} raised: {e}")
+                continue
 
-        if _looks_valid(html):
-            _WORKING_METHOD = method
-            _WORKING_METHOD_NAME = name
-            print(f"[drweil] OK {name} worked")
-            return html
+            if _looks_valid(html):
+                _WORKING_METHOD = method
+                _WORKING_METHOD_NAME = name
+                print(f"[drweil] OK {name} worked")
+                return html
 
-        size = len(html) if html else 0
-        print(f"[drweil] FAIL {name} ({size} bytes)")
+            size = len(html) if html else 0
+            print(f"[drweil] FAIL {name} ({size} bytes)")
 
     # Last resort — earn a fresh cf_clearance cookie with a headed browser
     # and retry through the session. Guarded by a lock so concurrent
     # full-text workers don't all launch browsers at once.
     with _CF_LOCK:
-        if _CF_SESSION is None:
+        if _CF_COOKIE is None:
             if not _earn_cf_session():
                 return None
         html = _cf_fetch(url)
         if _looks_valid(html):
             return html
         _CF_SESSION = None
+        _CF_COOKIE = None
 
     return None
 
@@ -567,7 +590,8 @@ class DrWeilBasePlugin:
     # Full-text extraction settings. Can be overridden per-subclass if a
     # particular feed should skip the extra per-article fetch.
     FETCH_FULL_TEXT = True
-    FULLTEXT_DELAY = 1.0
+    FULLTEXT_DELAY = 0.2
+    FULLTEXT_WORKERS = 6
     SUMMARY_CHARS = 900
 
     def get_items(self) -> List[Dict[str, Any]]:
@@ -611,7 +635,51 @@ class DrWeilBasePlugin:
             if page < self.MAX_PAGES:
                 time.sleep(self.PAGE_DELAY)
 
+        # Batch-fetch full article text concurrently instead of serially.
+        # This is the dominant cost (up to max_items network fetches per
+        # plugin), so parallelizing it is the single biggest win.
+        if self.FETCH_FULL_TEXT:
+            self._fetch_full_text_batch(items)
+
         return items
+
+    def _fetch_full_text_batch(self, items: List[Dict[str, Any]]) -> None:
+        """Fetch full article text for many items concurrently.
+
+        Each item's ``link`` is fetched via ``_fetch_full_article`` (which
+        consults the shared article cache first), and the resulting summary
+        / content are written back onto the item dicts in place.
+        """
+        if not items:
+            return
+
+        links = [item["link"] for item in items if item.get("link")]
+        if not links:
+            return
+
+        results: Dict[str, tuple[Optional[str], Optional[str]]] = {}
+        workers = max(1, min(self.FULLTEXT_WORKERS, len(links)))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = {
+                pool.submit(self._fetch_full_article, link): link
+                for link in links
+            }
+            for fut in as_completed(futures):
+                link = futures[fut]
+                try:
+                    results[link] = fut.result()
+                except Exception as e:
+                    print(f"[{self.name}] full-text worker error on {link}: {e}")
+                    results[link] = (None, None)
+
+        for item in items:
+            link = item.get("link")
+            if not link:
+                continue
+            summary, content = results.get(link, (None, None))
+            if summary:
+                item["description"] = summary
+            item["content"] = content
 
     def _parse_article(self, el) -> Optional[Dict[str, Any]]:
         title_a = el.select_one("h2.featured-title a, h4.article-title a")
@@ -666,11 +734,10 @@ class DrWeilBasePlugin:
                 "title": "Cover image",
             })
 
+        # Full text is fetched in bulk by _fetch_full_text_batch() after all
+        # listing pages are parsed, so the per-article network cost is paid
+        # concurrently rather than serially inside this loop.
         content: Optional[str] = None
-        if self.FETCH_FULL_TEXT and link:
-            fulltext_description, content = self._fetch_full_article(link)
-            if fulltext_description:
-                description = fulltext_description
 
         return {
             "title":       title,

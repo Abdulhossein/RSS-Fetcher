@@ -30,6 +30,7 @@ import os
 import pkgutil
 import re
 import sys
+import time
 import traceback
 from abc import ABC, abstractmethod
 from collections import defaultdict
@@ -55,6 +56,13 @@ MASTER_ITEM_CAP = 800
 DEFAULT_MAX_ITEMS = 100
 FETCH_TIMEOUT = (10, 25)
 MAX_FETCH_BYTES = 5 * 1024 * 1024
+
+# Global wall-clock budget for the plugin loop. The workflow runs with
+# timeout-minutes: 20; we stop fetching new plugins once this budget is
+# spent so the run can still write partial feeds and commit before the
+# workflow is killed. 15 minutes leaves ~5 minutes for category/master
+# feed building, README update, and the git commit step.
+TIME_BUDGET_SECONDS = 15 * 60
 
 _SAFE_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,80}$")
 _SAFE_REPO = re.compile(r"^[\w.-]+/[\w.-]+$")
@@ -542,7 +550,18 @@ def run() -> None:
     category_map: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     category_sources = _category_sources(plugins)
 
+    run_started = time.monotonic()
+    skipped_plugins: List[str] = []
+
     for plugin in plugins:
+        elapsed = time.monotonic() - run_started
+        if elapsed > TIME_BUDGET_SECONDS:
+            print(f"→ Skipping: {plugin.name} "
+                  f"(time budget {TIME_BUDGET_SECONDS // 60}m exceeded after "
+                  f"{elapsed / 60:.1f}m)")
+            skipped_plugins.append(plugin.name)
+            continue
+
         print(f"→ Processing: {plugin.name}")
 
         try:
@@ -597,6 +616,10 @@ def run() -> None:
         except Exception as e:
             print(f"  ✗ Error while processing {plugin.name}: {e}")
             traceback.print_exc()
+
+    if skipped_plugins:
+        print(f"\n⚠ Time budget reached — skipped {len(skipped_plugins)} "
+              f"plugin(s): {', '.join(skipped_plugins)}")
 
     # ------------------------------------------------------------------
     # Category feeds

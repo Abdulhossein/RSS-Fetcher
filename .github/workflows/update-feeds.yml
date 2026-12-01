@@ -16,8 +16,10 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-24.04
-    # Bumped from 15 → 20 min: Playwright install + browser boot + slow fetches
-    timeout-minutes: 20
+    # Bumped from 15 → 20 min: Playwright install + browser boot + slow fetches.
+    # Raised to 30 min as a safety net; the in-run time budget (15 min) in
+    # rss_fetcher.py degrades gracefully well before this hard cap.
+    timeout-minutes: 30
 
     steps:
       - name: Checkout
@@ -79,6 +81,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f feeds/
+          git add -f cache/
           git add README.md
           if git diff --cached --quiet; then
             echo "No feed changes to commit."

@@ -19,6 +19,8 @@ Interactive test:
 
 from __future__ import annotations
 
+import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 from urllib.parse import urljoin
@@ -86,35 +88,59 @@ _IMPERSONATE = "chrome124"
 
 
 def _http_get(url: str, headers: Dict[str, str], timeout: int = 25) -> str:
-    """Fetch HTML using the best available anti-bot backend."""
-    # 1. curl_cffi — real Chrome TLS fingerprint (fast, usually enough for Shopify)
-    if _HAS_CURL_CFFI:
+    """Fetch HTML using the best available anti-bot backend.
+
+    Retries with exponential backoff on HTTP 429 (rate limited) so a
+    burst of concurrent article fetches doesn't trip the site's limiter
+    and leave articles without a body.
+    """
+    last_status: Optional[int] = None
+    for attempt in range(4):
+        # 1. curl_cffi — real Chrome TLS fingerprint (fast, usually enough for Shopify)
+        if _HAS_CURL_CFFI:
+            try:
+                resp = _curl_requests.get(
+                    url,
+                    headers=headers,
+                    timeout=timeout,
+                    impersonate=_IMPERSONATE,
+                )
+                if resp.status_code == 200 and len(resp.text) > 500:
+                    return resp.text
+                last_status = resp.status_code
+                print(f"[drhyman_content] curl_cffi status={resp.status_code}")
+            except Exception as e:
+                print(f"[drhyman_content] curl_cffi failed: {e}")
+
+        # 2. antibot_bypass — multi-method fallback (Playwright/Selenium/etc.)
+        if _HAS_ANTIBOT:
+            try:
+                html = _antibot.get_html(url)
+                if html and len(html) > 500:
+                    return html
+            except Exception as e:
+                print(f"[drhyman_content] antibot_bypass failed: {e}")
+
+        # 3. Plain requests
         try:
-            resp = _curl_requests.get(
-                url,
-                headers=headers,
-                timeout=timeout,
-                impersonate=_IMPERSONATE,
-            )
+            resp = _requests.get(url, headers=headers, timeout=timeout)
             if resp.status_code == 200 and len(resp.text) > 500:
                 return resp.text
-            print(f"[drhyman_content] curl_cffi status={resp.status_code}")
+            last_status = resp.status_code
+            print(f"[drhyman_content] requests status={resp.status_code}")
         except Exception as e:
-            print(f"[drhyman_content] curl_cffi failed: {e}")
+            print(f"[drhyman_content] requests failed: {e}")
 
-    # 2. antibot_bypass — multi-method fallback (Playwright/Selenium/etc.)
-    if _HAS_ANTIBOT:
-        try:
-            html = _antibot.get_html(url)
-            if html and len(html) > 500:
-                return html
-        except Exception as e:
-            print(f"[drhyman_content] antibot_bypass failed: {e}")
+        # Rate limited — back off and retry the whole chain.
+        if last_status == 429 and attempt < 3:
+            delay = 2.0 * (2 ** attempt)
+            print(f"[drhyman_content] rate limited (429), retrying "
+                  f"{attempt + 1}/3 in {delay:.0f}s")
+            time.sleep(delay)
+            continue
+        break
 
-    # 3. Plain requests
-    resp = _requests.get(url, headers=headers, timeout=timeout)
-    resp.raise_for_status()
-    return resp.text
+    raise RuntimeError(f"all fetch methods failed for {url} (last status {last_status})")
 
 
 # ===========================================================================
@@ -140,6 +166,10 @@ class DrHymanContentPlugin(BasePlugin):
 
     # 34 items per page → 6 pages is more than enough for max_items=50
     MAX_PAGES = 6
+
+    # How many article pages to fetch concurrently when expanding short
+    # descriptions. Bounds the per-article network cost.
+    SUMMARY_WORKERS = 6
 
     headers = {
         "User-Agent": (
@@ -200,7 +230,37 @@ class DrHymanContentPlugin(BasePlugin):
             if new == 0:
                 break
 
+        # Expand short descriptions concurrently for the items we kept.
+        self._expand_summaries(items)
+
         return items
+
+    def _expand_summaries(self, items: List[Dict[str, Any]]) -> None:
+        """Expand short descriptions for many items concurrently.
+
+        Each item's ``description`` is replaced with a longer summary pulled
+        from the article page when the listing text is too short. The fetch
+        is done in a thread pool so the per-article network cost is paid in
+        parallel rather than serially.
+        """
+        if not items:
+            return
+
+        def _expand(item: Dict[str, Any]) -> None:
+            link = item.get("link")
+            if not link:
+                return
+            description = item.get("description") or ""
+            item["description"] = expand_summary(
+                description,
+                link,
+                lambda article_url: _http_get(article_url, self.headers),
+                self.name,
+            )
+
+        workers = max(1, min(self.SUMMARY_WORKERS, len(items)))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            list(pool.map(_expand, items))
 
     # ------------------------------------------------------------------
     # Single card parser
@@ -290,12 +350,6 @@ class DrHymanContentPlugin(BasePlugin):
         if tags:
             desc_parts.append(" · ".join(tags))
         description = " · ".join(desc_parts) if desc_parts else title
-        description = expand_summary(
-            description,
-            link,
-            lambda article_url: _http_get(article_url, self.headers),
-            self.name,
-        )
 
         return {
             "title": title,
