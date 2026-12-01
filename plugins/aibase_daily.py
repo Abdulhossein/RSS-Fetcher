@@ -37,6 +37,11 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
+try:
+    from ._summary_utils import expand_summary
+except ImportError:
+    from _summary_utils import expand_summary
+
 # ---------------------------------------------------------------------------
 # BasePlugin fallback
 # ---------------------------------------------------------------------------
@@ -384,6 +389,12 @@ class AIBaseDailyPlugin(BasePlugin):
         link = f"https://news.aibase.com/daily/{oid}"
 
         description = (entry.get("description") or "").strip()
+        description = expand_summary(
+            description,
+            link,
+            lambda article_url: _http_get(article_url, self.headers),
+            self.name,
+        )
 
         # ---- Image ----
         image = None
@@ -494,6 +505,12 @@ class AIBaseDailyPlugin(BasePlugin):
                         break
             else:
                 description = desc_el.get_text(strip=True)
+            description = expand_summary(
+                description,
+                link,
+                lambda article_url: _http_get(article_url, self.headers),
+                self.name,
+            )
 
             # Date / pv from the info row
             pub_date = datetime.now(timezone.utc)

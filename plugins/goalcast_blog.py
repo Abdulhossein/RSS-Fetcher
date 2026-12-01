@@ -47,6 +47,11 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
+try:
+    from ._summary_utils import expand_summary
+except ImportError:
+    from _summary_utils import expand_summary
+
 # ---------------------------------------------------------------------------
 # BasePlugin fallback
 # ---------------------------------------------------------------------------
@@ -418,10 +423,20 @@ class GoalcastBlogPlugin(BasePlugin):
         if isinstance(read_time, int) and read_time > 0:
             extra["read_time_minutes"] = read_time
 
+        description = (entry.get("excerpt") or title).strip()
+        description = expand_summary(
+            description,
+            link,
+            lambda article_url: _http_get_with_retry(
+                article_url, self.headers
+            ),
+            self.name,
+        )
+
         return {
             "title":       title,
             "link":        link,
-            "description": (entry.get("excerpt") or title).strip(),
+            "description": description,
             "content":     None,
             "pubDate":     pub_date,
             "author":      "Goalcast",
@@ -506,10 +521,19 @@ class GoalcastBlogPlugin(BasePlugin):
             if read_time is not None:
                 extra["read_time_minutes"] = read_time
 
+            description = expand_summary(
+                description or title,
+                link,
+                lambda article_url: _http_get_with_retry(
+                    article_url, self.headers
+                ),
+                self.name,
+            )
+
             items.append({
                 "title":       title,
                 "link":        link,
-                "description": description or title,
+                "description": description,
                 "content":     None,
                 "pubDate":     pub_date,
                 "author":      "Goalcast",

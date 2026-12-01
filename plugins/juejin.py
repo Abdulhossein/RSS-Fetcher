@@ -32,6 +32,11 @@ from typing import Any, Dict, List, Optional
 
 import requests
 
+try:
+    from ._summary_utils import expand_summary
+except ImportError:
+    from _summary_utils import expand_summary
+
 # ---------------------------------------------------------------------------
 # Import BasePlugin (with fallback for standalone testing)
 # ---------------------------------------------------------------------------
@@ -177,6 +182,12 @@ class JuejinPlugin(BasePlugin):
             or article.get("brief")
             or ""
         ).strip()
+        description = expand_summary(
+            description,
+            link,
+            self._fetch_article_html,
+            self.name,
+        )
 
         # -------------------- Cover Image --------------------
         image = None
@@ -262,6 +273,11 @@ class JuejinPlugin(BasePlugin):
             })
 
         return item
+
+    def _fetch_article_html(self, link: str) -> Optional[str]:
+        response = requests.get(link, headers=self.headers, timeout=20)
+        response.raise_for_status()
+        return response.text
 
     @staticmethod
     def _safe_int(value) -> Optional[int]:

@@ -20,6 +20,11 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
+try:
+    from ._summary_utils import expand_summary
+except ImportError:
+    from _summary_utils import expand_summary
+
 # ---------------------------------------------------------------------------
 # BasePlugin fallback
 # ---------------------------------------------------------------------------
@@ -248,6 +253,12 @@ class BenGreenfieldArticlesPlugin(BasePlugin):
         )
         if desc_el:
             description = desc_el.get_text(strip=True)
+        description = expand_summary(
+            description,
+            link,
+            lambda article_url: _http_get(article_url, self.headers),
+            self.name,
+        )
 
         # ---- Tags (from WP post classes) ----
         tags: List[str] = []

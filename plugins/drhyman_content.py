@@ -10,8 +10,8 @@ episodes from Dr. Mark Hyman's blog. Pagination via ?page=N (up to ~78
 pages, ~34 items per page).
 
 The listing page has no excerpt/summary, so description is built from
-reading time / episode number / tags. Full content is not fetched to
-keep requests reasonable (1 per page instead of 1 per article).
+reading time / episode number / tags, then expanded from the article page
+when that text is shorter than 800 characters.
 
 Interactive test:
     python plugins/drhyman_content.py
@@ -24,6 +24,11 @@ from typing import Any, Dict, List, Optional
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
+
+try:
+    from ._summary_utils import expand_summary
+except ImportError:
+    from _summary_utils import expand_summary
 
 # ---------------------------------------------------------------------------
 # BasePlugin fallback for standalone testing
@@ -285,6 +290,12 @@ class DrHymanContentPlugin(BasePlugin):
         if tags:
             desc_parts.append(" · ".join(tags))
         description = " · ".join(desc_parts) if desc_parts else title
+        description = expand_summary(
+            description,
+            link,
+            lambda article_url: _http_get(article_url, self.headers),
+            self.name,
+        )
 
         return {
             "title": title,

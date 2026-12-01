@@ -38,6 +38,13 @@ from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Optional
 from urllib.parse import urljoin
 
+import requests as _requests
+
+try:
+    from ._summary_utils import expand_summary
+except ImportError:
+    from _summary_utils import expand_summary
+
 # ---------------------------------------------------------------------------
 # BasePlugin fallback
 # ---------------------------------------------------------------------------
@@ -490,6 +497,13 @@ class MSNFeedPlugin(BasePlugin):
                 raw.get("publisher") or ""
             ).strip()
 
+            description = expand_summary(
+                title,
+                link,
+                self._fetch_article_html,
+                self.name,
+            )
+
             pub_date = self._parse_relative_time(
                 raw.get("time") or "", reference_time
             )
@@ -512,7 +526,7 @@ class MSNFeedPlugin(BasePlugin):
             return {
                 "title":       title,
                 "link":        link,
-                "description": title,
+                "description": description,
                 "content":     None,
                 "pubDate":     pub_date,
                 "author":      publisher or "MSN",
@@ -528,6 +542,11 @@ class MSNFeedPlugin(BasePlugin):
                 file=sys.stderr,
             )
             return None
+
+    def _fetch_article_html(self, link: str) -> Optional[str]:
+        response = _requests.get(link, headers=self.headers, timeout=20)
+        response.raise_for_status()
+        return response.text
 
     # ==================================================================
     # Helpers

@@ -487,26 +487,27 @@ def _tokenize_words(text: str) -> List[str]:
     ]
 
 
-def summarize_article(text: str, max_sentences: int = 3) -> str:
+def summarize_article(text: str, max_chars: int = 900) -> str:
     """
     Extractive summary with plain Python: score each sentence by the
     frequency of its (non-stopword) words relative to the whole article,
     with a small bonus for the opening sentences (articles tend to state
-    their point up front), then keep the top sentences in original order.
+    their point up front), then keep the most relevant sentences in original
+    order up to the character budget.
     """
     text = (text or "").strip()
     if not text:
         return ""
 
     sentences = _split_sentences(text)
-    if len(sentences) <= max_sentences:
+    if len(text) <= max_chars:
         return " ".join(sentences)
 
     freq: Dict[str, int] = {}
     for w in _tokenize_words(text):
         freq[w] = freq.get(w, 0) + 1
     if not freq:
-        return sentences[0]
+        return sentences[0][:max_chars]
 
     max_freq = max(freq.values())
     for w in freq:
@@ -520,9 +521,29 @@ def summarize_article(text: str, max_sentences: int = 3) -> str:
             score *= 1.15  # lede bias
         scored.append((idx, score, sent))
 
-    top = sorted(scored, key=lambda t: t[1], reverse=True)[:max_sentences]
-    top_in_order = sorted(top, key=lambda t: t[0])
-    return " ".join(s for _, _, s in top_in_order)
+    selected = []
+    length = 0
+    for idx, _, sentence in sorted(
+        scored, key=lambda item: item[1], reverse=True
+    ):
+        separator = 1 if selected else 0
+        remaining = max_chars - length - separator
+        if len(sentence) <= remaining:
+            selected.append((idx, sentence))
+            length += len(sentence) + separator
+        elif remaining >= 80:
+            excerpt = sentence[:remaining].rstrip()
+            recent_space = excerpt.rfind(" ", max(0, len(excerpt) - 80))
+            if recent_space > 0:
+                excerpt = excerpt[:recent_space]
+            excerpt = excerpt.rstrip(" ,;:")
+            if excerpt:
+                selected.append((idx, excerpt + "..."))
+            break
+
+    if not selected:
+        return sentences[0][:max_chars]
+    return " ".join(sentence for _, sentence in sorted(selected))
 
 
 class DrWeilBasePlugin:
@@ -547,7 +568,7 @@ class DrWeilBasePlugin:
     # particular feed should skip the extra per-article fetch.
     FETCH_FULL_TEXT = True
     FULLTEXT_DELAY = 1.0
-    SUMMARY_SENTENCES = 3
+    SUMMARY_CHARS = 900
 
     def get_items(self) -> List[Dict[str, Any]]:
         items: List[Dict[str, Any]] = []
@@ -688,7 +709,7 @@ class DrWeilBasePlugin:
                 if extracted:
                     content_html = extracted["html"]
                     summary = summarize_article(
-                        extracted["text"], max_sentences=self.SUMMARY_SENTENCES
+                        extracted["text"], max_chars=self.SUMMARY_CHARS
                     )
                 else:
                     print(f"[{self.name}] no article body found on {link}")
