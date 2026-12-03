@@ -7,22 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:33:19 +0000</lastBuildDate>
-    <item>
-      <title>The Secret Power of Food Pairing—Are You Missing Out?</title>
-      <link>https://drhyman.com/blogs/content/the-secret-power-of-food-pairing</link>
-      <description>7 min read · Diet &amp; Nutrition · Longevity</description>
-      <guid isPermaLink="true">https://drhyman.com/blogs/content/the-secret-power-of-food-pairing</guid>
-      <category>English</category>
-      <category>health</category>
-      <category>fitness</category>
-      <category>Diet &amp; Nutrition</category>
-      <category>Longevity</category>
-      <category>drhyman_content</category>
-      <enclosure url="https://drhyman.com/cdn/shop/articles/LJ_6_15.png?v=1781191132&amp;width=533" length="0" type="image/png"/>
-      <pubDate>Thu, 11 Jun 2026 15:18:48 +0000</pubDate>
-      <dc:creator>Mark Hyman, MD</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 04:39:17 +0000</lastBuildDate>
     <item>
       <title>Tex-Mex Protein Bake</title>
       <link>https://drhyman.com/blogs/content/tex-mex-protein-bake</link>
@@ -661,7 +646,7 @@
     <item>
       <title>How to Actually Calm an ADHD Nervous System (And Change Your Life) with Jenna Free</title>
       <link>https://drhyman.com/blogs/content/podcast-ep1172</link>
-      <description>Episode 1172 · Lifestyle</description>
+      <description>Overview ADHD can go unnoticed for decades, especially in women who learn to compensate through perfectionism, overpreparing, and working under pressure. It often isn’t until the demands of work, motherhood, or another major life transition become too much that the underlying struggle comes into view. In this episode, I sit down with ADHD counselor Jenna Free, author of The Simple Guide to ADHD Regulation , to explore what she calls the frantic-crash cycle. She explains how chronic fight-or-flight may intensify ADHD symptoms and why nervous system regulation can make other tools and strategies easier to use. You’ll learn: Why women and high achievers can compensate for ADHD for decades before their usual coping strategies stop working How perfectionism, procrastination, and working under pressure can keep the frantic-crash cycle going The physical signs of nervous system dysregulation...</description>
       <guid isPermaLink="true">https://drhyman.com/blogs/content/podcast-ep1172</guid>
       <category>English</category>
       <category>health</category>
@@ -1509,6 +1494,21 @@
       <category>drhyman_content</category>
       <enclosure url="https://drhyman.com/cdn/shop/articles/The_Root_Causes_of_Gum_Disease_And_Why_It_s_Destroying_the_Rest_of_Your_Body_3.png?v=1795632851&amp;width=533" length="0" type="image/png"/>
       <pubDate>Mon, 30 Nov 2026 14:17:55 +0000</pubDate>
+      <dc:creator>Mark Hyman, MD</dc:creator>
+    </item>
+    <item>
+      <title>Can You Actually Reverse Biological Aging? Here’s What Science Says with Josh Axe</title>
+      <link>https://drhyman.com/blogs/content/podcast-ep1200</link>
+      <description>Overview Two people can be the same age and have very different levels of energy, strength, and endurance. Why do we age so differently? And what can we do to stay stronger and more active as we get older? Recovering from a serious spinal infection changed the way Dr. Josh Axe thinks about healing. I’m excited to talk with Josh, a doctor of natural medicine, clinical nutritionist, and co-author of Heal Your Cells , about what that experience taught him and what happens to our cells as we age. Here’s what we get into: Why your mitochondria matter for the energy you rely on every day How your cells break down and recycle worn-out parts Why the membrane around each of your cells matters for how they communicate Where you can start with food, movement, sleep to support your cellular health I vividly remember calling Josh from the hospital when I was dealing with a spinal infection of my...</description>
+      <guid isPermaLink="true">https://drhyman.com/blogs/content/podcast-ep1200</guid>
+      <category>English</category>
+      <category>health</category>
+      <category>fitness</category>
+      <category>Lifestyle</category>
+      <category>Longevity</category>
+      <category>drhyman_content</category>
+      <enclosure url="https://drhyman.com/cdn/shop/articles/Can_You_Actually_Reverse_Biological_Aging__Here_s_What_Science_Says.png?v=1796148956&amp;width=533" length="0" type="image/png"/>
+      <pubDate>Wed, 02 Dec 2026 14:22:56 +0000</pubDate>
       <dc:creator>Mark Hyman, MD</dc:creator>
     </item>
   </channel>

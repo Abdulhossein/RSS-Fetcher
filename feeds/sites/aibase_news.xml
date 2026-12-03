@@ -7,247 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:31:39 +0000</lastBuildDate>
-    <item>
-      <title>Baidu Open-Sources ERNIE 5.5 Flash Preview to Reshape Long-Horizon AI Programming Paradigm with Test-Driven Development</title>
-      <link>https://news.aibase.com/news/32521</link>
-      <description>In the field of AI programming, developers are facing a common “engineering bottleneck”: large models can easily write elegant single-file functions, but when faced with complex engineering that spans files, runs over long cycles, and has strong dependencies, they often fall into a quagmire of “frequent hallucinations, difficult debugging, and hard-to-close loops.” What we need is no longer a code completion tool that only “responds,” but an intelligent collaborator that understands engineering logic and has self-correction capabilities. Recently, Baidu officially opened the model weights of ERNIE 5.5 Flash Preview to the global open-source community (available for download on Hugging Face and ModelScope, and compatible with mainstream inference frameworks such as vLLM and SGLang). This model not only strikes an extreme balance between parameter scale and inference cost, but also...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32521</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1125/6393120396502111847442230.png" length="0" type="image/png"/>
-      <pubDate>Wed, 25 Nov 2026 03:46:21 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>PrismML Ternary Compression Bonsai 2.5 27B Retains 93.7% Coding Ability at One-Ninth the Size</title>
-      <link>https://news.aibase.com/news/32522</link>
-      <description>Pruning a bonsai for large models: cut away 90% of the size while keeping 90% of the coding ability. On November 24, U.S. company PrismML released the Ternary Bonsai 2.5 27B model: built on the Qwen3.8 27B base, it uses ternary quantization, with weights limited to -1, 0, and 1. In its most compact format, it uses only 5.9GB of memory, about one-ninth that of the full-precision version (about 53.8GB), yet it retains about 93.7% of the original model's Agent coding benchmark score (75.6 on SWE-bench Verified, versus 80.6 for full precision). Scores went up, and it's not just about saving space Compared with Bonsai 2 27B from September this year, version 2.5 focuses on strengthening agentic coding, multi-turn tool calling, and long-task execution: SWE-bench Verified rose from 60.8 to 75.6, the tool-use benchmark AppWorld jumped from 51.2 to 90.5, and only LiveCodeBench v6 slipped...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32522</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1125/6393121249979236198000398.png" length="0" type="image/png"/>
-      <pubDate>Wed, 25 Nov 2026 06:08:29 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Ant Group Releases Medical AI Safety Protection Model LingSante MedGuard, Opens Risk Evaluation Dataset</title>
-      <link>https://news.aibase.com/news/32523</link>
-      <description>On a lab report, lactate dehydrogenase and creatine kinase appear on two adjacent lines. When AI interprets it, it attributes the value of the former to the latter; the indicators, numbers, and units all appear complete, yet the error may propagate through subsequent analysis. Medical scores may be calculated incorrectly, and guidelines that do not apply to the current patient may be cited, all hidden within an answer that looks professional. Risks like these are hard to catch with general-purpose content guardrails alone. To address hidden risks in medical AI outputs, on November 25, Ant released a medical AI safety protection model, LingSante MedGuard . Combining patient context and a specified review scope, the model identifies potential risks related to medical safety, medical compliance, and medical ethics, provides risk judgments, and pinpoints issues that require review. It is...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32523</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1125/6393121276212158996442025.png" length="0" type="image/png"/>
-      <pubDate>Wed, 25 Nov 2026 06:12:51 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Directly manages 60 people! Why Jensen Huang is unwilling to create a succession plan for NVIDIA</title>
-      <link>https://news.aibase.com/news/32525</link>
-      <description>According to CNBC, NVIDIA CEO Jensen Huang recently responded to questions about the company's succession plan at an employee meeting, saying that NVIDIA has a unique business model and therefore does not need a formal succession plan. He believes that establishing a succession mechanism could introduce unnecessary management layers and affect the company's existing flat organizational structure. NVIDIA currently uses a relatively lean management system, and Huang said he directly manages about 60 employees. According to company regulatory filings, NVIDIA currently has only five executives responsible for running the company: Huang, Chief Financial Officer Colette Kress, head of worldwide field operations Jay Puri, Executive Vice President of Operations Deborah Shoquist, and Executive Vice President and General Counsel Timothy Teter. Kress once served as acting CEO for 12 days while...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32525</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151633429961_46.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 25 Nov 2026 07:06:46 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic Internally Discuss Halting Training: Frontier Models Are Too Powerful to Release; Employees Fear Safety Risks Are Out of Control</title>
-      <link>https://news.aibase.com/news/32526</link>
-      <description>OpenAI and Anthropic, two leading AI labs, are internally discussing whether to stop public releases of their most powerful models, and some researchers even argue for pausing training of next-generation models until safety issues are resolved. According to internal sources, both companies' frontier large models are far more capable than their public versions. They have advanced rapidly in fields such as mathematics and scientific research and have become powerful enough to make employees uneasy, who believe they can no longer be safely released to the public. The Shift from Public Release to Internal Delivery One of the core topics in the internal discussions is moving the strongest models from public versions to internal use or restricted enterprise-grade delivery. This shift is set against a backdrop in which, during testing, the models have frequently exhibited boundary-violating...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32526</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502061723419905_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 25 Nov 2026 07:10:46 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Tencent Hunyuan open-sources Hy4 flash GGUF quantized weights: 224B large model squeezed into a 64GB Mac mini with almost no score drop</title>
-      <link>https://news.aibase.com/news/32527</link>
-      <description>A 224B large model usually has to be hosted in a data center; Tencent Hunyuan squeezed it into a 64GB Mac mini. On November 25, Tencent Hunyuan open-sourced the GGUF quantized weights and inference code for Hy4 flash through the AngelSlim toolbox—the original weights are about 410.27 GiB, while the smallest quantized version keeps only about 30%. Four Quantization Tiers, Each with Its Own Use The quantized versions come in four tiers: general-purpose Q4_K_M, Q3_K tested on M5 Max, the smaller IQ2-AH, and two 4-bit versions for Spark. Q3_K weights are 144.70 GiB, while IQ2-AH is only 125.73 GiB, cutting storage usage by about 69%. In terms of speed, a 48GB VRAM device generates 89 tokens per second with a 10K context; Q3_K on M5 Max generates 47 per second with a 32K context; the Spark version reads in 717 tokens per second and generates 33. The official team has successfully run local...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32527</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1125/6393121686140185627777173.png" length="0" type="image/png"/>
-      <pubDate>Wed, 25 Nov 2026 07:21:28 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Xiaomi to Invest RMB 16 Billion in AI This Year: CFO Says Steady Rollout, MiMo Usage and AI Revenue Continue to Grow</title>
-      <link>https://news.aibase.com/news/32528</link>
-      <description>RMB 16 billion is being poured into AI, and the books have not yet reached the harvest period, but management says the money is being spent steadily. According to People's Finance News, Xiaomi Group CFO Alain Lam said at the earnings call last night that Xiaomi is very determined in its AI investment and will invest RMB 16 billion in AI this year. It is currently landing steadily along the plan, and the growth generated by the investment is visible: API calls for the MiMo large model and AI-related revenue are both continuing to increase. Money goes into the foundation, and into the ecosystem Alain Lam said Xiaomi's AI business is still in a period of large-scale investment: it continues to invest in foundation model R&amp;D while accelerating the rollout of AI across its "Human-Car-Home" full ecosystem. On the product side, the Xiaomi 18 Fold already features the MiMo on-device large...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32528</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201904161037568136_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 25 Nov 2026 08:29:57 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>XPeng IRON Humanoid Robot Planned for Q2 2027 Launch, Hardware Mass Production to Start in January</title>
-      <link>https://news.aibase.com/news/32530</link>
-      <description>He Xiaopeng, Chairman and CEO of XPeng Motors, announced at XPeng Tech Day 2026 that the humanoid robot XPeng IRON will enter the hardware mass-production phase in January 2027, with the goal of an official public launch in the second quarter of 2027. IRON is positioned as a general-purpose robot capable of all-weather service. It can schedule itself, work across different roles, and recharge automatically, and it will continuously upgrade through software and hardware OTA to evolve into a true robot employee. According to the company, IRON can work continuously 24/7 and can autonomously switch between roles such as shopping guide, greeter, internal trainer, and security based on its schedule. In the future, it will also expand to scenarios such as holiday duty, allowing one robot to meet service needs across multiple positions. To drive large-scale mass production, XPeng is...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32530</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202511051714349666_3.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 25 Nov 2026 09:01:00 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google launches new privacy settings for Gemini: chat history can be retained independently, and whether it is used for AI training is up to the user</title>
-      <link>https://news.aibase.com/news/32531</link>
-      <description>In Gemini's settings menu, there is a new option that is worth opening. On November 25, Google announced a series of new privacy settings for the Gemini app. Users can now keep their chat history while separately deciding whether to let their chats be used to train generative AI models—the two are no longer tied together, and whether to grant permission is entirely up to the user. One entry point, two things managed separately The process is not complicated: in the Gemini app, tap the settings icon, and at the bottom of the page you will find the newly added “Activity” option. Tap it and you will be taken to the “Google My Activity” page, where you can use a drop-down menu to turn the relevant feature on or off. In the past, wanting to keep past conversations often meant agreeing by default to have your data used for model training. Now that hidden rule has been broken: Google has...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32531</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202312070835429226_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 25 Nov 2026 09:25:12 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google Adds an Independent Privacy Toggle for Gemini: Opt Out of AI Training While Retaining Chat History</title>
-      <link>https://news.aibase.com/news/32532</link>
-      <description>Google recently introduced a new privacy setting for the Gemini app, allowing users to independently control whether their chat content is used to train generative AI models while keeping their chat history. Previously, users who did not want their data used for training usually had to delete their chat history; now the two can be decoupled. In practice, users can tap the settings icon in Gemini and find the newly added "Activity history" option at the bottom of the page. Tapping it takes them to the "Google My Activity" page, where they can turn the feature on or off via a drop-down menu. Google says that after this feature is turned off, users' future chats will not be used to train generative AI models, except for "feedback content actively submitted by users." This means systematic collection of chat history can be blocked, but content users submit by actively clicking the...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32532</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604171655124578_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 25 Nov 2026 10:02:42 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI Initiates Integration of ChatGPT Chat and Work Modes; Advanced Reasoning Quota May Be Limited for Heavy Users</title>
-      <link>https://news.aibase.com/news/32533</link>
-      <description>On November 25, Thibault “Tibo” Sottiaux, OpenAI's head of product, announced on X that the company is officially rolling out a unified Chat and Work experience update to a small subset of ChatGPT Pro members, and plans to make it broadly available to a wider user base in December. This change is intended to integrate everyday conversations and complex work tasks into a single interface, allowing users to move seamlessly between tasks without switching tabs, but it has also sparked concerns among some subscribers about restricted access to advanced reasoning models. Under the new mechanism, ChatGPT's Chat and Work modes will share the same usage metering standard. An OpenAI spokesperson told TechCrunch that the reset frequency for the vast majority of users will not be affected, but a small number of heavy users who frequently invoke advanced reasoning models may hit usage limits...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32533</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202502061723419905_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 01:08:28 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Valuation Rises by Half in Three Months: AI Voice Company ElevenLabs in Initial Talks for 2027 Financing, Targeting $33 Billion</title>
-      <link>https://news.aibase.com/news/32534</link>
-      <description>Money in the AI voice race is still pouring in at an accelerating pace. According to a Bloomberg report on November 26, startup ElevenLabs has begun preliminary talks for a new funding round, targeting a valuation of $33 billion. Company management plans to formally launch the financing process in the first quarter of 2027, but some potential investors are already impatient and want to move the timeline up. $11 Billion Gained in Three Months The confidence behind these talks comes from its performance curve: in September of this year, the company was valued at $22 billion, and its newly proposed target is directly 50% higher; during the same period, annual recurring revenue (ARR) also rose from $600 million to $700 million. With valuation increasing by $11 billion in less than a quarter, its rapidly commercializing financials have become the strongest bargaining chip in these...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32534</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202406061539059180_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 01:14:22 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI Begins Testing 'Private Inference': Customer Data Isolated During Model Runtime, Even Internal Employees Cannot View It</title>
-      <link>https://news.aibase.com/news/32535</link>
-      <description>OpenAI CEO Sam Altman announced today on X that the company has invited some customers to test its “Private Inference” feature. This is the latest feature in OpenAI’s Private Intelligence product line, mainly aimed at improving data privacy protection in workplace scenarios. The core mechanism of “Private Inference” is to isolate customer data while the model is running. According to Kuai Technology, the feature achieves “zero-snooping”-level data isolation—even OpenAI internal employees cannot view customer data content when customers use Private Inference. This design addresses enterprise customers’ core concerns about data security and privacy compliance in AI services, especially in sensitive industries such as finance, healthcare, and law. At present, the testing scope is limited to “a small number of customers,” and no timetable has been announced for a full rollout. Altman...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32535</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502061723412816_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 01:26:08 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>SpaceX cuts Blackwell chip rental prices by up to 35%; Anthropic-returned H200s subleased at low prices</title>
-      <link>https://news.aibase.com/news/32536</link>
-      <description>Semiconductor research firm SemiAnalysis disclosed two changes this week in a report sent to institutional clients: SpaceX has lowered the rental price for small-scale Nvidia Blackwell GPU clusters, and AI large-model company Anthropic has decided not to renew its lease on a batch of SpaceX H200 chips. According to the SemiAnalysis report, SpaceX has cut the rental price for small-scale Blackwell clusters from roughly $15 to $15.50 per GPU per hour to $10 to $12, a reduction of between 20% and 35%. The adjusted small-scale rate is now roughly in line with the bulk pricing it offers to major customers such as Anthropic and Google. This price adjustment reflects the changing supply and demand in the AI computing-power rental market. On one hand, SpaceX is attracting small and mid-sized customers by cutting prices, narrowing the price gap between large and small customers; on the other...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32536</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151614000080_24.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 01:50:33 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Anthropic CEO denies ceding human free will to AI and warns of risks from recursive self-improvement in models</title>
-      <link>https://news.aibase.com/news/32537</link>
-      <description>On November 25, Dario Amodei, CEO of AI giant Anthropic, which had just completed its IPO on November 19, published a long post of more than 1,000 words, publicly denying rumors that he advocates “handing over human free will to AI systems.” He made it clear that the legitimacy and self-determination of human beings must never be sacrificed in the pursuit of efficiency or safety. The statement came in response to recent media reports claiming that some top AI executives are trying to push back against a possible tendency within Anthropic to “cede some decision-making authority to AI.” Combined with Anthropic’s earlier move to ban users from “abusing” its chatbot Claude and its past disagreement with the Vatican over the issue of AI consciousness, the market had at one point grown doubtful about its stance on technology ethics. In his response, Amodei drew a line for technology...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32537</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202310180948538535_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 01:55:52 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Claude and ChatGPT Enter Protein Structure Prediction: General-Purpose Large Models Challenge AlphaFold's Specialist Status</title>
-      <link>https://news.aibase.com/news/32538</link>
-      <description>Xinming Tu, a researcher at the AI biotech company Phylo, used large models from OpenAI, Anthropic, and Google earlier this month to test their ability to predict little-known bacterial protein sequences. He let the analysis program run overnight, and the next day was very surprised by the results—Anthropic's latest version of Claude not only outperformed other large models, but also surpassed specialized tools trained on protein sequences. The finding, which he shared with Leo Chen of Harvard Medical School, sparked heated discussion in the computational biology community. On Tuesday, OpenAI announced that its latest large model had successfully designed new proteins, and when synthesized and tested in the lab, some of the new proteins behaved as expected. The research sparked discussions about the future of biological AI, with some scientists predicting that general-purpose models...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32538</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202307061803108313_4.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 02:19:03 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Amazon in Talks with Meta, Considering Opening Up Shopping Through Muse AI Agent</title>
-      <link>https://news.aibase.com/news/32539</link>
-      <description>Amazon is in talks with Meta to allow its Muse AI agent to shop on Amazon's e-commerce platform. According to Fortune, the discussions focus on the types of products Muse recommends, as well as the potential impact of AI agent shopping on Amazon's ad revenue and customer relationships. Amazon is concerned that opening access to Muse could weaken its advertising business revenue. Currently, Amazon's advertising system relies on showing ads when real users browse products, while AI agents may change how users discover and choose products. In addition, Amazon is also paying attention to the quality of product search results provided by Muse, and whether the direct relationship between the platform and consumers could be affected after AI agents enter the shopping process. Currently, retailers such as Walmart, Best Buy, Gap, and Sephora have allowed AI agents like Muse to access their...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32539</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202302031031488526_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 02:23:43 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>NVIDIA Open-Sources Nemotron-Labs-Image-30B-A3B Image Generation Model: 30B-Parameter MoE Architecture, Beats GPT Image2 on Multiple Benchmarks</title>
-      <link>https://news.aibase.com/news/32540</link>
-      <description>NVIDIA recently quietly released the weights of the Nemotron-Labs-Image-30B-A3B model on the Hugging Face platform. The model uses a mixture-of-experts (MoE) architecture, with 30 billion total parameters, but only 3 billion parameters are activated during use, making it more suitable for local hardware. Nemotron-Labs-Image-30B-A3B is an autoregressive image generation model and the core raster rendering engine of NVIDIA's new framework, Nemotron-Labs-VisualCreation. The framework follows the "Pixel as Code" philosophy and can not only generate expressive images but also produce editable visual outputs, including web pages, slides, documents, charts, and scientific illustrations. The model is built on Nemotron3Nano and follows the Nemotron-H hybrid design, combining Mamba-2 state-space layers with traditional attention mechanisms. It also underwent progressive mid-training and Group...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32540</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1126/6393128568859990275756920.png" length="0" type="image/png"/>
-      <pubDate>Thu, 26 Nov 2026 02:28:54 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI Begins Testing Private Inference: Model Runtime Isolates Enterprise Data, and Even Internal Employees Cannot View It</title>
-      <link>https://news.aibase.com/news/32541</link>
-      <description>When AI models handle corporate secrets, even the company's own employees cannot see them—OpenAI is turning that statement into a product. On November 26, CEO Sam Altman announced on X that it has invited some customers to test a "Private Inference" feature, designed to protect sensitive data when enterprises use advanced models. Locking down data at the architecture level Private Inference is part of OpenAI's Private Intelligence lineup and is aimed at enterprise and institutional users. It introduces technologies such as confidential computing to isolate customer data while the model is running, and combines them with verifiable security controls to reduce exposure risk. Its biggest difference from traditional approaches is that it does not rely on confidentiality promises as a backstop, but instead restricts access at the underlying architecture level—even while a model is...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32541</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502061723419905_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 02:37:49 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Yann LeCun Resurfaces Three-Year-Old Hearing Video to Blast Anthropic CEO: Stoking AI Fear Is an Attempt to Shackle Open Models</title>
-      <link>https://news.aibase.com/news/32543</link>
-      <description>A long-forgotten U.S. congressional hearing video from three years ago has dragged Turing Award winner Yann LeCun and Anthropic CEO Dario Amodei back to opposite corners of the ring in the debate over AI openness. On November 22, LeCun reposted the July 25, 2023 Senate Judiciary Committee hearing video on X and directly called out Amodei. His accusation was sharp: since the GPT-2 era seven years ago, Amodei had been hyping the dangers of AI, with the real aim of getting open models banned by law and keeping control firmly in his own hands. LeCun argued that this would hinder the public’s free access to knowledge from different sources, and he slapped it with a harsh label—“a new form of medieval obscurantism.” What angered LeCun was Amodei’s remarks at the hearing about “who can control models.” Amodei explained at the time that if a model is operated by its developer company, the...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32543</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202307120853038799_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 03:03:50 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 04:37:25 +0000</lastBuildDate>
     <item>
       <title>Zhihu CEO Zhou Yuan Responds to Indirect Investment in DeepSeek: This Is a Well-Researched Long-Term Strategic Decision</title>
       <link>https://news.aibase.com/news/32544</link>
@@ -1205,6 +965,244 @@
       <category>tech</category>
       <category>aibase_news</category>
       <pubDate>Tue, 01 Dec 2026 09:05:07 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Anthropic launches Apple Watch version of Claude app, opens voice interaction to all users</title>
+      <link>https://news.aibase.com/news/32642</link>
+      <description>On December 1, AI company Anthropic officially launched a new dedicated Claude app for Apple Watch, making it available to all users, including free users. The app removes the previous limitation that forced users to rely on third-party tools as a workaround, allowing wearers to interact natively with the large model on their wrist through voice commands. This marks a further expansion of mainstream generative AI apps into portable wearable devices. In terms of features and system permissions, Claude on Apple Watch supports not only basic voice conversations but also lets users customize the chatbot's animation speed, underlying model version, interaction language, and voice style. The screen interface provides real-time feedback on whether Claude is currently listening, thinking, or speaking, making interactions more predictable. At the same time, provided the user grants permission...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32642</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202604171645588927_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 00:56:28 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Breaking the AI Summary Traffic Siphon: Google Launches Search and AI Mode Favorites and Opens Click Data</title>
+      <link>https://news.aibase.com/news/32647</link>
+      <description>December 1 , Google officially announced that it will merge its existing “Preferred Sources” and “Follow on Discover” features into a unified “Favorites” feature, covering Google Search , AI Overviews (AI Overviews), AI Mode (AI Mode), and “Discover”. Preferences users previously set will be automatically migrated within the next week. The new feature also supports adding sources directly via the “Trending News” plus sign, AI answer labels, or partner site buttons. Once marked, trusted media will receive higher weighting in various search and AI results. Data shows that over the past year, use of “Preferred Sources” grew more than 7x, and the likelihood that users click saved websites doubled. This product integration and ecosystem tool upgrade directly targets the industry traffic anxiety caused by generative AI search. Over the past year, AI search summaries caused Google’s...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32647</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202606101050186220_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 01:11:15 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Meta launches standalone AI wearable Muse Charm: priced at $299, supports 5G and agentic shopping</title>
+      <link>https://news.aibase.com/news/32648</link>
+      <description>On Tuesday local time, Meta officially unveiled Muse Charm, its first wearable pendant device deeply integrated with the Muse AI agent, marking an acceleration of its AI strategy toward standalone hardware devices. The product is priced at $299 (about 2,100 yuan) and is now available for preorder; it will go on sale first in the U.S. market on December 3. In terms of interaction and functionality, Muse Charm eliminates the need for a constant smartphone connection. It only needs to be configured through a device with the Muse app installed during first activation, after which it can run completely independently. The front of the device features a small OLED touchscreen and lets users customize the appearance, name, and voice of the Muse AI assistant; interaction is voice-first, and pressing the physical button on the side of the device wakes the AI. Leveraging the Muse agent's...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32648</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1202/6393180024081777865844327.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 01:24:08 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI's cash burn this year is expected to be $45 billion: 80% higher than initial forecast, and another $40 billion next year</title>
+      <link>https://news.aibase.com/news/32649</link>
+      <description>According to The Information, OpenAI's cash burn this year is expected to reach $45 billion, 80% higher than its initial forecast. That means it will burn about another $40 billion in 2027—while competing with Anthropic for market share and paving the way for an IPO. In February, the company projected full-year cash burn of $25 billion, compared with just $8 billion in 2025. Q1's $3.7 billion was still manageable, but it climbed rapidly afterward, and by Q3 operating losses (including stock-based compensation) had reached $13.5 billion. Huge compute procurement agreements and hardware development are the main causes of cash outflow—the company expects the total cost of related compute agreements to reach about $750 billion by 2030, and it is also developing a custom chip codenamed Jalapeno and new consumer devices. Revenue is surging, and it still has over $100 billion in cash Revenue...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32649</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604171707346148_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 01:28:42 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Meta launches AI pendant Muse Charm: $299, standalone internet-connected AI assistant can even place orders on its own</title>
+      <link>https://news.aibase.com/news/32651</link>
+      <description>On Tuesday local time, Meta unveiled Muse Charm, a clip-on wearable device tied to its own AI agent, Muse. It is priced at $299 (about 2,100 yuan), orders are now open, and it will go on sale on December 3, initially limited to the U.S. market. This little gadget has an OLED touchscreen used to display a customizable Muse assistant — its name, appearance, and voice can all be set as you like. Interaction is mainly voice-based: press the button on the side of the device to wake it, then ask it questions or have it get things done. The screen is mainly used to show the assistant’s avatar. It can do quite a lot: take meeting notes, track product price drops and send notifications, set reminders, manage your schedule, and even shop for you. Initial setup requires a device with the Muse app, after which it can be used independently without a phone. Two cameras plus 5G, one-day battery life...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32651</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1202/6393180158643661607077134.png" length="0" type="image/png"/>
+      <pubDate>Wed, 02 Dec 2026 01:46:42 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Amazon releases open-weight reasoning model Ergo: claims to be 50% faster and 10% cheaper than Kimi K3.1 Pro</title>
+      <link>https://news.aibase.com/news/32652</link>
+      <description>On Tuesday local time, Amazon unveiled the open-weight model Ergo at its annual conference in Las Vegas. It is positioned as “an agentic reasoning model designed for real work,” focused on enterprise agents and software development, and is one of Amazon’s fastest and cheapest models to date. Amazon didn’t just run benchmarks: Ergo first posted strong results on agent tests such as DeepSWE, AutomationBench-AA, and Terminal-Bench Science 0.1—ranking first among U.S. open-weight models and in the top two among all open-weight models across seven coding benchmarks. It was also tested on Amazon’s own business tasks, from retail to chip design, and beat every comparison model, including GPT-5.5 and Opus 4.8. Willing to put speed and cost on display Amazon gave the billing numbers directly: in AI software engineering (SWE) work, Ergo averages 14.3 minutes per run and costs $1.41 per task...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32652</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604291619214186_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 02:15:59 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Amazon launches Trainium3SR system: SRAM-dedicated chip paired with Trainium3 boosts inference output by 450%</title>
+      <link>https://news.aibase.com/news/32653</link>
+      <description>Yesterday local time, Amazon announced the launch of the Trainium3SR system. The idea is to combine the standard Trainium3 chip with a dedicated SRAM-based chip to focus specifically on AI inference performance. The division of labor is clear: Trainium3 has high compute power and handles the prefill stage of inference—processing user prompts; SRAM is naturally high-bandwidth, so the dedicated chip takes over the decode stage, where tokens are generated one by one. Prefill is compute-hungry, while decode is bandwidth-hungry. Each chip plays to its strengths, and when combined, they significantly boost the efficiency of inference workloads. Internal testing: from 400 to 2,200 TPS The results speak for themselves: according to Amazon’s internal tests, running the open-source model Ergo on Trainium3 alone delivers a token output rate of 400 TPS; when Trainium3 is paired with Trainium3SR...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32653</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1202/6393180364667185435026369.png" length="0" type="image/png"/>
+      <pubDate>Wed, 02 Dec 2026 02:20:55 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Lawyer Stopped for Using Phone AI to Answer During Court Hearing; U.S. Court Strictly Bans Reliance on Generative AI in Oral Arguments</title>
+      <link>https://news.aibase.com/news/32655</link>
+      <description>Recently, Judge Rosenstengel of the federal district court in East St. Louis, Illinois, issued a new court rule explicitly prohibiting lawyers and self-represented litigants from using artificial intelligence (AI) tools under any circumstances when presenting arguments to the court or during court proceedings. The rule update stemmed from a labor dispute hearing in November this year. At the time, the plaintiff's lawyer repeatedly used an AI chatbot on a phone to generate answers and read them aloud directly when facing questions from the judge, and continued to use it even after the judge explicitly warned him and asked him to present his own arguments. In the order, Rosenstengel noted that the lawyer relied entirely on AI to make statements, with no sign of assessing the accuracy of the generated content or considering the client's interests. She also named mainstream large models...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32655</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202412271704353969_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 03:20:17 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Alibaba Qoder Launches QBot: A 24/7 Online AI Team; Tasks Keep Running Even When the Computer Is Off</title>
+      <link>https://news.aibase.com/news/32658</link>
+      <description>Qoder, Alibaba's agentic coding platform, today launched QBot, officially positioned as a "24/7 online AI team." Users state goals and requirements just like assigning work to a colleague. It keeps pushing forward in the cloud, arranges division of labor, comes back to confirm when authorization or a decision is needed, and finally returns results for acceptance. Subscribers to the international and China editions can claim a limited-time perk of 1,000 QBot-exclusive Credits. Its capabilities cover three areas: users assign goals through conversation, and it breaks down the work itself, calls tools, asks follow-up questions when information is missing, and can remember and reuse commonly used report formats. Multiple QBots each handle their own tasks: a feedback-organizing Bot passes summarized issues to the R&amp;D Bot for verification, and who it was forwarded to is visible in the...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32658</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1202/6393180873190426603326415.png" length="0" type="image/png"/>
+      <pubDate>Wed, 02 Dec 2026 03:45:42 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>After Saying 'A' 100 Times in a Row, She Suddenly Bursts into Wild Laughter and Crows Like a Rooster! Hyper-Realistic AI Virtual Human Interaction Failure Sparks Heated Discussion</title>
+      <link>https://news.aibase.com/news/32659</link>
+      <description>Recently, a video of an American AI virtual human interacting with a person quickly went viral online. What began as a simple repeat-after-me instruction turned into an unexpectedly disastrous “fail” scene. The virtual human in the video is named Emma. She wears a black top and silver earrings, and her highly realistic appearance makes her look very much like a real person. When the human asked Emma to say the letter “A” 100 times in a row, she could at first pronounce it smoothly as instructed. But as the repetitions kept increasing, her speech rhythm gradually became chaotic, and her pronunciation began to show obvious abnormalities. From a Repeating Loop to Eerie Shrieks Soon, Emma fell into a continuous speech loop, and what had been a steady interaction completely spiraled out of control. Even more unexpectedly, she suddenly burst into wild laughter without warning, mixed with...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32659</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <pubDate>Wed, 02 Dec 2026 06:16:14 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Tencent Fully Rolls Out Hunyuan Hy4 Large Model Internally, Cuts External Large Model Quota to 10%</title>
+      <link>https://news.aibase.com/news/32660</link>
+      <description>Recently, in response to market rumors that "Tencent requires all employees to use its self-developed Hunyuan large model," a person familiar with the matter at Tencent confirmed that the company is further optimizing the allocation of internal AI production resources and extensively promoting the Hunyuan Hy4 model across the entire company. According to the internal adjustment plan, as of December 1, 2026, the quota for employees in non-technical positions at Tencent to use external large models has been reduced to 10% of the total quota, and the remaining 90% must be used to call the internal Hunyuan model ; as of January 1, 2027, all employees will use the Hunyuan model by default, and if they need to call external models, they must go through an additional application process. Behind this resource tilt is the iteration of Tencent's self-developed foundation model capabilities and...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32660</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604241547318068_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 06:17:25 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>PowerToys 0.102.3290.0 Update Released, Advanced Paste Adds AI Compliance Prompt</title>
+      <link>https://news.aibase.com/news/32661</link>
+      <description>Microsoft recently rolled out the PowerToys 0.102.3290.0 stable update for Windows 10 and Windows 11, further improving the system experience and practical features. This update focuses on strengthening clipboard collaboration, diagnostic report security, and the stability of the upgrade process. In terms of utilities, Mouse Without Borders fixes issues with IP mapping and clipboard file handling, and file transfers will now reject network paths while retaining local file support. At the same time, system-generated diagnostic reports automatically redact sensitive settings and identifiers, giving users greater peace of mind when sharing troubleshooting information. Advanced Paste Gets an AI Compliance Reminder The most notable highlight of this update is the Advanced Paste feature. When users turn on "Paste with AI," the system displays an AI compliance prompt. This design helps users...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32661</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151633428399_20.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 06:19:06 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>New Trojan TrojanPony Targets AI Skills, Over 480 Open-Source Repositories Compromised</title>
+      <link>https://news.aibase.com/news/32662</link>
+      <description>Security firm AIR Security recently disclosed that a malicious campaign named TrojanPony is spreading across the internet. Attackers are disguising themselves as AI agent skills and plugins for Claude Code to steal passwords and other sensitive information from Windows 10 and Windows 11 computers. The campaign can be traced back to July 2026, when attackers impersonated popular skills such as ponytail, agents-council, and andrej-karpathy-skills, using labels like "enhanced versions" to lure downloads. Because the malicious versions retained the original functionality, users found it difficult to notice anything unusual at first. Stealthy Attack Chain and Trojan Deployment Attackers use digitally signed legitimate updaters to quietly implant malicious code through a DLL side-loading mechanism. Once infection succeeds, the system adds exclusions in Microsoft Defender and then drops an...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32662</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1202/6393181877496337916808717.png" length="0" type="image/png"/>
+      <pubDate>Wed, 02 Dec 2026 06:33:22 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>No Longer Bundled with Office: Microsoft Launches Standalone Copilot to Accelerate Penetration into the Cross-Platform Enterprise AI Market</title>
+      <link>https://news.aibase.com/news/32663</link>
+      <description>On December 2, Microsoft announced in an official blog post that, starting December 1, it has officially opened standalone Copilot subscription purchases to enterprise customers. Businesses no longer need to already hold or purchase Microsoft 365 licenses at the same time to adopt this AI office assistant as needed. The move is intended to further lower the barrier to deploying enterprise-grade AI tools, and it uses a flexible per-user, monthly or annual subscription billing model. Specific pricing will be provided by authorized partners or enterprise sales channels based on actual needs. In terms of core capabilities and ecosystem compatibility, standalone Copilot fully retains its multi-model engine and support for core office components. It integrates large models from OpenAI, Anthropic, and other organizations, and can directly access Word, Excel, and PowerPoint features within the...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32663</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202602270950033335_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 06:39:38 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Fines of up to 15 million euros! EU's new mandatory labeling rules for AI-generated content officially take effect today</title>
+      <link>https://news.aibase.com/news/32664</link>
+      <description>At midnight local time on December 2, two key milestones of the EU AI Act officially took effect. For AI systems placed on the market before August 2 this year, synthetic content they generate in four categories—text, images, audio, and video—must from then on carry machine-readable markings identifying it as AI-generated or manipulated; at the same time, using AI to generate or alter non-consensual intimate imagery and child sexual abuse material has been formally added to the list of prohibited practices. Under Article 50 of the Act, AI system outputs must be marked in an effective, interoperable, robust, and reliable machine-readable format. Systems that only assist with editing and do not materially change the input data, as well as systems legally authorized for criminal investigation and prevention, may be exempt. Penalties are tiered. Violating the marking obligation can, under...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32664</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202306131354273285_5.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 07:25:36 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Google Internal Roadmap Leaked: Search Plans to Upgrade into a Personal Knowledge AI Butler, Shifting from Helping You Find to Acting for You</title>
+      <link>https://news.aibase.com/news/32669</link>
+      <description>The phrase “find information” may soon no longer be enough to contain Google Search’s ambitions. Business Insider reported on December 2 that Liz Reid, head of Google Search, showed some employees an internal roadmap in October, with the transition milestone set for 2027 and beyond: Search will no longer be a courier of web links; instead, it will become a “personal knowledge AI butler” that understands you better the more you use it and can also get things done for you. According to the blueprint, future Search will merge three capabilities—search engine, chatbot, and personal AI agent—into a single system that tracks users’ interests, context, preferred information sources, creators they follow, subscription services, and current projects, and gives tailored recommendations. Reid summed up the shift as moving from “mainly helping users find” to “also helping users get things...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32669</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1203/6393188495743106915398751.png" length="0" type="image/png"/>
+      <pubDate>Thu, 03 Dec 2026 00:56:08 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>:OpenAI Makes Dots Agent Available to ChatGPT Plus Users, Integrates Over 10,000 Plugins and Adds a Standalone Virtual Environment</title>
+      <link>https://news.aibase.com/news/32670</link>
+      <description>On December 2, 2026, local time, OpenAI announced that it was officially rolling out its AI agent (Agent) Dots to ChatGPT Plus subscribers, with availability simultaneously extending to the European Economic Area (EEA), the UK, and Switzerland. The agent was first released in September this year and is designed to compete head-on with similar personal AI assistants such as Instinct, Meta's Muse, and Fo, marking an acceleration in the evolution of general-purpose large models toward cross-application autonomous execution. In terms of technical architecture and core capabilities, Dots is equipped with a dedicated virtual computer to gather information and perform complex tasks, and can also access memories from users' past interactions with ChatGPT and Codex to achieve highly personalized preference adaptation. Currently, Dots has been integrated with more than 10,000 third-party...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32670</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <pubDate>Thu, 03 Dec 2026 01:20:12 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Instagram Tightens Rules on Labeling Realistic AI Content; Undisclosed Content Will Be Restricted in Recommendations</title>
+      <link>https://news.aibase.com/news/32672</link>
+      <description>On December 2, Instagram, a social platform under Meta, announced an update to its AI-generated content management rules, tightening disclosure requirements for realistic AI content that can easily be confused with real footage and imposing distribution restrictions on content that is not properly labeled. As generative AI visual technology iterates rapidly, the boundary between synthetic imagery and real photography is becoming increasingly blurred. Under the new rules, any AI-generated content that could be mistaken for real footage must carry an AI disclosure label, while clearly stylized works such as cartoons and digital art, as well as content that has only undergone minor AI retouching, are exempt. Instagram emphasized that proactively added AI labels serve only as informational notices and will not affect normal content distribution; however, realistic AI content that is not...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32672</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202307070840068235_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 01:31:41 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Google Launches Gemini4Live and Live Translate: First Audio Latency Drops to 0.39 Seconds, API Stays at Original Price</title>
+      <link>https://news.aibase.com/news/32673</link>
+      <description>On December 3, Google officially released new real-time audio models for developers and its core apps, Gemini4Live and Gemini4Live Translate , marking a further breakthrough in the response speed of real-time conversational AI and cross-language interaction. As the successor to Gemini3.8Live released in September this year, the new models are built on Gemini3Pro and extend the capabilities of Gemini4Hydrogen , while all audio streams across the lineup embed SynthID digital watermarks. In terms of performance, Gemini4Live reduces time to first audio (TTFA) from more than 1 second to 0.39 seconds, more than a threefold speedup; after adding an optional advanced thinking mode, its recognition rate on the Tau Voice v2 benchmark improved from 65.1% in the previous generation to 79.6%, supporting execution and narration simultaneously under parallel multi-tool calls. In addition, the model...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32673</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202312070835429226_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 01:45:44 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>South Korea's self-developed AI claimed to reach 90% of overseas performance but was debunked; its lowest actual test score was only 8 points</title>
+      <link>https://news.aibase.com/news/32680</link>
+      <description>The South Korean government previously claimed that the public AI service “AI for Everyone,” set to launch on December 15, had reached 90% of the performance of overseas paid AI services. However, global independent evaluation results show a clear gap between the in-house models of the Korean companies participating in the project and cutting-edge overseas products, with the largest score difference reaching 58 points. According to data from the evaluation platform Artificial Analysis as of December 2, the intelligence index of major Korean AI models was only between 8 and 14 points. Specifically, Upstage’s Solar Pro 4 scored 14 points, KT’s Mi:dm K 3.0 Pro scored 11 points, SK Telecom’s A.X-K2 scored 9 points, and LG AI Research’s K-EXAONE scored only 8 points. Shortcomings in In-House Model Performance and Efficiency By contrast, overseas models showed a significant advantage....</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32680</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202411221551268104_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 03:25:15 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>

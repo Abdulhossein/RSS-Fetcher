@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:29:15 +0000</lastBuildDate>
-    <item>
-      <title>AI Daily: Alibaba Launches Its First Official Large Model NBA Chat; Ideogram 4.0 Open-Source Release; OpenAI Upgrades ChatGPT Memory System</title>
-      <link>https://news.aibase.com/daily/28693</link>
-      <description>Welcome to the "AI Daily" section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Hot AI products Click to learn more : https://app.aibase.com/zh 1. Ideogram 4.0 Open Source Release: 9.3 Billion Parameters Create the Strongest Text-to-Image AI, DesignArena Ranks Fourth Globally Ideogram 4.0, as an open-source image generation model, has become a new choice in the fields of poster creation, brand marketing, and visual content creation due to its powerful text generation capabilities and design controllability. AiBase Summary: 🧠 Ideogram 4.0 uses a single-stream architecture to enhance the ability to generate text and visual content together. 🖋️ Enhances text rendering capabilities...</description>
-      <guid isPermaLink="true">https://news.aibase.com/daily/28693</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_daily</category>
-      <enclosure url="https://upload.chinaz.com/2026/0605/6391625129341169206216808.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 05 Jun 2026 07:50:10 +0000</pubDate>
-      <dc:creator>站长之家</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 04:34:58 +0000</lastBuildDate>
     <item>
       <title>AI Daily: WeChat Open Platform Releases AI Ecosystem Access Guidelines; Moonshot Raises $2 Billion; ChatGPT Launches Emergency Lockdown Mode</title>
       <link>https://news.aibase.com/daily/28743</link>
@@ -1054,7 +1042,7 @@
     <item>
       <title>AI Daily: Tencent Hunyuan releases Hyra 2.0; SenseTime releases SenseNova 6.8 Flash; AI virtual lovers officially placed in the adult section by Apple</title>
       <link>https://news.aibase.com/daily/32056</link>
-      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we bring you hot topics in AI, focus on developers, and help you understand technology trends and innovative AI product applications. Fresh AI products Click to learn more</description>
+      <description>Key Points Tencent Hunyuan releases Hyra 2.0. SenseTime releases SenseNova 6.8 Flash. Apple places AI virtual lovers in the adult section. AI Daily column brings daily AI hot topics and innovative product applications. Credibility The article only provides a brief column introduction without detailed information or sources. Target Audience Developers Business decision makers Keywords AI Daily Tencent Hunyuan SenseTime SenseNova Apple Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we bring you hot topics in AI, focus on developers, and help you understand technology trends and innovative AI product applications. Fresh AI products Click to learn more</description>
       <guid isPermaLink="true">https://news.aibase.com/daily/32056</guid>
       <category>Chinese</category>
       <category>tech</category>
@@ -1205,6 +1193,18 @@
       <category>aibase_daily</category>
       <enclosure url="https://pic.chinaz.com/picmap/thumb/202403290922581712_0.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 01 Dec 2026 08:11:39 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: ByteDance's CapCut Integrates with the U.S. Version of ChatGPT; New Trojan Targets AI Skills; Alibaba's Qoder Releases QBot</title>
+      <link>https://news.aibase.com/daily/32666</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day we bring you hot topics in the AI field, focus on developers, and help you understand technology trends and innovative AI product applications. Fresh AI products Click to learn more : https://app.aibase.com/zh 1. Tencent fully promotes its Hunyuan Hy4 large model internally, cuts external large-model quota to 10% By mandating internal use of its self-developed Hunyuan model and sharply reducing external quotas, Tencent demonstrates a dual strategic intent: technological self-reliance and computing-cost optimization. The move uses real office scenarios as a testing ground for model iteration, which is expected to accelerate a closed loop of capabilities, but it also places higher demands on the model's practical utility and employee adaptability. [AiBase Highlights:] 🚀...</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32666</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202311141129151405_4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 07:57:08 +0000</pubDate>
       <dc:creator>站长之家</dc:creator>
     </item>
   </channel>
