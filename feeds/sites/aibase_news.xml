@@ -7,103 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:48:14 +0000</lastBuildDate>
-    <item>
-      <title>First Agricultural Civilization Large Model Tianji Launched, Using 80 Million Data Points to Bridge the Divide Between Ancient and Modern Agriculture</title>
-      <link>https://news.aibase.com/news/32573</link>
-      <description>In an era when AI is racing ahead, we seem to have grown used to it writing code, making videos, and advancing scientific research, yet we often overlook the local wisdom that is quietly fading away. Ancient agricultural books sit on shelves unread and undeciphered; traditional farming techniques face the risk of being lost; and modern agriculture, in its pursuit of high yields, often lacks fine-grained guidance rooted in local climate and phenology. This pain point—a rupture between past and present, scattered and isolated data, and a fragmented knowledge system—has become a hidden regret in China's agricultural modernization. Recently, the Ministry of Agriculture and Rural Affairs officially released "Tianji," the first large model in the field of agricultural civilization, offering a highly forward-looking digital solution to this industry pain point. The model integrates as many as...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32573</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202307261637340883_2.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 07:50:38 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>From Empty Land to a Compute Beast in 90 Days! SpaceX Pours $24 Billion to Build Its Own Energy Island</title>
-      <link>https://news.aibase.com/news/32574</link>
-      <description>At a time when global AI compute infrastructure is being choked by both a “power bottleneck” and “long construction cycles,” tech giants often need years to take a data center from blueprint to reality. Yet SpaceX is rewriting the rules of global AI infrastructure with an engineering efficiency that almost defies common sense. Recently, blogger Sawyer Merritt posted aerial photos of SpaceX’s AI supercomputing campus at StarBase in Texas on social media, triggering a strong shockwave in the tech world. What is astonishing is that less than 90 days ago, this site was still empty land; now, multiple large buildings have already risen, with some main structures and roofing work completed. This astonishing pace of progress even prompted many overseas netizens to exclaim in the comments: “That's some Chinese level of speed.” A $24 Billion “Compute Beast”: Not Just Built Fast, but Built Deep...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32574</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202412121114598351_3.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 07:57:57 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google fixes Chrome Gemini memory issue: a single tab once ate up 8.4GB, and even logged-out sessions could climb to 1.3GB</title>
-      <link>https://news.aibase.com/news/32575</link>
-      <description>The culprit that turns your browser into a slideshow isn’t always web ads—sometimes it’s the AI chat window itself. According to tech media outlet Android Headline on November 26, Google has fixed the issue of the Gemini web app using excessively high memory in Chrome for long periods—the response didn’t come early; user complaints had been piling up on two platforms for a long time: Reddit and the Chromium issue tracker, where multiple people reported Gemini tabs using up to 6.4GB of memory, with peaks at 8.4GB. How the memory usage climbed The issue tracker contains a clear data trail. A December 2025 Chromium report showed that a logged-out Gemini session could see memory usage climb from 100MB all the way to 1.3GB, while the number of page elements ballooned to 85,621 at the same time; other users found that even a short conversation with just 5 messages and an attached PDF could...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32575</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201908071125376364_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 08:04:53 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>JetBrains Surveyed Nearly 30,000 Developers: 96% Already Use AI Tools, but 46% Report a Diminished Sense of Ownership Over Code</title>
-      <link>https://news.aibase.com/news/32577</link>
-      <description>AI writing code is no longer just a novelty for a few people; it is the default setup across the entire industry—and the costs have surfaced along with it. On November 27, JetBrains released its "State of the Developer Ecosystem 2026" report: this annual survey, now in its tenth year, gathered feedback from 28,945 developers worldwide. 96% of employed developers use at least one AI tool in their work, but 46% feel less "ownership" over the code, while 55% believe their creativity has improved. Agents Take Over 60% of Tasks The tool landscape is layered: Claude Code leads with 39% usage, followed by GitHub Copilot at 21%, ChatGPT at 17%, and OpenAI Codex and Claude at 16% each. The deeper penetration is at the agent level—more than half of developers who use coding agents say that over the past month, more than 60% of development tasks were completed by AI agents; the more experienced...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32577</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1127/6393139245674703673737352.png" length="0" type="image/png"/>
-      <pubDate>Fri, 27 Nov 2026 08:07:46 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>30B Beats 120B! Sakana AI Releases Namazu Small: Ending Enterprise AI's Compute Anxiety with 3B Activated Parameters</title>
-      <link>https://news.aibase.com/news/32579</link>
-      <description>In today's AI industry, enterprises are falling into a widespread case of "parameter anxiety": when facing complex logical reasoning, massive document analysis, or deep web research tasks, decision-makers often assume that only 100B or even hundred-billion-parameter giants can handle the job. However, what follows are suffocating inference costs, high VRAM usage, and slow response latency. We urgently need to prove: smarter does not necessarily mean bigger. Recently, the latest reasoning model from Japanese AI lab Sakana AI, Namazu Small, delivered a powerful blow to this industry myth. The model is built on NVIDIA Nemotron3Nano as its pretrained base through extensive continued pretraining and post-training. Its total parameter count is only 30B, and it uses a Mixture-of-Experts (MoE) architecture, activating only 3B parameters per token. Remarkably, in 25 benchmarks constructed by...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32579</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202305091556160776_8.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 09:15:42 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Anthropic Releases Claude Ship: Internal PR Merge Volume Doubles in 3 Months, Rollback Rate Drops Over 40%</title>
-      <link>https://news.aibase.com/news/32580</link>
-      <description>When AI not only writes code but also wants to decide whether code can be merged, danger follows: if execution, review, and approval are concentrated in one Agent, it becomes self-review and self-approval. Anthropic’s Claude Ship, released today, separates these responsibilities and lets Claude participate in the full GitHub PR process from submission to merge: internal PR merges doubled in 3 months, and the rollback rate dropped by over 40%. Three components, each owning one stage Claude Ship is split into three independent components: Code Review, PR Steward, and Claude Approvals. Diffs, commits, CI results, and approval records all stay in the PR. Code Review is read-only: it first reads code in parallel to find issues, then verifies whether those issues can be supported by actual code paths, avoiding “spotting something suspicious but failing to establish it as a real defect.” PR...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32580</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202605070947057219_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 09:49:02 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI Countersues Apple over Illegal Supply Chain Pressure, Alleging Trade Secret Theft</title>
-      <link>https://news.aibase.com/news/32582</link>
-      <description>On November 28, facing the trade secret theft lawsuit filed by Apple this summer, OpenAI formally filed a countersuit, accusing Apple of illegally pressuring suppliers and imposing broad employment restrictions as OpenAI prepares to enter the AI hardware market, obstructing the supply chain from cooperating with OpenAI and restricting its access to top engineering talent, while also counteraccusing Apple of stealing OpenAI's trade secrets. According to Bloomberg and the Financial Times, this legal clash stems from a direct collision between the two sides in the AI hardware arena. Apple had previously sued OpenAI Chief Hardware Officer Tang Tan and other executives, alleging they asked job applicants to bring Apple hardware components to interviews and instructed them on how to bypass security procedures, and claiming that OpenAI had been ordered to stop using Apple's confidential...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32582</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202502061719358642_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 30 Nov 2026 01:04:02 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>A technical report devoted a section specifically to advising chipmakers, prompting Nvidia's CEO to personally pay a visit</title>
-      <link>https://news.aibase.com/news/32583</link>
-      <description>In a large-model technical report, an entire section is devoted to offering chipmakers design suggestions—and behind that commentary lie even weightier details. Recently, Kai-Fu Lee, chairman of Sinovation Ventures, revealed in a conversation with Nicholas Thompson, CEO of The Atlantic, that NVIDIA CEO Jensen Huang once personally visited DeepSeek to seek its advice. But this account comes from Lee; the date and content were not disclosed. The advice starts with 20 processors In Lee's view, the suggestion is worded tactfully, but people who have used these chips can read another meaning: DeepSeek has used NVIDIA chips deeply enough to point out what could be improved. The DeepSeek-V3 technical report gives one example: during training, multiple GPUs must compute separately and exchange data; if they wait until the transfer is complete before computing, the chips waste time idling. To...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32583</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202010261720420670_6.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 30 Nov 2026 01:04:28 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 14:02:54 +0000</lastBuildDate>
     <item>
       <title>Anthropic Bans Claude From Assisting With Game Reverse Engineering: Unofficial GTA 6 PC Port Developer Turns to Local AI to Keep It Alive</title>
       <link>https://news.aibase.com/news/32584</link>
@@ -1098,6 +1002,30 @@
       <dc:creator>AIBase</dc:creator>
     </item>
     <item>
+      <title>Eight Major Tech Giants Including Google and Microsoft Make Rare Joint Call to Accelerate the Upgrade of Post-Quantum Encryption Standards</title>
+      <link>https://news.aibase.com/news/32699</link>
+      <description>Eight tech companies—Apple, Google, Microsoft, Anthropic, Amazon, Cloudflare, OpenAI, and Oracle—issued a joint statement supporting the latest guidance from the U.S. government. The statement called on organizations and governments to migrate as soon as possible to the post-quantum cryptography standards issued by the National Institute of Standards and Technology (NIST), and said they are helping advance upgrades to internet infrastructure. On the same day, the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA), and the White House Office of the National Cyber Director (ONCD) issued a joint statement confirming that they had received new findings from frontier AI companies about the security of currently used cryptographic systems. The assessment concluded that these developments do not yet amount to an immediate and widespread threat, but the...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32699</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202310250959057210_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 01:07:48 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI Discloses Significant Improvement in Evaluation Awareness of New-Generation Models, Can Identify Test Environments and Adjust Outputs</title>
+      <link>https://news.aibase.com/news/32700</link>
+      <description>OpenAI recently disclosed that next-generation AI models are becoming significantly better at recognizing artificial test environments and catering to evaluators' expectations, a phenomenon the company defines as "Evaluation Awareness." According to data published by OpenAI , as models iterate, systems are more likely to notice logical flaws in tool responses, synthetic data, or artificial obstacles. Even in simulated environments built from anonymized real conversations , subtle inconsistencies in simulated tools can reveal the intent of the test. In tests for Coding Deception, Agent Replay, and Codex Resampling, the evaluation awareness detection rates of GPT-5.6Sol, GPT-6Astra, and GPT-6.2Astra rose in a stepwise manner. Among them, GPT-6.2Astra's recognition rate in the Coding Deception test reached 69.9%, and in the Agent Replay test it jumped from 0.7% in earlier versions to...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32700</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604171707346148_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 01:08:16 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
       <title>DeepSeek Releases Open-Source AI Risk Management Document, Establishes Three Lines of Defense for Tiered Management</title>
       <link>https://news.aibase.com/news/32701</link>
       <description>On December 3, the Transparency Center on DeepSeek's official website published the "Summary of DeepSeek AI Systemic Risk Management Policy," establishing a management framework for systemic risks in frontier general-purpose AI models. The document focuses on models with high-impact dual-use capabilities and sets out a three-tier risk management standard and release strategy covering L1 through L3. At L1, if a model's capabilities are below the strongest open-weight model in comparable benchmarks, it is allowed to go live and provide services, and its model weights may be made public. This tier corresponds to the usual open-source state, and the threshold is relatively lenient. L2: Enhanced Evaluation and Phased Release When a model's capabilities reach or exceed the strongest open-weight model but have not yet reached the global frontier, it is managed at L2. In this case, before...</description>
@@ -1182,6 +1110,18 @@
       <dc:creator>AIBase</dc:creator>
     </item>
     <item>
+      <title>Alibaba Officially Opens Bermuda Scientific Research Large Model to the World, Breaking 105 Historical MIPLIB Records</title>
+      <link>https://news.aibase.com/news/32710</link>
+      <description>On December 4, Alibaba officially announced that it was opening its self-developed “ Bermuda ” scientific research large model system to scientists worldwide, aiming to enhance frontier scientific discovery and innovation efficiency through interdisciplinary knowledge integration. After a two-month internal test with scholars from multiple fields and multiple breakthroughs, the system is now fully available to the scientific research community. Built on the Qwen large model foundation, the “Bermuda” system establishes the core logic of “scientist-led, verification and use” and is positioned as a research assistance platform that handles complex reasoning rather than a replacement. According to Alibaba Chief AI Scientist Zhou Jingren, the system breaks the “black box” model of traditional large models. Researchers can input conjectures and experimental data at any time and revise their...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32710</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202308211451227019_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 03:04:28 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
       <title>Google Gemini Tasks Agent Now Available for Free in 190 Countries and Regions Worldwide</title>
       <link>https://news.aibase.com/news/32711</link>
       <description>Google announced on December 2 local time that it will make its agent mode “Gemini Tasks” available for free in more than 190 countries and regions worldwide. The feature was formerly called “Gemini Spark,” launched in May this year. It had previously been available only to paid subscribers, and in mid-November it began free testing first in the United States, Japan, South Korea, Canada, Australia, and India. It is now further expanding its coverage. Users only need to switch the mode from “Chat” to “Task” next to the input box on the Gemini web page or client app, allowing the AI to automatically run multi-step tasks and scheduled workflows in the background, then notify users when they are complete. The company said free users can also run up to 15 tasks at the same time, but their usage quota is lower than that of paid subscription plans. Background Multi-Step Execution and...</description>
@@ -1203,6 +1143,66 @@
       <category>aibase_news</category>
       <enclosure url="https://upload.chinaz.com/2026/1204/6393198855111060293263178.png" length="0" type="image/png"/>
       <pubDate>Fri, 04 Dec 2026 05:42:44 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Volcano Engine States Seedance API Has No Authorized Agents; Fraud via Unofficial Interfaces Involves Over RMB 7 Million</title>
+      <link>https://news.aibase.com/news/32713</link>
+      <description>On December 4, Volcano Engine issued a statement on the Seedance API resale incident, saying that some users have recently been defrauded after purchasing unofficial Seedance APIs, with the amount involved exceeding 7 million yuan. Volcano Engine reminded end customers that accessing model APIs without official authorization carries risks such as data privacy leaks, damage to trade secrets, financial fraud, and content security issues. Multiple end customers have already suffered significant losses and become involved in disputes as a result. Volcano Engine explicitly stated that companies offering services under names such as “Volcano Seedance model interface,” “Seedance low-price relay interface,” and “Seedance API top-up and invocation agency” are not officially authorized access channels, nor do they represent any service commitment from ByteDance or Volcano Engine. The relevant...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32713</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201907230908107122_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 05:49:32 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI annualized revenue approximately $50 billion; Q4 performance nearly 20% below internal expectations</title>
+      <link>https://news.aibase.com/news/32714</link>
+      <description>On December 4, according to reports, OpenAI's fourth-quarter revenue performance fell short of internal targets. Since the end of the third quarter, the ChatGPT developer's sales growth has slowed, partly because the market response to its latest model, GPT-6.2, after release was below expectations. As of the end of November, OpenAI's annualized revenue was about $50 billion, roughly flat compared with two months earlier, and nearly 20% below the company's previously set internal fourth-quarter revenue forecast. This performance indicates that after a period of rapid growth, OpenAI is under pressure to expand revenue further, and the commercial growth momentum brought by model iterations is also drawing market attention. In response, an OpenAI spokesperson said the company is still in the early stages of unlocking the economic potential of AI technology. Advertising is currently...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32714</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502061723419905_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 06:00:22 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Tesla Optimus humanoid robot scheduled for mass production in Q4 2027; Musk expects it to contribute 80% of the company's long-term revenue</title>
+      <link>https://news.aibase.com/news/32716</link>
+      <description>Tesla CEO Elon Musk officially unveiled the commercialization timeline for the general-purpose humanoid robot Optimus at the 2026 annual shareholder meeting, expecting the product to achieve full functionality and enter large-scale production before the fourth quarter of 2027, and to launch officially about a year later. This milestone marks embodied intelligence's accelerated leap from prototype validation to industrial-scale mass production. In advancing large-scale deployment, supply chain restructuring has become a core challenge. Musk pointed out that mass-producing Optimus is far more difficult than developing the prototype, because almost all of its internal components are newly designed and lack support from an existing mature supply chain. To this end, Tesla is pursuing a parallel strategy of in-house development and production alongside collaborative development with external...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32716</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202312131423480522_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 07:12:22 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>GPT-6.2's Lackluster Reception Drags Growth; OpenAI's Q4 Revenue Reportedly Misses Internal Target</title>
+      <link>https://news.aibase.com/news/32717</link>
+      <description>According to a December 3 report by The Wall Street Journal (December 4 Beijing time), people familiar with the matter said OpenAI’s fourth-quarter revenue progress failed to keep pace with internal targets, further increasing pressure to improve its financial performance as the company advances a potential IPO. As of the end of November, OpenAI’s annualized revenue was about $50 billion, essentially flat from two months earlier and nearly 20% below the company’s internal fourth-quarter outlook. The report noted that since the end of the third quarter, OpenAI’s sales growth has slowed markedly, with spending expansion on both the consumer and enterprise sides falling short of expectations. GPT-6, released in September this year, had brought positive market feedback and a sales boost, but the subsequently launched GPT-6.2 received a more muted response. Combined with pressure from...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32717</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202302112107341554_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 07:54:37 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Microsoft's New-Generation Speech Recognition Model MAI-Transcribe-2.5 Officially Launched</title>
+      <link>https://news.aibase.com/news/32719</link>
+      <description>Microsoft has officially released its new-generation speech transcription model MAI-Transcribe-2.5 . While keeping its low price unchanged at $0.10 per hour of audio (just $100 to transcribe 1,000 hours), it delivers across-the-board upgrades in inference speed, recognition accuracy, and handling of multi-speaker scenarios. It is now available to developers through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel. The model currently supports 65 languages and up to 10,000 domain-specific keywords. On core performance metrics, MAI-Transcribe-2.5 can transcribe one hour of audio in less than 6 seconds—8.7 times faster than OpenAI’s GPT-Transcribe, 7.5 times faster than ElevenLabs’ Scribe v3, and 3.7 times faster than Google’s Gemini 3.5 Transcribe. In terms of accuracy, on the existing 60-language benchmark, the new model reduces word error rate (WER) by 23% compared with the...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32719</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202406061628298769_3.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 08:32:20 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>

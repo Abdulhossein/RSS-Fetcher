@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:46:25 +0000</lastBuildDate>
-    <item>
-      <title>AI Daily: WeChat Open Platform Releases AI Ecosystem Access Guidelines; Moonshot Raises $2 Billion; ChatGPT Launches Emergency Lockdown Mode</title>
-      <link>https://news.aibase.com/daily/28743</link>
-      <description>Welcome to the "AI Daily" section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. New AI products Click to learn more : https://app.aibase.com/zh 1. WeChat Open Platform releases AI ecosystem access guidelines, allowing mini programs to directly call WeChat AI WeChat Open Platform has released "Guidelines for Developers to Access the WeChat AI Ecosystem," providing mini program developers with convenient capabilities to access the WeChat AI ecosystem, marking the acceleration of WeChat's construction of an intelligent interaction ecosystem. AiBase Summary: 🤖 WeChat Open Platform releases AI ecosystem access guidelines, helping mini program developers easily access the WeChat AI...</description>
-      <guid isPermaLink="true">https://news.aibase.com/daily/28743</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_daily</category>
-      <enclosure url="https://pic.chinaz.com/picmap/201911132335396239_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 08 Jun 2026 08:15:57 +0000</pubDate>
-      <dc:creator>站长之家</dc:creator>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 13:59:56 +0000</lastBuildDate>
     <item>
       <title>AI Daily: Kimi Code Open Source Coding Agent Upgraded; Apple Responds to iOS 27 AI Controversy; Ant Connected a New Global Intelligent Payment Chain</title>
       <link>https://news.aibase.com/daily/28781</link>
@@ -1205,6 +1193,18 @@
       <category>aibase_daily</category>
       <enclosure url="https://pic.chinaz.com/picmap/202311141129151405_4.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 02 Dec 2026 07:57:08 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: MiniMax Releases M4 Model; Qwen Open-Sources Qwen4-35B-A3B; Google Launches AI Creation Tool Pillowfort</title>
+      <link>https://news.aibase.com/daily/32718</link>
+      <description>Welcome to the [AI Daily] column! Here is your daily guide to exploring the world of artificial intelligence. Every day, we bring you hot topics in the AI field, focusing on developers to help you understand technology trends and discover innovative AI product applications. New AI products, click to learn more: https://app.aibase.com/zh 1. MiniMax Releases the M4 Model: 2.74 Trillion Parameters, Million-Token Context; Another Strong Player Joins China's Large Model Race MiniMax M4 uses 2.74 trillion total parameters combined with sparse attention to achieve efficient inference. Its highlights include a million-token context, multimodality, and 3x inference speed on Huawei chips; however, its coding ability lags behind Claude Opus 5.5, and its high-risk capability restrictions and third-party evaluations still need attention. [AiBase Highlights:] 🧠 2.74 trillion total parameters, 66...</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32718</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1204/6393197245501582558147558.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 08:13:30 +0000</pubDate>
       <dc:creator>站长之家</dc:creator>
     </item>
   </channel>
