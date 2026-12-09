@@ -3,6 +3,8 @@ requests
 beautifulsoup4
 lxml
 python-dateutil
+yt-dlp
+youtube-transcript-api
 curl_cffi
 cloudscraper
 playwright

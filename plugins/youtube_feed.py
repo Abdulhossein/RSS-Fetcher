@@ -1127,8 +1127,34 @@ class YouTubePlugin(BasePlugin):
             return []
 
         if not self.source:
-            print("[youtube_feed] no source configured — nothing to fetch.")
-            return []
+            # rss_fetcher instantiates the plugin with no arguments, so a
+            # source-less instance now runs batch mode: read every source
+            # from youtube.txt (category blocks) and fetch them all. This
+            # is what makes the daily GitHub Action actually produce
+            # sites/youtube.xml and the per-category feeds (ai, war, ...).
+            sources = _parse_youtube_txt()
+            if not sources:
+                print("[youtube_feed] no source configured and youtube.txt "
+                      "has no entries - nothing to fetch.")
+                return []
+            print(f"[youtube_feed] batch mode: {len(sources)} source(s) "
+                  f"from youtube.txt")
+            all_items: List[Dict[str, Any]] = []
+            for src, cats in sources:
+                print(f"[youtube_feed] -> {src}  "
+                      f"[category: {', '.join(cats)}]")
+                sub = self.__class__(src,
+                                     max_items=self.max_items,
+                                     use_ai=self.use_ai,
+                                     categories=cats)
+                try:
+                    all_items.extend(sub.get_items() or [])
+                except Exception as e:
+                    print(f"[youtube_feed] failed on {src}: {e}")
+                    continue
+            if not all_items:
+                print("[youtube_feed] batch mode produced no items")
+            return all_items
 
         # Fast path: the channel RSS feed returns the latest ~15 videos
         # with title/date/author/description in ONE request, so the
