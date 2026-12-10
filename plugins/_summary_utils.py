@@ -51,8 +51,9 @@ def fit_summary(text: str, max_chars: int = SUMMARY_MAX_CHARS) -> str:
 def extract_article_summary(
     html: str,
     selectors: Sequence[str] = _ARTICLE_BODY_SELECTORS,
+    max_chars: int = SUMMARY_MAX_CHARS,
 ) -> str:
-    """Extract a readable, approximately 900-character article excerpt."""
+    """Extract a readable article excerpt, trimmed to `max_chars`."""
     soup = BeautifulSoup(html, "lxml")
     container = None
     for selector in selectors:
@@ -75,7 +76,7 @@ def extract_article_summary(
     text = " ".join(part for part in paragraphs if part)
     if not text:
         text = container.get_text(" ", strip=True)
-    return fit_summary(text)
+    return fit_summary(text, max_chars)
 
 
 def expand_summary(
@@ -83,16 +84,17 @@ def expand_summary(
     link: str,
     fetch_html: Callable[[str], Optional[str]],
     plugin_name: str,
+    max_chars: int = SUMMARY_MAX_CHARS,
 ) -> str:
     """Use article-page text when existing feed metadata is too short."""
-    description = fit_summary(description)
+    description = fit_summary(description, max_chars)
     if len(description) >= SUMMARY_MIN_CHARS:
         return description
 
     try:
         html = fetch_html(link)
         if html:
-            summary = extract_article_summary(html)
+            summary = extract_article_summary(html, max_chars=max_chars)
             if summary:
                 return summary
             print(f"[{plugin_name}] no article body found on {link}")

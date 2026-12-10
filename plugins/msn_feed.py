@@ -41,9 +41,9 @@ from urllib.parse import urljoin
 import requests as _requests
 
 try:
-    from ._summary_utils import expand_summary
+    from ._summary_utils import expand_summary, fit_summary
 except ImportError:
-    from _summary_utils import expand_summary
+    from _summary_utils import expand_summary, fit_summary
 
 # ---------------------------------------------------------------------------
 # BasePlugin fallback
@@ -277,6 +277,11 @@ _HYDRATION_JS = r"""
 """
 
 
+# Article text budget for <content:encoded>. <description> keeps the
+# default ~900-char summary; only MSN opts into the larger body.
+MSN_BODY_MAX_CHARS = 6000
+
+
 # ===========================================================================
 # Plugin
 # ===========================================================================
@@ -497,12 +502,16 @@ class MSNFeedPlugin(BasePlugin):
                 raw.get("publisher") or ""
             ).strip()
 
-            description = expand_summary(
+            # Full article text for <content:encoded>; a compact ~900-char
+            # version stays in <description>. Other plugins are unaffected.
+            article_text = expand_summary(
                 title,
                 link,
                 self._fetch_article_html,
                 self.name,
+                max_chars=MSN_BODY_MAX_CHARS,
             )
+            description = fit_summary(article_text)
 
             pub_date = self._parse_relative_time(
                 raw.get("time") or "", reference_time
@@ -527,7 +536,10 @@ class MSNFeedPlugin(BasePlugin):
                 "title":       title,
                 "link":        link,
                 "description": description,
-                "content":     None,
+                "content":     (
+                    article_text if len(article_text) > len(description)
+                    else None
+                ),
                 "pubDate":     pub_date,
                 "author":      publisher or "MSN",
                 "guid":        link,
