@@ -7,67 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:08:16 +0000</lastBuildDate>
-    <item>
-      <title>South Korea's self-developed AI claimed to reach 90% of overseas performance but was debunked; its lowest actual test score was only 8 points</title>
-      <link>https://news.aibase.com/news/32680</link>
-      <description>The South Korean government previously claimed that the public AI service “AI for Everyone,” set to launch on December 15, had reached 90% of the performance of overseas paid AI services. However, global independent evaluation results show a clear gap between the in-house models of the Korean companies participating in the project and cutting-edge overseas products, with the largest score difference reaching 58 points. According to data from the evaluation platform Artificial Analysis as of December 2, the intelligence index of major Korean AI models was only between 8 and 14 points. Specifically, Upstage’s Solar Pro 4 scored 14 points, KT’s Mi:dm K 3.0 Pro scored 11 points, SK Telecom’s A.X-K2 scored 9 points, and LG AI Research’s K-EXAONE scored only 8 points. Shortcomings in In-House Model Performance and Efficiency By contrast, overseas models showed a significant advantage. Anthropic’s Claude Fable 5.2 topped the list with 66 points, the group scoring 40 points or above was mainly occupied by Chinese and U.S. companies, and Amazon’s first open-weight model, Ergo, also scored 38 points. Under the rules, “AI for Everyone” is developed by consortia led by SK Telecom, Kakao, and KT. At least 50% of each consortium’s model usage must come from domestically developed foundation models, and at least another 30% must come from models of other Korean companies. The use of foreign models is restricted, and they cannot receive government funding support. In addition to lagging behind top-tier levels, South Korea’s in-house models also showed shortcomings when compared with similarly positioned comparable products. KT’s Mi:dm K 3.0 Pro had an intelligence index below the median of 31 points for comparable models, and it generated about 314 million tokens during the evaluation, nearly four times the median. Speed Disadvantage and Wave of Doubts Upstage’s Solar Pro 4 also suffered from relatively low intelligence and slow responses, taking an average of 50 minutes to complete a single task, more than seven times the 6.8-minute average of comparable models. In addition, the Motif model previously scored 47 points under the old evaluation system in August, but direct comparison is difficult because the evaluation criteria changed. Industry insiders pointed out that the South Korean government’s claims can only be credible if it discloses the overseas models used for comparison, the specific metrics and methods used to calculate the 90% figure, and the actual extent...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32680</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202411221551268104_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 03 Dec 2026 03:25:15 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Weighs only 264g! PICO Space Pro debuts with support for Doubao and SteamVR</title>
-      <link>https://news.aibase.com/news/32681</link>
-      <description>PICO officially launched the split-body mixed reality headset PICO Space Pro on December 2. It is priced at 15,999 yuan in China, with a limited-time launch price of 13,499 yuan. PICO Space Pro features a split-body design that places the battery and most of the computing power in an external compute unit. The head-mounted portion weighs only 264 grams and connects to the compute unit via a cable. Users can put the compute unit in a pocket or place it on a desk to reduce the burden of wearing the headset. In terms of display, the device is equipped with two 1.35-inch Micro-OLED screens, supporting 4K-level display per eye. For core hardware, it uses a Qualcomm Snapdragon Elite spatial computing processor for general computing and rendering, and also features PICO's self-developed Luna chip for spatial awareness and tracking. On the software side, PICO Space Pro runs PICO OS6 and supports eye-tracking and gesture interaction. It allows users to arrange multiple virtual screens in real space, supports PC streaming to SteamVR, and can read videos from a personal NAS via SMB or DLNA, including side-by-side 3D content. In addition, the device integrates Doubao, allowing users to ask real-time questions about what is in front of them. At the launch event, PICO also announced Seedance Space, used for generating 180-degree stereoscopic videos, further expanding spatial video content creation capabilities. PICO Space Pro went on sale in the Chinese market on December 2. The 16GB+256GB version is priced at 15,999 yuan. During the first five days after launch, it is limited to 1,000 units per day, with a discounted price of 13,499 yuan. This launch reflects PICO's further strategic expansion in lightweight headsets, spatial interaction, and the AI content ecosystem.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32681</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1203/6393189449311284696497413.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 03 Dec 2026 03:35:02 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>ChatGPT Weekly Active Users Surpass 1.2 Billion, Paid Users Exceed 100 Million, with Dual-Track Growth in Individual and Enterprise</title>
-      <link>https://news.aibase.com/news/32683</link>
-      <description>According to a December 2 report from Bloomberg, OpenAI revealed at a media briefing on expanding personal AI agents that ChatGPT's weekly active users have surpassed 1.2 billion, and its paid user base has topped 100 million. This figure highlights the platform's strong appeal in both the consumer and business markets. The disclosed "over 100 million" paid customers include individual subscribers plus business and enterprise paid seats combined, not just a single subscription tier such as Plus. Looking back at earlier data, ChatGPT's weekly active users surpassed 900 million in February 2026, when individual subscribers exceeded 50 million and business paid users also exceeded 9 million. User growth over more than two years Since launching in late November 2022 and reaching one million users five days later, ChatGPT's user base has continued to climb. Publicly disclosed weekly active user figures rose from 100 million in November 2023 to about 700 million in July 2025, then crossed the 900 million mark in February 2026. In the second half of 2026, weekly active users climbed further above the 1 billion mark and reached 1.2 billion between September and October. In just a few years, the product has grown from an early novelty tool into an everyday AI gateway with a huge user base. Paid conversion and agent strategy Changes in the paid user mix are also worth noting: from an estimated scale of about 15.5 million at the end of 2024, to about 35 million in mid-2025, and now to combined individual and business paid users exceeding 100 million. The simultaneous expansion of enterprise seats and individual subscriptions provides commercial support for continued product iteration. Meanwhile, OpenAI is advancing product evolution around new directions such as personal AI agents, further expanding use cases. As both user scale and agent capabilities advance, ChatGPT's role in the AI ecosystem continues to deepen.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32683</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1203/6393190237093777553111768.png" length="0" type="image/png"/>
-      <pubDate>Thu, 03 Dec 2026 05:46:58 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Doubao Work Officially Launches AI Colleagues, Bringing Enterprise Offices into the Era of Human-AI Collaboration</title>
-      <link>https://news.aibase.com/news/32684</link>
-      <description>On December 3, Doubao Work announced the official launch of its AI Colleague feature, with initial integration into the Feishu platform. This AI colleague can take on multiple tasks such as project management, data analysis, and anomaly troubleshooting. It has contextual understanding and proactive follow-up capabilities, positioned as a "digital employee that can get work done and communicate." After enterprise administrators grant permissions, employees can search for and create AI colleagues in Feishu, but approval is required before they can join the organization. Currently, this feature offers a 14-day free trial, and officials say that over a hundred companies, including Master Kong and Geely, have already adopted it first. Analysts believe that the implementation of AI colleagues marks a key step for enterprise office work from "tool assistance" to "human-machine collaboration." However, the actual efficiency gains still need to be tested by the market.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32684</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1203/6393190291671310443485291.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 03 Dec 2026 05:55:28 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Dreamina PC Client Officially Launched, Introducing Local Agent and Desktop AI Creation Workbench</title>
-      <link>https://news.aibase.com/news/32687</link>
-      <description>Today, Jimeng officially launched its PC client, positioned as a one-stop AI creation workbench for professional video creators. It focuses on upgrading the creative workflow in three key areas: local Agent collaboration, a desktop canvas, and local asset management. In terms of intelligent collaboration, the Jimeng PC client has a built-in local Agent that can operate a browser to search for creative references, call on local materials to carry out professional creative tasks, and support integration with tools such as Feishu, Baidu Netdisk, ComfyUI, and Blender. It advances creation through natural language conversations. In terms of material editing, the desktop canvas supports dragging entire folders directly into it. Image, video, and audio materials can be displayed quickly. Users can edit by selecting an asset, and can further connect to the Director's Console and timeline to complete shot adjustments and video editing, reducing switching between different creative stages. In terms of asset management, the client supports automatically saving generated images, videos, and audio locally, preserving the original format and quality, and archiving them by project and session. Even if cloud files are renamed or deleted, local copies remain unaffected. The launch of this PC client means that Jimeng is further extending from an online AI content generation tool to a desktop comprehensive creation platform. By integrating Agent tool invocation, local asset management, and professional editing workflows, it explores deep integration between AI and professional video production workflows.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32687</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1203/6393190508865688164383393.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 03 Dec 2026 06:31:39 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 20:35:33 +0000</lastBuildDate>
     <item>
       <title>OpenAI and SpaceX Reach New Agreement; Ban on Cutting Off the Original Cursor Model Is Officially Lifted</title>
       <link>https://news.aibase.com/news/32689</link>
@@ -1183,6 +1123,30 @@
       <dc:creator>AIBase</dc:creator>
     </item>
     <item>
+      <title>Only a 0.74% Parameter Increase Achieves Doubled Depth Performance: Xiaomi's Luo Fuli Team Unveils New Model MiMiMo</title>
+      <link>https://news.aibase.com/news/32822</link>
+      <description>On December 10, Luo Fuli, core lead of Xiaomi's large model, publicly released the technical paper for the new recurrent language model MiMiMo. The research was jointly completed by Xiaomi's core large model team and the LUMIA Lab at Shanghai Jiao Tong University. It successfully extended the recurrence mechanism to a Mixture-of-Experts (MoE) model with about 700 billion parameters, significantly improving parameter efficiency and token efficiency. In terms of architecture design, MiMiMo is based on the HySparse2 architecture (integrating a YOCO-like design with a hybrid sparse design). It repeats layers 2 to 23 of the self-decoder as a whole twice, effectively controlling the parameter scale while increasing computational depth. Unlike conventional recurrent models, MiMiMo shares only the routed expert parameters between the two executions, while the attention layers, routers, and normalization layers remain independently configured, thereby balancing model capacity and computational reuse. Empirical data shows that this design achieves breakthroughs in three key dimensions. In terms of parameter efficiency, under the same amount of computation, MiMiMo adds only 0.74% more parameters and achieves performance comparable to a depth-scaling approach (which requires 38% more parameters) on three agent benchmarks, with lower validation and holdout losses. In terms of token efficiency, compared with a non-recurrent baseline model, MiMiMo improves task pass rates on three agent tests by 8.5 to 20.9 percentage points (including DeepSWE's pass rate jumping from 23.0% to 44.0%), while reducing the number of tokens generated per task by 11% to 36%. In addition, when training data is reused up to 8 times, its validation loss is 11% lower than that of the baseline model, demonstrating excellent self-regularization capability and effectively alleviating the overfitting problem caused by data reuse. The large model industry is currently gradually shifting from relying solely on parameter stacking to pursuing refined optimization of inference and training efficiency. The release of MiMiMo provides a new architectural paradigm for energy-efficient deployment of ultra-large-scale MoE models in complex agent tasks.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32822</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202603021505283233_4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 06:21:39 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Cracking Down Hard on AI Face-Swapping for Livestream E-commerce: Douyin Releases 2026 Anti-Counterfeiting and Infringement Governance Report Card</title>
+      <link>https://news.aibase.com/news/32823</link>
+      <description>On December 10, Douyin's official account "Douyin Blackboard" released the "Douyin Announcement on Governance of AI Impersonation and Infringement Against Public Figures," disclosing the platform's latest governance progress in the field of deep synthesis technology misuse. Data shows that since 2026, Douyin has cumulatively handled more than 2.77 million AI-infringing and rule-violating short videos and image collections throughout the year, and has handled 125,000 related third-party reports, effectively curbing the spread of using AI technology to fake celebrity images for illegal product promotion and marketing. As the barriers to generative AI and deep synthesis technologies have lowered, some black- and gray-market gangs have begun using AI face-swapping and face-merging technologies to misappropriate public figures' likenesses, and have even fabricated family relationships and false personas for commercial traffic generation and spoof content creation. In response to this new type of compliance risk, Douyin upgraded its platform risk control and identification technologies in 2026. By combining feedback from public figures with authorization verification mechanisms, it built an automated governance system covering proactive screening, sample re-scanning, and multi-scenario coordination. By establishing a closed-loop management process of "clue discovery—sample re-check—batch handling—account penalties," the platform achieved regular monitoring and batch cleanup of high-risk AI impersonation content. In addition, Douyin opened a dedicated AI content reporting channel to ordinary users, allowing it to trace and investigate high-frequency infringement scenarios such as AI-spoofed likenesses and AI face-merging to create drama series. The disclosure of this governance data reflects that leading content platforms are accelerating the construction of copyright and likeness-right defense barriers against AIGC (generative artificial intelligence). At a time when AI-generated content is exploding at scale, improving technical identification and full-chain risk control mechanisms has become a key measure for content ecosystem platforms to balance technological innovation with compliance and security.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32823</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202111142108386634_5.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 06:34:50 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
       <title>Midjourney V9 Officially Released: Generates Images While You Type, Can Think, and Comes with 4K Upscaling</title>
       <link>https://news.aibase.com/news/32824</link>
       <description>Midjourney officially launched its V9 image model in the early hours of December 10. It adds a real-time preview feature that lets users see results while typing prompts, and launches a 4K tool for upscaling existing works. V9 can not only understand longer and more complex prompts, but also generate full paragraphs of text and simple diagrams within images. It also comes with 4K upscaling, replacing the original 2K tool. “Thinking Mode” Checks Details and Character Consistency V9 introduces a “Thinking Mode” for complex requests. It can check objects, layout, human anatomy, and text against the prompt, and automatically regenerate when it finds errors. The new editing model also improves the consistency of faces and character appearances across different scenes. The community will gradually switch to V9, with support for switching back to V8.2 or the old site; generating images requires a paid subscription. Image Editing Arena Sees a Burst of New Releases This Week Besides Midjourney V9, the image model world also welcomed two new products this week focused on post-generation editing. Google launched Nano Banana 3 on Gemini on December 8, supporting editing by selecting a single object. Ideogram also launched 4.6 Dev on December 9, which can modify specific elements without affecting other areas of the image.</description>
@@ -1195,6 +1159,18 @@
       <dc:creator>AIBase</dc:creator>
     </item>
     <item>
+      <title>Douyin Removes Over 2.77 Million AI-Infringing Content Items in One Year, Cracking Down on Celebrity Impersonation and Deceptive Sales Promotion</title>
+      <link>https://news.aibase.com/news/32826</link>
+      <description>On December 9, Douyin Blackboard Bulletin released a special governance announcement, disclosing that since 2026 the platform has continued to step up its crackdown on AI impersonation and infringement, handling more than 2.77 million AI-infringing short videos and image collections of various types over the year. In response to abuses such as using deep synthesis technology to fake celebrity images, invent fabricated relatives or interactive relationships, and create false personas for livestream selling, the platform has built a governance system that combines proactive screening, sample re-checks, and multi-scenario coordination. Reports and Inspections Work Hand in Hand In addition to keeping channels open for affected parties to provide feedback and verify authorization, Douyin has also opened an AI content reporting channel to all users, accepting leads on spoofed portraits, face-swapped show edits, and similar content. It received 125,000 third-party reports over the year. Using high-frequency reports and clear infringement scenarios to draw inferences and conduct deeper checks, the platform formed a closed-loop management process of “lead discovery – sample re-check – batch handling – account penalties.” Several Typical Cases Publicized The announcement also disclosed four types of typical governance cases, including one in which, after the family of a deceased musician debunked rumors, the platform continued to remove more than 10,000 AI impersonation videos and permanently disabled the e-commerce permissions of 418 accounts. Cases such as impersonating public figures’ relatives to sell products, synthesizing a professor’s image for memes, and fabricating videos of interactions with entrepreneurs were also strictly cleaned up. Among them, the special campaign against impersonating relatives to promote “Five Black Powder,” together with the follow-up “fake persona” campaign, removed more than 27,000 violating videos in total, and 55,000 infringing videos related to a well-known professor were also removed.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32826</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202111142108381591_4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 07:11:58 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
       <title>Google AI Ultra Opens Access Pilot for OpenClaw and Others; Four Models Available and Do Not Count Against Original Quota</title>
       <link>https://news.aibase.com/news/32827</link>
       <description>On December 9 local time, Google announced that it is opening an official pilot channel for Google AI Ultra subscribers, allowing models such as the Gemini 4 series to be called directly within designated third-party agent frameworks. The pilot runs until January 9, 2027, and is limited to Ultra subscribers with personal accounts and managers of paid family plans; family sharing members, Pro or Plus subscribers, and enterprise and education accounts are not included for now. Compliant Access to Seven Tools and Four Models This pilot covers seven tools, including Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. Users only need to select the corresponding subscription plan in settings and sign in with their personal Google account to authorize access, with no API key configuration required. Available models include Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, and Gemini 3.5 Flash-Lite, which focus respectively on complex reasoning and engineering, high-intensity research and debugging, everyday coding responses, and low-latency background tasks. Dedicated Monthly Quota and Follow-up Arrangements Participating in the pilot provides a dedicated, separate monthly usage quota that will not consume existing quotas in Antigravity, the Gemini app, or Google AI Studio. However, this quota is shared across multiple tools and models and is relatively limited; for heavy use of Gemini 4 Neon, Antigravity is still more cost-effective. Authorization is limited to model inference and does not involve personal data such as email or cloud storage. Once the quota is exhausted or the pilot ends, users must switch to API keys. Reusing login credentials in tools not on the list is still a violation.</description>
@@ -1204,6 +1180,30 @@
       <category>aibase_news</category>
       <enclosure url="https://upload.chinaz.com/2026/1210/6393251322468216939806230.png" length="0" type="image/png"/>
       <pubDate>Thu, 10 Dec 2026 07:27:13 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI Tests AI Agent Dots Outbound Calling Feature, Proactively Identifies as AI to Handle Customer Service Waits</title>
+      <link>https://news.aibase.com/news/32828</link>
+      <description>According to Bloomberg, OpenAI is testing a new feature in a limited trial that allows its AI agent Dots to make outbound calls on behalf of users, further expanding the automation boundaries of personal assistants. Samir Ahmed, the OpenAI employee responsible for developing Dots in the flagship ChatGPT product, confirmed the test on X on Wednesday and said that a user's Dot will always identify itself as an AI assistant during calls. Competitors Square Off and Practical Use Cases As personal AI assistants evolve at an accelerating pace, proactively making calls is seen as a practical capability that helps users bypass cumbersome customer-service voice menus and avoid long waits. Before this, similar agents such as Meta's Muse, Google's Gemini, and SpaceX's Grok Bot have also gradually introduced similar capabilities, competing around automated task execution. Enterprise Attitudes Remain Uncertain and Disputed Currently, OpenAI has not revealed whether it will roll out the outbound calling feature to more users beyond the limited trial. At the same time, whether businesses will accept or choose to block AI-initiated calls remains disputed. Previously, some retail websites took measures to block AI agents used for shopping.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32828</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502061719384092_4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 07:51:49 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Hallucinations Plummet 93%, Can Cite 300 Textbooks: Gemini Notebook Gets a Major Gemini 4 Upgrade</title>
+      <link>https://news.aibase.com/news/32829</link>
+      <description>Google has announced that its note-taking and research organization tool Gemini Notebook (renamed from NotebookLM in July this year) is officially upgrading from the Gemini 3.5 series to the Gemini 4 model family, and is now fully available to subscribers ranging from the $4.99-per-month Google AI Plus plan to the $199 Google AI Ultra plan. Citing the NotebookBench benchmark, Google said the new model achieves a user preference rate of nearly 90% across multiple tasks while reducing “hallucinations” by 93%. In addition to a leap in accuracy, Gemini Notebook has significantly improved efficiency in math operations, data retrieval, and custom code execution. Generation speed for common responses and complex queries has increased by 13% and 33%, respectively, and it now supports background tasks continuing to run after a network disconnection or browser closure. To strengthen its private knowledge base features, the new version lets users turn off web search so answers are strictly based on uploaded files; even when the feature is enabled, retrieval is triggered only by explicit instructions. In addition, the “Expert Intelligence” feature launched in August this year has now expanded to 300 open textbooks, covering subjects ranging from algebra to world history, and supports importing purchased e-books from Google Play Books (collaborators must each purchase their own copy). Competition in the AI-native note-taking tool sector is intensifying. Microsoft is accelerating its efforts to match this with Copilot Notebooks, which supports automatically creating notebooks from Microsoft 365 data, switching between OpenAI and Anthropic models, and generating audio overviews. This dual upgrade of the underlying model and academic ecosystem further consolidates Google’s moat in high-precision AI knowledge management, marking the evolution of personal knowledge base tools from simple information aggregation to highly reliable professional research assistants.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32829</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1210/6393251479226682487101477.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 07:53:27 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>

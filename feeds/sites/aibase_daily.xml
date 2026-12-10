@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:06:13 +0000</lastBuildDate>
-    <item>
-      <title>AI Daily: Meitu ShowShow Enters WeChat AI Ecosystem: Qwen Releases Full-Cycle College Entrance Examination Volunteer Filling Agent; Meituan AI Browser Tabbit 1.0 Officially Launched</title>
-      <link>https://news.aibase.com/daily/28821</link>
-      <description>Welcome to the "AI Daily" section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technology trends and learn about innovative AI product applications. Fresh AI products Click to learn more : https://app.aibase.com/zh 1. Meitu Show秀 Joins WeChat AI Ecosystem, Multiple Platforms Complete Initial Access Simultaneously WeChat has officially opened access rights to its AI ecosystem. Meitu Show秀 became one of the first internal testing applications, integrating into multiple image processing scenarios. JD.com, Meituan, Didi and other platforms also joined the initial testing list, marking the preliminary formation of the WeChat AI ecosystem. AiBase Summary: 📱 WeChat released developer access guidelines, opening AI ecosystem permissions. 🖼️ Meitu Show秀 completed initial adaptation, joining WeChat AI capabilities. 🛒 Multiple platforms such as JD.com, Meituan, and Didi have joined the initial test list. AiBase Summary: 📱 WeChat released developer access guidelines, opening AI ecosystem permissions. 🖼️ Meitu Show秀 completed initial adaptation, joining WeChat AI capabilities. 🛒 Multiple platforms such as JD.com, Meituan, and Didi have joined the initial test list. 2. Alibaba Qwen Launches China's First Full-Cycle Gaokao Volunteer Filling Agent, Free for National Candidates Alibaba Qwen launched China's first full-cycle Gaokao volunteer filling agent, which is freely available to candidates nationwide, marking further deepening of large model applications in vertical civilian areas. AiBase Summary: 🧠 This Agent is based on the Qwen Gaokao Volunteer Model, deeply integrating Quark's eight years of Gaokao data experience. 📊 It provides three core capabilities: "Volunteer Calendar", "Volunteer Report", and "Volunteer Q&amp;A", accurately planning volunteer suggestions. 🌐 Breaking regional and economic barriers, optimizing old devices and weak network environments through an AI Agent scheduling system to achieve inclusive educational consulting. AiBase Summary: 🧠 This Agent is based on the Qwen Gaokao Volunteer Model, deeply integrating Quark's eight years of Gaokao data experience. 📊 It provides three core capabilities: "Volunteer Calendar", "Volunteer Report", and "Volunteer Q&amp;A", accurately planning volunteer suggestions. 🌐 Breaking regional and economic barriers, optimizing old devices and weak network environments through an...</description>
-      <guid isPermaLink="true">https://news.aibase.com/daily/28821</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_daily</category>
-      <enclosure url="https://upload.chinaz.com/2026/0610/6391670268337017395865978.png" length="0" type="image/png"/>
-      <pubDate>Wed, 10 Jun 2026 08:15:49 +0000</pubDate>
-      <dc:creator>站长之家</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 20:32:58 +0000</lastBuildDate>
     <item>
       <title>AI Daily: Xiaomi Opensources AI Coding Assistant MiMo Code; JD MALL's First Humanoid Robots Start Work; Google Releases DiffusionGemma</title>
       <link>https://news.aibase.com/daily/28856</link>
@@ -1205,6 +1193,18 @@
       <category>aibase_daily</category>
       <enclosure url="https://upload.chinaz.com/2026/1209/6393240741484813253785763.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 09 Dec 2026 08:11:05 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Anthropic launches Explore page; Douyin cracks down on AI face-swap e-commerce; Midjourney V9 supports generating images while typing</title>
+      <link>https://news.aibase.com/daily/32830</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we bring you hot topics in AI, focus on developers, and help you understand technology trends and discover innovative AI product applications. Fresh AI products, click to learn more : https://app.aibase.com/zh 1、Anthropic Launches Explore Page: One-Click Remix of Ready-Made AI Tools, No More Reinventing the Wheel Anthropic has productized its internal collaboration workflow. By offering replicable tool templates, it lowers the barrier to AI applications, balancing enterprise governance and inspiration sharing, and is expected to improve organizational efficiency; however, the content quality and intellectual property boundaries of the public ecosystem still need ongoing observation. [AiBase Summary:] 🛠️ Click a button to copy a tool and adjust it as needed, eliminating the need to build from scratch 🏢 Enabled by default in Team, while Enterprise can pin frequently used tools for easy access 🌍 Public gallery can be browsed without login; remixing requires an account; not yet available in the EU and UK [AiBase Summary:] 🛠️ Click a button to copy a tool and adjust it as needed, eliminating the need to build from scratch 🏢 Enabled by default in Team, while Enterprise can pin frequently used tools for easy access 🌍 Public gallery can be browsed without login; remixing requires an account; not yet available in the EU and UK 2、Cracking Down on AI Face-Swap Selling: Douyin Releases 2026 Anti-Counterfeiting and Infringement Governance Report Card The article discloses Douyin's data on governing AI impersonation and infringement, reflecting the platform's proactive prevention and control of deep synthesis risks. Through technical identification, authorization verification, and closed-loop handling, it effectively curbs the chaos of AI face-swap selling. AIGC copyright and portrait rights risk control have become key to platform compliance, while cross-platform collaboration still needs strengthening. [AiBase Summary:] 📊 Handled over 2.77 million pieces of AI-infringing content for the year and received 125,000 reports [AiBase Summary:] 📊 Handled over 2.77 million pieces of AI-infringing content for the year and received 125,000 reports</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32830</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1210/6393249643595819223127469.png" length="0" type="image/png"/>
+      <pubDate>Thu, 10 Dec 2026 08:15:29 +0000</pubDate>
       <dc:creator>站长之家</dc:creator>
     </item>
   </channel>
