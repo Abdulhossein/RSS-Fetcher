@@ -867,7 +867,7 @@ def _basic_cleanup(text: str) -> str:
     return _normalize_whitespace(text)
 
 
-def _fallback_summary(text: str, max_chars: int = 280) -> str:
+def _fallback_summary(text: str, max_chars: int = 2500) -> str:
     """Dumb truncation, used only when there's too little text to score."""
     text = (text or "").strip()
     if len(text) <= max_chars:
@@ -907,7 +907,7 @@ def pure_python_rewrite(raw_text: str) -> str:
     return "\n\n".join(paragraphs)
 
 
-def pure_python_summarize(text: str, max_sentences: int = 3) -> str:
+def pure_python_summarize(text: str, max_sentences: int = 8) -> str:
     """
     Extractive summary with plain Python: score each sentence by the
     frequency of its (non-stopword) words relative to the whole text,

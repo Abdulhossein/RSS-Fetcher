@@ -7,8 +7,8 @@ from typing import Callable, Optional, Sequence
 
 from bs4 import BeautifulSoup
 
-SUMMARY_MAX_CHARS = 900
-SUMMARY_MIN_CHARS = 800
+SUMMARY_MAX_CHARS = 2500
+SUMMARY_MIN_CHARS = 2000
 
 _ARTICLE_BODY_SELECTORS = (
     '[data-widget_type="theme-post-content.default"] '

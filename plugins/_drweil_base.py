@@ -10,10 +10,10 @@ to real browser engines (Playwright / Selenium / undetected-chromedriver).
 In addition to the listing pages, this now visits each article's own page
 to pull the FULL body text, which is used for two things:
     - <content:encoded>  -- the complete article, as simple paragraph HTML
-    - <description>      -- a short, informative summary generated from the
+    - <description>      -- a longer extractive summary generated from the
                              full text with a pure-Python (no AI, no network
-                             call) extractive summarizer, instead of the
-                             site's own short excerpt
+                             call) summarizer, instead of the site's own
+                             short excerpt
 
 If the full-text fetch fails for a given article (bot-blocked, article
 removed, etc.) the plugin falls back to the listing page's excerpt exactly
@@ -510,7 +510,7 @@ def _tokenize_words(text: str) -> List[str]:
     ]
 
 
-def summarize_article(text: str, max_chars: int = 900) -> str:
+def summarize_article(text: str, max_chars: int = 2500) -> str:
     """
     Extractive summary with plain Python: score each sentence by the
     frequency of its (non-stopword) words relative to the whole article,
@@ -592,7 +592,7 @@ class DrWeilBasePlugin:
     FETCH_FULL_TEXT = True
     FULLTEXT_DELAY = 0.2
     FULLTEXT_WORKERS = 6
-    SUMMARY_CHARS = 900
+    SUMMARY_CHARS = 2500
 
     def get_items(self) -> List[Dict[str, Any]]:
         items: List[Dict[str, Any]] = []

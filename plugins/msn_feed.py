@@ -277,8 +277,8 @@ _HYDRATION_JS = r"""
 """
 
 
-# Article text budget for <content:encoded>. <description> keeps the
-# default ~900-char summary; only MSN opts into the larger body.
+# Article text budget for <content:encoded>. <description> uses the
+# shared summary cap (~2500 chars); only MSN opts into the larger body.
 MSN_BODY_MAX_CHARS = 6000
 
 
@@ -502,8 +502,8 @@ class MSNFeedPlugin(BasePlugin):
                 raw.get("publisher") or ""
             ).strip()
 
-            # Full article text for <content:encoded>; a compact ~900-char
-            # version stays in <description>. Other plugins are unaffected.
+            # Full article text for <content:encoded>; a longer summary
+            # stays in <description>. Other plugins are unaffected.
             article_text = expand_summary(
                 title,
                 link,
