@@ -11,15 +11,17 @@ Subscribe to the master feed or a category. Tables below are rewritten on every 
 <!-- AUTO:FEEDS:START -->
 | Feed | Items |
 |------|-------|
-| [all.xml][feed-all] | 634 |
-| [categories/chinese.xml][feed-cat-chinese] | 300 |
-| [categories/english.xml][feed-cat-english] | 334 |
-| [categories/fitness.xml][feed-cat-fitness] | 134 |
-| [categories/happiness.xml][feed-cat-happiness] | 0 |
-| [categories/health.xml][feed-cat-health] | 134 |
+| [all.xml][feed-all] | 800 |
+| [categories/chinese.xml][feed-cat-chinese] | 293 |
+| [categories/english.xml][feed-cat-english] | 400 |
+| [categories/fitness.xml][feed-cat-fitness] | 321 |
+| [categories/happiness.xml][feed-cat-happiness] | 60 |
+| [categories/health.xml][feed-cat-health] | 380 |
 | [categories/lifestyle.xml][feed-cat-lifestyle] | 100 |
 | [categories/news.xml][feed-cat-news] | 100 |
-| [categories/tech.xml][feed-cat-tech] | 300 |
+| [categories/tech.xml][feed-cat-tech] | 293 |
+| [categories/video.xml][feed-cat-video] | 30 |
+| [categories/youtube.xml][feed-cat-youtube] | 30 |
 <!-- AUTO:FEEDS:END -->
 
 ---
@@ -52,4 +54,6 @@ A GitHub Action regenerates feeds daily at 05:00 UTC.
 [feed-cat-lifestyle]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/lifestyle.xml
 [feed-cat-news]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/news.xml
 [feed-cat-tech]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/tech.xml
+[feed-cat-video]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/video.xml
+[feed-cat-youtube]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/youtube.xml
 <!-- AUTO:FEED-LINKS:END -->
