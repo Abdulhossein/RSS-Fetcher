@@ -7,18 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:32:58 +0000</lastBuildDate>
-    <item>
-      <title>AI Daily: Xiaomi Opensources AI Coding Assistant MiMo Code; JD MALL's First Humanoid Robots Start Work; Google Releases DiffusionGemma</title>
-      <link>https://news.aibase.com/daily/28856</link>
-      <description>Welcome to the "AI Daily" section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technology trends and innovative AI product applications. Fresh AI products Click to learn more : https://app.aibase.com/zh 1. Xiaomi open-sources terminal AI programming assistant MiMo Code, featuring a free top multimodal model Xiaomi has open-sourced the terminal AI programming assistant MiMo Code V0.1.0, which is based on OpenCode for secondary development and is released under the MIT license. Its core highlights include a persistent memory system, a dedicated Harness system and Compose mode, as well as excellent performance on authoritative test sets. AiBase Summary: 🧠 Persistent Memory System: Solves the issue of AI forgetfulness through three mechanisms: project memory, session checkpoints, and task progress. 🛠 Dedicated Harness System and Compose Mode: Enhances model and framework compatibility, achieving full-process automated coding. 📈 Excellent Performance on Authoritative Test Sets: Leads in scores compared to similar tools on SWE-Bench Pro and Terminal Bench2. More details: https://mimo.xiaomi.com/mimocode AiBase Summary: 🧠 Persistent Memory System: Solves the issue of AI forgetfulness through three mechanisms: project memory, session checkpoints, and task progress. 🛠 Dedicated Harness System and Compose Mode: Enhances model and framework compatibility, achieving full-process automated coding. 📈 Excellent Performance on Authoritative Test Sets: Leads in scores compared to similar tools on SWE-Bench Pro and Terminal Bench2. More details: https://mimo.xiaomi.com/mimocode 2. JD MALL's first humanoid robots officially start work, supported by Yobot for 618 smart retail JD MALL introduced Yobot-developed humanoid robots during the 618 promotion period, marking the practical application of embodied intelligence technology in commercial scenarios. These robots can interact naturally and guide customers accurately, effectively alleviating high traffic pressure, reflecting the retail industry's exploration of human-robot collaboration and the enhancement of robot productivity under AI empowerment. AiBase Summary: 🤖 Humanoid robots start working at JD MALL, performing tasks such as welcoming guests and guiding customers. 🤝 JD MALL collaborates with Yobot to explore new human-robot collaboration models. 💡 Humanoid robots are...</description>
-      <guid isPermaLink="true">https://news.aibase.com/daily/28856</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_daily</category>
-      <pubDate>Thu, 11 Jun 2026 08:15:38 +0000</pubDate>
-      <dc:creator>站长之家</dc:creator>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 21:41:21 +0000</lastBuildDate>
     <item>
       <title>AI Daily: Gaode Wenda Launches AI Capability Open Call; Meituan Cracks Down on AI-Generated Comments; Wanxiang Yousheng Launches Automatic AI Multi-Channel Audiobook Creation</title>
       <link>https://news.aibase.com/daily/28889</link>
@@ -1205,6 +1194,18 @@
       <category>aibase_daily</category>
       <enclosure url="https://upload.chinaz.com/2026/1210/6393249643595819223127469.png" length="0" type="image/png"/>
       <pubDate>Thu, 10 Dec 2026 08:15:29 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Google Releases Two Gemini Speech Transcription Models; Volcano Engine Launches Knowledge Video Agent; Kimi Work Integrates Over 30 Office Plugins</title>
+      <link>https://news.aibase.com/daily/32858</link>
+      <description>Welcome to the [AI Daily] section! This is your daily guide to exploring the world of AI. Every day, we bring you hot topics in AI, with a focus on developers, helping you understand technology trends and discover innovative AI product applications. Fresh AI products click to learn more : https://app.aibase.com/zh 1. Transcribe 8 hours of audio at once? Google releases two Gemini speech transcription models: Gemini Transcribe Live 1 and Gemini Transcribe 1 Google uses Live 1 and Transcribe 1 to distinguish real-time and batch scenarios, creating a clear division of labor. Low latency, low word error rate, and 8-hour long audio processing metrics are competitive, and automatic language recognition also helps enterprises deploy quickly. However, its stability in complex accents and strong noise environments still needs more real-world validation. [AiBase Highlights:] ⚡ Live 1 focuses on low-latency real-time transcription, suitable for customer service and voice assistants ⏱️ Transcribe 1 processes 8 hours of audio in a single run, speeds up by about 30%, and can distinguish 8 speakers 🌐 Supports automatic recognition of 88/93 languages, integrated into the Gemini app and YouTube captions [AiBase Highlights:] ⚡ Live 1 focuses on low-latency real-time transcription, suitable for customer service and voice assistants ⏱️ Transcribe 1 processes 8 hours of audio in a single run, speeds up by about 30%, and can distinguish 8 speakers 🌐 Supports automatic recognition of 88/93 languages, integrated into the Gemini app and YouTube captions 2. Volcano Engine launches knowledge video Agent: generation cost as low as 0.5 yuan/minute This product pushes Agent capabilities down into the video generation process, balancing content rigor and visual performance through hybrid orchestration, and lowers enterprise integration costs via API and Harness embedding. However, generation stability in complex scenarios still needs continuous validation. [AiBase Highlights:] 🧠 Hybrid orchestration of LLM and DiT, balancing content rigor and visual expressiveness 🔌 Embedding Harness and workflows via API, supporting high-concurrency calls 💰 Generation cost as low as 0.5 yuan/minute, lowering the barrier for enterprise video production Details link: https://docs.volcengine.com/docs/ark/knowledge-video-api-guide?lang=zh [AiBase Highlights:] 🧠 Hybrid orchestration of LLM and DiT, balancing content rigor and visual expressiveness 🔌 Embedding Harness and workflows via API, supporting...</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32858</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1211/6393257761044903761991150.png" length="0" type="image/png"/>
+      <pubDate>Fri, 11 Dec 2026 08:04:35 +0000</pubDate>
       <dc:creator>站长之家</dc:creator>
     </item>
   </channel>
