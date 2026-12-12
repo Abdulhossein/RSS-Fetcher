@@ -907,11 +907,30 @@ def pure_python_rewrite(raw_text: str) -> str:
     return "\n\n".join(paragraphs)
 
 
-def pure_python_summarize(text: str, max_sentences: int = 8) -> str:
+SUMMARY_MAX_CHARS = 3000
+SUMMARY_MIN_SENTENCES = 6
+SUMMARY_MAX_SENTENCES = 40
+
+
+def pure_python_summarize(
+    text: str,
+    max_sentences: Optional[int] = None,
+    max_chars: int = SUMMARY_MAX_CHARS,
+) -> str:
     """
     Extractive summary with plain Python: score each sentence by the
-    frequency of its (non-stopword) words relative to the whole text,
-    then keep the top `max_sentences` in their original order.
+    frequency of its (non-stopword) words relative to the whole text, with
+    a small lede bias (the opening of a video tends to state its topic),
+    then keep the top-scoring sentences, in their original order, up to
+    `max_chars`.
+
+    `max_sentences` scales with the transcript automatically when not given
+    explicitly (roughly 1 kept sentence per 8 source sentences, between
+    SUMMARY_MIN_SENTENCES and SUMMARY_MAX_SENTENCES). A flat sentence count
+    regardless of length meant a 2-hour video's description covered no
+    more of the content than a 3-minute one's -- scaling it means a long
+    transcript still gets a description that actually speaks to the whole
+    video, not just its first couple of minutes.
     """
     text = (text or "").strip()
     if not text:
@@ -919,14 +938,23 @@ def pure_python_summarize(text: str, max_sentences: int = 8) -> str:
 
     lang = _detect_lang(text)
     sentences = _split_sentences(text)
+    if not sentences:
+        return _fallback_summary(text, max_chars)
+
+    if max_sentences is None:
+        max_sentences = max(
+            SUMMARY_MIN_SENTENCES,
+            min(SUMMARY_MAX_SENTENCES, round(len(sentences) / 8) or SUMMARY_MIN_SENTENCES),
+        )
+
     if len(sentences) <= max_sentences:
-        return " ".join(sentences) if sentences else _fallback_summary(text)
+        return _fallback_summary(" ".join(sentences), max_chars)
 
     freq: Dict[str, int] = {}
     for w in _tokenize_words(text, lang):
         freq[w] = freq.get(w, 0) + 1
     if not freq:
-        return _fallback_summary(text)
+        return _fallback_summary(text, max_chars)
 
     max_freq = max(freq.values())
     for w in freq:
@@ -937,11 +965,14 @@ def pure_python_summarize(text: str, max_sentences: int = 8) -> str:
         words = _tokenize_words(sent, lang)
         score = (sum(freq.get(w, 0.0)
                  for w in words) / len(words)) if words else 0.0
+        if idx < 2:
+            score *= 1.15  # lede bias
         scored.append((idx, score, sent))
 
     top = sorted(scored, key=lambda t: t[1], reverse=True)[:max_sentences]
     top_in_order = sorted(top, key=lambda t: t[0])
-    return " ".join(s for _, _, s in top_in_order)
+    summary = " ".join(s for _, _, s in top_in_order)
+    return _fallback_summary(summary, max_chars)
 
 
 # ===========================================================================
