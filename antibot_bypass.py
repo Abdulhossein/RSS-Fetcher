@@ -7,10 +7,17 @@ Each method is optional — if its dependency isn't installed, the method is
 simply not registered in METHODS. This lets the module import cleanly in any
 environment (local, GitHub Actions, minimal container) with only the
 dependencies that are actually available.
+
+Caching: fetched HTML is cached to disk in cache/, keyed by the full URL
+(not just the domain) and stamped with a fetch time; entries older than
+CACHE_TTL_SECONDS (default 6h, env ANTIBOT_CACHE_TTL_SECONDS) are treated
+as a miss and refetched.
 """
 
+import hashlib
 import os
 import pickle
+import time
 from urllib.parse import urlparse
 
 import requests
@@ -58,27 +65,61 @@ except ImportError:
 CACHE_DIR = os.path.join(os.path.dirname(__file__), "cache")
 os.makedirs(CACHE_DIR, exist_ok=True)
 
+# How long a cached page stays fresh before get_html() fetches it again.
+# Overridable via env var for testing / forced refreshes.
+CACHE_TTL_SECONDS = int(
+    os.environ.get("ANTIBOT_CACHE_TTL_SECONDS", str(6 * 60 * 60))  # 6 hours
+)
+
 
 def site_name(url):
     return urlparse(url).netloc.replace("www.", "")
 
 
 def cache_file(url):
-    return os.path.join(CACHE_DIR, f"{site_name(url)}.pkl")
+    """
+    Cache key is the full URL, not just the domain. Two different pages on
+    the same site (a listing page and an article page, say) must not share
+    a cache slot -- otherwise the second fetch would silently get back the
+    first page's HTML. The domain prefix is kept only so files in cache/
+    stay human-browsable; the hash is what actually disambiguates the URL.
+
+    Note: cache files from before this fix (named "<domain>.pkl") are no
+    longer read and can be deleted from cache/ whenever convenient.
+    """
+    digest = hashlib.sha256(url.encode("utf-8")).hexdigest()[:20]
+    return os.path.join(CACHE_DIR, f"{site_name(url)}__{digest}.pkl")
 
 
 def load_cache(url):
     fname = cache_file(url)
-    if os.path.exists(fname):
+    if not os.path.exists(fname):
+        return None
+    try:
         with open(fname, "rb") as f:
-            return pickle.load(f)
-    return None
+            data = pickle.load(f)
+    except Exception:
+        return None
+
+    # Only trust the {"html", "fetched_at"} shape; anything else (corrupt
+    # file, foreign format) is a miss rather than a crash.
+    if not isinstance(data, dict) or "html" not in data:
+        return None
+
+    age = time.time() - data.get("fetched_at", 0)
+    if age > CACHE_TTL_SECONDS:
+        return None  # stale -- let the caller refetch
+
+    return data.get("html")
 
 
 def save_cache(url, html):
     fname = cache_file(url)
-    with open(fname, "wb") as f:
-        pickle.dump(html, f)
+    try:
+        with open(fname, "wb") as f:
+            pickle.dump({"html": html, "fetched_at": time.time(), "url": url}, f)
+    except OSError:
+        pass
 
 
 def user_agent():
