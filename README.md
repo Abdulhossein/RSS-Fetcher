@@ -11,17 +11,17 @@ Subscribe to the master feed or a category. Tables below are rewritten on every 
 <!-- AUTO:FEEDS:START -->
 | Feed | Items |
 |------|-------|
-| [all.xml][feed-all] | 800 |
-| [categories/chinese.xml][feed-cat-chinese] | 300 |
-| [categories/english.xml][feed-cat-english] | 400 |
-| [categories/fitness.xml][feed-cat-fitness] | 321 |
-| [categories/happiness.xml][feed-cat-happiness] | 60 |
-| [categories/health.xml][feed-cat-health] | 380 |
-| [categories/lifestyle.xml][feed-cat-lifestyle] | 100 |
-| [categories/news.xml][feed-cat-news] | 100 |
-| [categories/tech.xml][feed-cat-tech] | 300 |
-| [categories/video.xml][feed-cat-video] | 30 |
-| [categories/youtube.xml][feed-cat-youtube] | 30 |
+| [all.xml][feed-all] | 460 |
+| [categories/chinese.xml][feed-cat-chinese] | 200 |
+| [categories/english.xml][feed-cat-english] | 260 |
+| [categories/fitness.xml][feed-cat-fitness] | 260 |
+| [categories/happiness.xml][feed-cat-happiness] | 0 |
+| [categories/health.xml][feed-cat-health] | 260 |
+| [categories/lifestyle.xml][feed-cat-lifestyle] | 0 |
+| [categories/news.xml][feed-cat-news] | 0 |
+| [categories/tech.xml][feed-cat-tech] | 200 |
+| [categories/video.xml][feed-cat-video] | 0 |
+| [categories/youtube.xml][feed-cat-youtube] | 0 |
 <!-- AUTO:FEEDS:END -->
 
 ---
