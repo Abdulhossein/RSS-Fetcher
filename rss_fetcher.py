@@ -29,12 +29,15 @@ import inspect
 import os
 import pkgutil
 import re
+import signal
 import sys
 import time
 import traceback
+import xml.etree.ElementTree as ET
 from abc import ABC, abstractmethod
 from collections import defaultdict
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional
 from urllib.parse import urlparse
@@ -63,6 +66,26 @@ MAX_FETCH_BYTES = 5 * 1024 * 1024
 # workflow is killed. 15 minutes leaves ~5 minutes for category/master
 # feed building, README update, and the git commit step.
 TIME_BUDGET_SECONDS = 15 * 60
+
+# A single plugin (e.g. one that drives a headless browser) must not be able
+# to consume the *entire* remaining time budget by itself -- that would starve
+# every plugin after it. Cap any one plugin's get_items() call to this many
+# seconds (or whatever's left of the overall budget, whichever is smaller).
+# SIGALRM only exists on Unix (the GitHub Actions runner is ubuntu-24.04), so
+# this degrades to "no per-plugin timeout" rather than crashing on Windows.
+PLUGIN_TIMEOUT_SECONDS = int(
+    os.environ.get("RSS_FETCHER_PLUGIN_TIMEOUT_SECONDS", str(4 * 60))
+)
+_HAS_SIGALRM = hasattr(signal, "SIGALRM")
+
+
+class _PluginTimeoutError(TimeoutError):
+    pass
+
+
+def _alarm_handler(signum: int, frame: Any) -> None:
+    raise _PluginTimeoutError("plugin exceeded its per-plugin time budget")
+
 
 _SAFE_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,80}$")
 _SAFE_REPO = re.compile(r"^[\w.-]+/[\w.-]+$")
@@ -251,6 +274,86 @@ def _normalize_item(item: Any) -> Optional[Dict[str, Any]]:
     return normalized
 
 
+_RSS_NS = {
+    "content": "http://purl.org/rss/1.0/modules/content/",
+    "dc": "http://purl.org/dc/elements/1.1/",
+}
+
+
+def _load_previous_items(path: Optional[Path]) -> List[Dict[str, Any]]:
+    """Read the items back out of a previously-written site feed (sites/*.xml).
+
+    Used so that a plugin which fails or times out on a given run doesn't
+    wipe its previous articles out of the category/master feeds -- without
+    this, a single transient site outage would make every one of that site's
+    past items vanish from all.xml and its categories on that run, even
+    though sites/<name>.xml itself is left untouched and still correct.
+    """
+    if path is None or not path.exists():
+        return []
+    try:
+        tree = ET.parse(path)
+    except ET.ParseError:
+        return []
+
+    items: List[Dict[str, Any]] = []
+    for item_el in tree.getroot().findall("./channel/item"):
+        title = (item_el.findtext("title") or "").strip()
+        link = (item_el.findtext("link") or "").strip()
+        if not title or not _is_http_url(link):
+            continue
+
+        pub_date = None
+        pub_text = item_el.findtext("pubDate")
+        if pub_text:
+            try:
+                pub_date = parsedate_to_datetime(pub_text)
+            except (TypeError, ValueError):
+                pub_date = None
+
+        content = item_el.findtext("content:encoded", namespaces=_RSS_NS)
+        author = item_el.findtext("author") or item_el.findtext(
+            "dc:creator", namespaces=_RSS_NS
+        )
+        categories = [
+            c.text.strip() for c in item_el.findall("category")
+            if c.text and c.text.strip()
+        ]
+
+        image = None
+        enclosures: List[Dict[str, Any]] = []
+        for enc_el in item_el.findall("enclosure"):
+            url = enc_el.get("url")
+            if not url or not _is_http_url(url):
+                continue
+            etype = enc_el.get("type") or ""
+            try:
+                length = int(enc_el.get("length") or 0)
+            except (TypeError, ValueError):
+                length = 0
+            enclosures.append({"url": url, "type": etype, "length": length})
+            if image is None and etype.startswith("image/"):
+                image = url
+
+        guid = item_el.findtext("guid")
+
+        item = _normalize_item({
+            "title": title,
+            "link": link,
+            "description": item_el.findtext("description"),
+            "content": content,
+            "pubDate": pub_date,
+            "author": author,
+            "guid": guid,
+            "categories": categories,
+            "image": image,
+            "enclosures": enclosures,
+        })
+        if item:
+            items.append(item)
+    return items
+
+
 def _default_feed_link() -> str:
     repo = os.environ.get("GITHUB_REPOSITORY", "Abdulhossein/RSS-Fetcher")
     if not _SAFE_REPO.fullmatch(repo):
@@ -294,6 +397,26 @@ def build_rss(
     return fg.rss_str(pretty=True).decode("utf-8")
 
 
+_IMAGE_EXT_MIME = {
+    ".png": "image/png",
+    ".webp": "image/webp",
+    ".gif": "image/gif",
+    ".svg": "image/svg+xml",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+}
+
+
+def _guess_mime(url: str) -> str:
+    """Best-effort MIME type from a URL's extension. Defaults to the most
+    common case (JPEG) rather than a wrong/generic type when unknown."""
+    path = urlparse(url).path.lower()
+    for ext, mime in _IMAGE_EXT_MIME.items():
+        if path.endswith(ext):
+            return mime
+    return "image/jpeg"
+
+
 def _add_entry(fg: FeedGenerator, item: Dict[str, Any], dc_ok: bool) -> None:
     fe = fg.add_entry()
     fe.title(item["title"])
@@ -325,10 +448,7 @@ def _add_entry(fg: FeedGenerator, item: Dict[str, Any], dc_ok: bool) -> None:
     for cat in _as_str_list(item.get("categories")):
         fe.category(term=cat)
 
-    image = item.get("image")
-    if image and _is_http_url(image):
-        fe.enclosure(str(image), 0, "image/jpeg")
-
+    enclosure_urls: set = set()
     for enc in item.get("enclosures") or []:
         if not isinstance(enc, dict):
             continue
@@ -342,8 +462,17 @@ def _add_entry(fg: FeedGenerator, item: Dict[str, Any], dc_ok: bool) -> None:
         fe.enclosure(
             str(url),
             max(length, 0),
-            str(enc.get("type") or "application/octet-stream"),
+            str(enc.get("type") or _guess_mime(str(url))),
         )
+        enclosure_urls.add(str(url))
+
+    # Only add a separate enclosure for "image" if it wasn't already covered
+    # by the loop above -- plugins that put the cover image in BOTH "image"
+    # and "enclosures" (with its correct type) would otherwise get it twice,
+    # once correctly typed and once mislabeled as image/jpeg.
+    image = item.get("image")
+    if image and _is_http_url(image) and str(image) not in enclosure_urls:
+        fe.enclosure(str(image), 0, _guess_mime(str(image)))
 
 
 # ---------------------------------------------------------------------------
@@ -564,10 +693,53 @@ def run() -> None:
 
         print(f"→ Processing: {plugin.name}")
 
+        out_path = _safe_feed_path(SITES_DIR, plugin.name)
+        plugin_cats = [
+            c for c in (_as_str_list(plugin.categories)) if safe_feed_name(c)
+        ]
+
+        def _merge_into_aggregates(merged_items: List[Dict[str, Any]]) -> None:
+            all_items.extend(merged_items)
+            for cat in plugin_cats:
+                safe = safe_feed_name(cat)
+                if safe:
+                    category_map[safe].extend(merged_items)
+
+        def _fall_back_to_previous(reason: str) -> None:
+            prev_items = _load_previous_items(out_path)
+            if not prev_items:
+                return
+            for item in prev_items:
+                cats = _as_str_list(item.get("categories"))
+                cats.extend(plugin_cats)
+                cats.append(plugin.name)
+                seen = set()
+                item["categories"] = [
+                    c for c in cats if c and not (c in seen or seen.add(c))]
+            print(f"  ↺ {reason} — reusing {len(prev_items)} item(s) from "
+                  f"the previous sites/{plugin.name}.xml for category/master "
+                  f"feeds (site feed itself left unchanged)")
+            _merge_into_aggregates(prev_items)
+
+        remaining_budget = TIME_BUDGET_SECONDS - \
+            (time.monotonic() - run_started)
+        plugin_deadline = max(1, int(min(PLUGIN_TIMEOUT_SECONDS, remaining_budget)))
+        old_handler = None
+        if _HAS_SIGALRM:
+            old_handler = signal.signal(signal.SIGALRM, _alarm_handler)
+            signal.alarm(plugin_deadline)
+
         try:
-            raw_items = plugin.get_items()
+            try:
+                raw_items = plugin.get_items()
+            finally:
+                if _HAS_SIGALRM:
+                    signal.alarm(0)
+                    signal.signal(signal.SIGALRM, old_handler)
+
             if raw_items is None:
                 print("  ⚠ No items returned")
+                _fall_back_to_previous("No items returned")
                 continue
 
             cap = _item_cap(plugin)
@@ -579,11 +751,9 @@ def run() -> None:
 
             if not items:
                 print("  ⚠ No items returned")
+                _fall_back_to_previous("No items returned")
                 continue
 
-            plugin_cats = [
-                c for c in (_as_str_list(plugin.categories)) if safe_feed_name(c)
-            ]
             for item in items:
                 cats = _as_str_list(item.get("categories"))
                 cats.extend(plugin_cats)
@@ -599,7 +769,6 @@ def run() -> None:
                 items=items,
                 language=plugin.language or "en",
             )
-            out_path = _safe_feed_path(SITES_DIR, plugin.name)
             if out_path is None:
                 print(
                     f"  ⚠ Unsafe plugin name '{plugin.name}' – skipped write")
@@ -607,15 +776,17 @@ def run() -> None:
             _write_text(out_path, rss_content)
             print(f"  ✓ sites/{plugin.name}.xml  ({len(items)} items)")
 
-            all_items.extend(items)
-            for cat in plugin_cats:
-                safe = safe_feed_name(cat)
-                if safe:
-                    category_map[safe].extend(items)
+            _merge_into_aggregates(items)
 
+        except _PluginTimeoutError:
+            print(f"  ⏱ Timed out after {plugin_deadline}s – skipped "
+                  f"(per-plugin budget; see RSS_FETCHER_PLUGIN_TIMEOUT_SECONDS)")
+            skipped_plugins.append(plugin.name)
+            _fall_back_to_previous("Timed out")
         except Exception as e:
             print(f"  ✗ Error while processing {plugin.name}: {e}")
             traceback.print_exc()
+            _fall_back_to_previous("Errored")
 
     if skipped_plugins:
         print(f"\n⚠ Time budget reached — skipped {len(skipped_plugins)} "
