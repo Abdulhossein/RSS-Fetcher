@@ -79,7 +79,24 @@ PLUGIN_TIMEOUT_SECONDS = int(
 _HAS_SIGALRM = hasattr(signal, "SIGALRM")
 
 
-class _PluginTimeoutError(TimeoutError):
+class _PluginTimeoutError(BaseException):
+    """
+    Deliberately NOT a subclass of Exception (unlike TimeoutError).
+
+    Plugins and their fetch helpers are full of "except Exception as e:
+    print(...)" around individual HTTP attempts (by design -- one failed
+    request shouldn't kill the whole plugin). If this fired as a normal
+    Exception, the SIGALRM could land mid-request and get silently
+    swallowed by exactly one of those handlers, logged as if it were a
+    network error, and the plugin would then carry on running with no
+    timeout left armed -- which is exactly what happened to aibase_daily
+    in production ("curl_cffi failed: plugin exceeded its per-plugin time
+    budget" followed by the plugin finishing normally, uninterrupted).
+    Deriving from BaseException -- the same trick Python itself uses for
+    KeyboardInterrupt/SystemExit -- means "except Exception" cannot catch
+    it, so it reliably reaches the except _PluginTimeoutError handler in
+    run() no matter where inside a plugin the alarm happens to land.
+    """
     pass
 
 
