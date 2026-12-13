@@ -20,6 +20,7 @@ Subscribe to the master feed or a category. Tables below are rewritten on every 
 | [categories/lifestyle.xml][feed-cat-lifestyle] | 100 |
 | [categories/news.xml][feed-cat-news] | 100 |
 | [categories/tech.xml][feed-cat-tech] | 300 |
+| [categories/telegram.xml][feed-cat-telegram] | 50 |
 | [categories/video.xml][feed-cat-video] | 30 |
 | [categories/youtube.xml][feed-cat-youtube] | 30 |
 <!-- AUTO:FEEDS:END -->
@@ -54,6 +55,7 @@ A GitHub Action regenerates feeds daily at 05:00 UTC.
 [feed-cat-lifestyle]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/lifestyle.xml
 [feed-cat-news]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/news.xml
 [feed-cat-tech]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/tech.xml
+[feed-cat-telegram]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/telegram.xml
 [feed-cat-video]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/video.xml
 [feed-cat-youtube]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/youtube.xml
 <!-- AUTO:FEED-LINKS:END -->
