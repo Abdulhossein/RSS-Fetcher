@@ -1,0 +1,17 @@
+# telegram.txt
+# Same format as youtube.txt: a category name, an opening brace, one
+# channel per line, a closing brace. Accepts any of these per line:
+#   channelname
+#   @channelname
+#   t.me/channelname
+#   https://t.me/channelname
+# Invite links (t.me/+... or t.me/joinchat/...) are private channels and
+# CANNOT be read without logging in -- don't bother adding them, they'll
+# just be skipped with a warning.
+#
+# Replace the example block below with your real channel list.
+
+news {
+    https://t.me/durov
+    https://t.me/khabarha_daily
+}
