@@ -12,6 +12,6 @@
 # Replace the example block below with your real channel list.
 
 news {
-    https://t.me/durov
     https://t.me/khabarha_daily
+    https://t.me/enDailyNews
 }
