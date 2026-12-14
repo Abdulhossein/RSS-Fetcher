@@ -21,8 +21,8 @@ Subscribe to the master feed or a category. Tables below are rewritten on every 
 | [categories/news.xml][feed-cat-news] | 100 |
 | [categories/tech.xml][feed-cat-tech] | 300 |
 | [categories/telegram.xml][feed-cat-telegram] | 50 |
-| [categories/video.xml][feed-cat-video] | 0 |
-| [categories/youtube.xml][feed-cat-youtube] | 0 |
+| [categories/video.xml][feed-cat-video] | 30 |
+| [categories/youtube.xml][feed-cat-youtube] | 30 |
 <!-- AUTO:FEEDS:END -->
 
 ---

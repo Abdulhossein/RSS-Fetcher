@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:19:09 +0000</lastBuildDate>
-    <item>
-      <title>AI Daily: Gaode Wenda Launches AI Capability Open Call; Meituan Cracks Down on AI-Generated Comments; Wanxiang Yousheng Launches Automatic AI Multi-Channel Audiobook Creation</title>
-      <link>https://news.aibase.com/daily/28889</link>
-      <description>Welcome to the "AI Daily" section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technology trends and learn about innovative AI product applications. New AI products Click to learn more : https://app.aibase.com/zh 1. Let small stores use the smart brain of large chains, Gaode's "Ask Store" launches AI capability open call Gaode Yun Tu announced the launch of a commercial intelligent agent ecosystem and initiated the public testing of "Gaode Ask Store", providing small and medium-sized merchants with the intelligent operation capabilities that are exclusive to large chain brands. The product focuses on three directions: "ask data", "location selection", and "operations", offering multiple business skills covering the entire life cycle of the store. At the same time, Gaode Ask Store has reached deep cooperation with multiple partners, accelerating the commercialization of spatial intelligence technology, and providing a model for empowering the real economy with large model technology. AiBase Summary: 📍 Gaode Ask Store opens an intelligent agent ecosystem, empowering small and medium-sized merchants 📊 Provides core skills such as location recommendations and site evaluation 🤝 Collaborates with Wangshang Bank, DingTalk Wukong, and others to build an ecosystem AiBase Summary: 📍 Gaode Ask Store opens an intelligent agent ecosystem, empowering small and medium-sized merchants 📊 Provides core skills such as location recommendations and site evaluation 🤝 Collaborates with Wangshang Bank, DingTalk Wukong, and others to build an ecosystem 2. Wanjing Yousheng launches "Fully Automatic AI Multicast Audiobook Creation", cost less than 8 yuan for ten thousand characters Wanjing Yousheng officially launched the "Fully Automatic AI Multicast Audiobook Creation" system, significantly reducing production costs through automated production processes and meeting the demand for large-scale content from copyright holders. AiBase Summary: 🤖 Wanjing Yousheng launches a fully automatic AI multicast audiobook creation system, achieving an audio production line without human supervision. 💰 Costs are significantly reduced, with a cost of only 7-8 yuan per ten thousand characters, far lower than traditional solutions and other market tools. 🔄 Dual-track production engine meets both high-quality and large-scale needs, helping copyright...</description>
-      <guid isPermaLink="true">https://news.aibase.com/daily/28889</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_daily</category>
-      <enclosure url="https://pic.chinaz.com/picmap/201811151621143684_43.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 12 Jun 2026 08:24:09 +0000</pubDate>
-      <dc:creator>站长之家</dc:creator>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 21:56:35 +0000</lastBuildDate>
     <item>
       <title>AI Daily: DouBao Launches Task Mode; Yuanbao Fully Integrates IMA Public Knowledge Base; ZhiPu GLM-5.2 Fully Open-Source</title>
       <link>https://news.aibase.com/daily/28924</link>
@@ -1206,6 +1194,18 @@
       <category>aibase_daily</category>
       <enclosure url="https://upload.chinaz.com/2026/1211/6393257761044903761991150.png" length="0" type="image/png"/>
       <pubDate>Fri, 11 Dec 2026 08:04:35 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: OpenAI launches GPT-6.3 Astra; Kimi plans to launch its first Flash model; Volcano Engine's Seedance new version to debut this week</title>
+      <link>https://news.aibase.com/daily/32884</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we present hot topics in the AI field, focus on developers, and help you gain insight into technology trends and learn about innovative AI product applications. Fresh AI products click to learn more : https://app.aibase.com/zh 1. OpenAI launches GPT-6.3 Astra, with native audio-video understanding and a 24-hour continuous mode GPT-6.3 Astra strengthens native multimodal understanding, long-duration continuous execution, and reasoning efficiency. Audio-video processing costs have decreased, and it can self-correct. Pricing remains at the previous generation's level while safety guardrails are upgraded, making it more pragmatic in balancing capability release and risk control. [AiBase Summary:] 🎧 Native audio-video understanding directly, without transcription or frame extraction, greatly reducing long-video costs ⏱️ 24-hour continuous execution mode, allowing long-chain tasks to be repeatedly verified and adjusted 🔒 Pricing unchanged with strengthened safety guardrails, restricting high-risk cybersecurity assistance [AiBase Summary:] 🎧 Native audio-video understanding directly, without transcription or frame extraction, greatly reducing long-video costs ⏱️ 24-hour continuous execution mode, allowing long-chain tasks to be repeatedly verified and adjusted 🔒 Pricing unchanged with strengthened safety guardrails, restricting high-risk cybersecurity assistance 2. Moonshot AI's Kimi plans to launch its first Flash model, adapting to domestic chips and shifting toward cost reduction and efficiency gains Kimi's shift from stacking parameters to launching a Flash-level lightweight model is a pragmatic choice under computing power constraints and cost pressure. The new model's adaptation to domestic chips helps reduce inference costs, but whether it can strike a balance between efficiency and capability still needs market validation. [AiBase Summary:] ⚡ Launching its first Flash-level model, adapted for inference on domestic chips 📊 Demand for lightweight models is exploding, with DeepSeek Flash leading in consumption ⚖️ High pricing and computing power pressure are forcing Kimi to shift toward cost reduction and efficiency gains [AiBase Summary:] ⚡ Launching its first Flash-level model, adapted for inference on domestic chips 📊 Demand for lightweight models is exploding, with DeepSeek Flash leading in consumption ⚖️ High pricing and computing...</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32884</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1214/6393284290241957311583240.png" length="0" type="image/png"/>
+      <pubDate>Mon, 14 Dec 2026 08:11:34 +0000</pubDate>
       <dc:creator>站长之家</dc:creator>
     </item>
   </channel>
