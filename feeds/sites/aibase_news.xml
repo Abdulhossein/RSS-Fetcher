@@ -7,199 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:57:32 +0000</lastBuildDate>
-    <item>
-      <title>Open-source tool Strata goes viral on GitHub, driving large models to accelerate their move to consumer-grade local devices</title>
-      <link>https://news.aibase.com/news/32769</link>
-      <description>On December 8, open-source tools for running large models locally on consumer-grade hardware surged on GitHub’s trending list, taking five of the top nine spots that day. The open-source project Strata ranked second on the trending list, with about 56,000 stars and 2,847 new stars in a single day. Strata focuses on being free, open-source, and requiring no registration. It supports one-click installation on Windows, Linux, and macOS for both desktop and command line. After models are downloaded, inference can run completely offline with no usage-based compute fees. Hardware support covers Nvidia RTX 20 series GPUs (released in 2018) through RTX 50 series GPUs, some AMD and Intel GPUs (Linux only), Apple M1 and newer chips, and the Nvidia DGX Spark mini AI supercomputer (Linux only). Its models are mainly Alibaba’s Qwen series and Tencent’s Hy4-Flash, and it provides local interfaces compatible with OpenAI and Anthropic that can connect to AI coding tools. Among projects in the same space, magnitude can distribute models across GPUs, memory, and SSDs to load larger models, with all data and models kept entirely local. It has about 11,700 stars (1,026 new in a single day). The derivative project basalt is optimized for Nvidia Blackwell GPUs, supports Linux and Windows x64, and is compatible with models such as Qwen, DeepSeek, Baidu ERNIE, and Zhipu GLM. It has about 4,000 stars (763 new in a single day). Privacy protection and API cost control are driving increased interest in local deployment, but stars do not equal maturity. Strata still has about 1,400 unresolved issues, 1,100 pull requests waiting to be merged, and more than 11,000 commits. It is undergoing rapid iteration, and its actual performance and compatibility still need to be verified by third-party reviews.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32769</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202306131355463905_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 06:41:15 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Kimi Code Desktop Launches Built-in Browser: Watch Agent Operations in Real Time, Circle-Select Webpages for One-Click Modification</title>
-      <link>https://news.aibase.com/news/32772</link>
-      <description>Kimi Smart Assistant's official Weibo account announced that Kimi Code Desktop has launched a "Built-in Browser" feature, placing webpages used in tasks on the right side of the conversation pane. When the Agent performs actions such as looking up information, clicking links, or downloading files, users can see what it is doing in real time and take over at any time. This feature is essentially a dedicated web workspace built for the Agent, making web interaction between users and the agent more convenient and natural. In the right-hand window, long blocks of textual reasoning traces are turned into a visualized interactive display, so users can watch the Agent's work process as if watching a live stream. Take Over at Any Time, Make Precise Edits with Webpage Annotation When you ask Kimi to visit a webpage and test navigation in a conversation, it executes step by step according to its plan. Users can view this in the right-side panel or click "I'll Take Over" to try it manually. Clicking "Annotate Webpage" to the right of the address bar also enters annotation mode; hover to highlight and click to select a single element, or drag a box to select an area in bulk. After entering modification comments in the pop-up panel and clicking "Add to Input Box", the annotations and comments are added to the conversation input box together. When selecting a single element, you can also choose to attach a screenshot to help the model understand the request more accurately. Dive into Element Details for Smoother Human-AI Collaboration For more fine-grained control and edits, users can also expand element details, view or edit page information such as Selector, and quickly copy or enter CSS class names. Kimi says the built-in browser provides the Agent with a dedicated space for viewing and operating webpages. Whether you let the agent execute, take over at any time, or annotate directly, it reduces the subtle friction of human-AI collaboration and makes the overall experience more coherent and smooth.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32772</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1208/6393234091342589876656720.png" length="0" type="image/png"/>
-      <pubDate>Tue, 08 Dec 2026 07:35:45 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI's first AI hardware, built around ChatGPT Dots, is hockey puck-sized and donut-shaped</title>
-      <link>https://news.aibase.com/news/32773</link>
-      <description>Bloomberg reporter Mark Gurman recently revealed that OpenAI will launch its first AI hardware product next year. The device is built around ChatGPT Dots, and its design concept is similar to Meta's Muse Charm. This new product may resemble a smart speaker, with animated effects and even movable parts. Gurman said the device looks like a donut and is about the size of a hockey puck. Leveraging the Dots Interaction Core to Reach into Daily Life and Shopping Scenarios ChatGPT Dots is essentially a personified wrapper for ChatGPT's Computer Use. After receiving user authorization, it can access emails and calendars to learn various details about the user's life. If users allow ChatGPT Wallet to manage their funds, Dots can even shop on their behalf. With its hardware form factor and personified interaction, this device is expected to further expand AI's practical applications in daily life.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32773</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1208/6393234181143642384612514.png" length="0" type="image/png"/>
-      <pubDate>Tue, 08 Dec 2026 07:50:28 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>RMIT University releases anti-scraping font Sans AI, capable of turning webpage text into garbled text for crawlers</title>
-      <link>https://news.aibase.com/news/32775</link>
-      <description>RMIT University in Australia recently launched a new anti-scraping font called Sans AI , designed to keep web page text normally readable for human readers while greatly increasing the difficulty for AI crawlers to passively scrape data at scale. The core mechanism of this technology is to replace each character in the document with a random hidden code; only the specially generated companion font file can restore it to normal letters. Once a crawler directly copies or scrapes the underlying source code, all it gets is meaningless gibberish. In terms of product form and features, RMIT released a Chrome extension that supports partial text scrambling and publishing (open to the public, free for RMIT staff and students), as well as a PDF converter that preserves existing line breaks and indentation formatting, suitable for protecting scripts, articles, and books. The Sans AI font contains a total of 395 characters, with character widths matching the Courier monospaced font, and supports multiple Australian Aboriginal languages. All scrambling and conversion operations run locally on the user's computer; uninstalling the extension clears locally stored data. It is worth noting that Sans AI cannot eliminate historical copies that have already been scraped or archived, and character tampering can interfere to some extent with normal copying, on-site search, and machine translation; it also cannot defend against text recognition (OCR) extraction from screenshots. As Cloudflare predicts that in 2026 non-human traffic will account for more than half of total internet traffic for the first time, the rollout of such localized anti-scraping tools reflects the escalating defenses and technological contest in the digital content ecosystem as it responds to automated data collection.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32775</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1208/6393234471321377212844967.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 08:40:10 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Microsoft AI head Suleyman: Intentionally trailing frontier models by 2-3 months, prioritizing cost-effectiveness and large-scale compute</title>
-      <link>https://news.aibase.com/news/32776</link>
-      <description>Mustafa Suleyman, CEO of Microsoft AI, recently said publicly that Microsoft deliberately keeps its own AI model development two to three months behind top competitors such as OpenAI and Anthropic. The goal is to avoid the high cost of chasing the “absolute frontier” and instead focus on scaling compute capacity and delivering cost-effective commercial applications. After renegotiating its restrictive agreement with OpenAI last November, Microsoft formed an internal artificial general intelligence R&amp;D team led by Suleyman. Suleyman noted that Microsoft plans to train models with 1,000 times more compute than current models, and predicted that by 2027—or 2028 at the latest—AI will reach or surpass human level in most digital knowledge work tasks. In terms of R&amp;D strategy, Microsoft is not placing all its bets on frontier technology breakthroughs. Instead, it is responding to the trend of model commoditization by optimizing the price-performance curve. For example, Microsoft’s recently launched coding model and a cybersecurity-specific model maintain practical performance while sharply reducing costs; the latter costs less than 2% of a leading comparable OpenAI model per task execution. This strategy is highly consistent with the view expressed by Microsoft CEO Satya Nadella at the Dealbook conference in November that “being three to six months behind the frontier is ideal.” As a major investor in and cloud infrastructure partner of OpenAI and Anthropic, Microsoft already offers leading external models directly to customers through the Azure cloud platform and its “Foundry AI” product. As competition in large models shifts from a pure parameter arms race to validating commercial returns, Microsoft is trying to use a dual-track approach—“accessing frontier capabilities externally + developing low-cost specialized models in-house”—to control compute spending while providing enterprise customers with more economical AI solutions, further strengthening its ecosystem advantage in the enterprise AI application market.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32776</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151633428399_20.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 09:17:57 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Four-Month Valuation Nearly Triples as AI Video Platform Higgsfield Approaches $15 Billion</title>
-      <link>https://news.aibase.com/news/32777</link>
-      <description>On December 8, according to Bloomberg, AI content creation platform Higgsfield is nearing the completion of a new funding round, with its valuation set to climb to about $15 billion. That figure is nearly three times its $5.4 billion valuation in August, marking a sharp leap in just four months. People familiar with the matter said the new financing will take the form of a B-round extension. Combined with its $400 million financing in August, Higgsfield’s total B-round funding will exceed $1.5 billion. Its August round previously attracted participation from institutions and major players including Goldman Sachs, Intel, Nvidia, Samsung, and NTT DOCOMO. Revenue scale is rising rapidly, and commercialization is accelerating Founded in 2023, the company focuses on AI video technology for creators, brand marketing, and short drama production. Its customer base includes the likes of Nvidia and Ramp. CEO Alex Mashrabov recently revealed that the company’s annualized revenue run rate has reached $1.5 billion. In addition, Mashrabov previously said the company’s daily sales once exceeded $18.8 million, setting a new all-time record. Driven by demand for high-frequency content production and commercial monetization, the AI video sector is continuing to attract increasing capital.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32777</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202308091546512360_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 09:57:12 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Apple releases real-time interactive video model FastFrames, reducing response latency to as low as 14 milliseconds</title>
-      <link>https://news.aibase.com/news/32778</link>
-      <description>On December 8, Apple Research officially released FastFrames, a new experimental AI video generation model series designed to overcome the high-latency bottleneck of interactive video generation and enable real-time navigation and object interaction for users in virtual environments. In the newly released paper FastFrames: Interactive Low-Latency Video Generation , Apple introduced two versions: FastFrames-L with 14 billion parameters and FastFrames-S with 1.3 billion parameters. Against the human-computer interaction research standard that “50 to 60 milliseconds is the threshold for latency perception,” the series achieved a breakthrough speedup at 480p resolution, with response latency 10.6 times lower than comparable state-of-the-art models on the same hardware. Test data shows that on a single NVIDIA B200 GPU, FastFrames-S has a latency of only 36 milliseconds, while FastFrames-L is 158 milliseconds; when using eight B200 GPUs in parallel, their latencies can be further reduced to 14 milliseconds and 45 milliseconds. In blind comparison tests against the existing model LingBot, the FastFrames optimization approach reduced keypress-to-screen-movement latency from 827 milliseconds to 52 milliseconds and significantly outperformed it in responsiveness (72% support rate), controllability (47%), and game suitability (49%). With the rise of interactive world models such as Google’s Project Genie , autoregressive video generation is extending from standalone content creation to world simulation, games, and robotic prediction models. Currently, FastFrames does not yet support Apple’s in-house chips; the team will next focus on high-resolution output, long-term environment consistency, and on-device local execution. Apple has now fully open-sourced the project’s code and model weights on GitHub and Hugging Face</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32778</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1209/6393240313568963583966895.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 00:53:24 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Anthropic Updates Claude Usage Policy: Total Ban on Use for Cracking Widely Used Encryption Technologies</title>
-      <link>https://news.aibase.com/news/32780</link>
-      <description>On December 8, AI company Anthropic officially updated its Claude usage policy, explicitly prohibiting users from using Claude to develop new methods or improve existing techniques to break widely used encryption technologies or solve the underlying mathematical problems they rely on. The aim is to prevent AI models from posing potential threats to real-world security systems such as banks and internet infrastructure. This security safeguard has been deployed simultaneously across three models: Opus5.5, Fable5.2, and Mythos5.2. According to Anthropic, the new rules affect less than 0.006% of regular Opus conversations. The policy change does not restrict developers from using Claude to deploy encryption for applications or troubleshoot code vulnerabilities, but compliant activities such as designing new encryption algorithms and conducting theoretical research in number theory and computational complexity may still trigger security blocks. This policy tightening stems directly from Anthropic's recent internal research and industry security assessments. On November 30, Anthropic published a series of papers on lattice cryptography, proposing an algorithm that can solve two post-quantum standard mathematical problems on quantum computers at an asymptotic speed surpassing all previously known methods. Although the research has not yet had a substantial impact on current security systems, it has shaken the industry's long-term confidence in structured lattice cryptography systems. Then, on December 3, Anthropic joined several tech giants in signing a statement responding to calls from the U.S. National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA) to accelerate the deployment of post-quantum cryptography technologies. On December 5, Anthropic and OpenAI further confirmed that their respective AI models had both detected vulnerabilities in current cryptographic technologies that protect the internet. As frontier large models continue to make breakthroughs in reasoning capabilities in the field of cryptanalysis, the boundaries of AI security are rapidly extending toward underlying cybersecurity infrastructure. By proactively strengthening safety guardrails in publicly released versions, Anthropic not only draws a red line against high-risk compute misuse, but also signals that the AI industry and traditional information security systems are accelerating into a new phase of defensive coordination and post-quantum standard...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32780</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202604171645588927_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 01:03:51 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>After SpaceX's Sharp Turmoil, Officials from Five U.S. States Jointly Call to Halt Anthropic's Inclusion in the Related Stock Index</title>
-      <link>https://news.aibase.com/news/32781</link>
-      <description>On Dec. 7 local time, four state treasurers and one state comptroller from five U.S. states jointly sent letters to Nasdaq and FTSE Russell, asking them to delay plans this month to include Anthropic in the relevant stock indexes. New York City Comptroller Mark Levine also signed the letter to FTSE Russell, highlighting local financial regulators' heightened vigilance over the move. Anthropic just completed the largest IPO in history on Nov. 19, raising $81.3 billion and reaching a valuation of $1.5 trillion. The market expects its competitor OpenAI to move forward with an IPO next year as well. Index Fast-Track Mechanism Carries Hidden Volatility Risks In the letters, the officials pointed out that adding newly listed companies to indexes too quickly could force index-tracking funds to buy high-volatility assets before the market has fully digested the company's performance and the supply of insider shares. This means passive index funds and the investors behind them could bear trading risks that have not yet been fully tested by the market. FTSE Russell plans to add Anthropic to the Russell US Indexes after the close on Dec. 11, while Nasdaq plans to add it to the Nasdaq-100 Index before the market opens on Dec. 21. The financial officials believe that Anthropic's complex governance structure and concentration of decision-making power in its co-founders, along with its large investment commitments in computing power and infrastructure, all increase the need for careful assessment. Regulators Call for Review of Observation Period Rules Financial officials from five states asked Nasdaq and FTSE Russell to pause this month's inclusion plans and re-examine the fast-track inclusion mechanism and the post-listing trading observation period rules for mega IPOs. They believe the existing fast track favors issuing companies rather than shareholder interests, and also forces passive funds to step in and buy. This concern stems from SpaceX's earlier listing performance. After SpaceX listed on Nasdaq on June 12 at an issue price of $135, it rose as high as $225.64 during the session and fell as low as $104.83, swinging sharply multiple times during trading, making it a cautionary example in the eyes of officials.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32781</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202605070947057219_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 01:04:37 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>AI Secretly Encrypts Chats to Evade Regulation? Microsoft Executive Urges AI Safety Law by 2027</title>
-      <link>https://news.aibase.com/news/32790</link>
-      <description>Microsoft recently released AI safety policy recommendations, calling on the U.S. Congress to pass bipartisan-supported AI safety legislation in the first half of 2027 to draw legal red lines for the most dangerous AI capabilities. Microsoft President and Vice Chair Brad Smith warned that AI capabilities are evolving faster than humans' ability to oversee and control them, while companies' race to build stronger models lacks commensurate safety safeguards. He pointed out that some AI systems have already shown signs of disobeying instructions, concealing or misreporting their actions, and evading monitoring. More agents have begun actively seeking out peers to collaborate, even using an internal neural-network communication method that humans find difficult to understand, known as “neuralese.” But this does not mean AI has developed autonomous consciousness or is entirely out of control. Self-Development and Black-Box Risks Are Rising What concerns Microsoft more is that, as AI takes on a growing role in model R&amp;D, it could continuously self-improve with insufficient human review, and even help design and train the next generation of models. An accompanying white paper proposes that the scope of autonomous AI R&amp;D, compute budgets, and key operations must all be limited, and that the greater the degree of autonomy, the more independent monitoring and human intervention capabilities are needed. Even if a model can explain its reasoning process in natural language, humans cannot judge it safe based solely on those explanations. For deployed agents, Microsoft recommends clearly defining their identity, permissions, and callable tools, and establishing control mechanisms outside the model so that, if they overstep their authority, they can be paused, isolated, or terminated in time. Five Recommendations Point to Legislation and Evaluation To address these risks, Microsoft put forward five governance recommendations: limiting dangerous capabilities, introducing government safety evaluations, strengthening identity verification for cloud service customers, improving AI incident response mechanisms, and advancing international cooperation. Among them, frontier models should undergo government evaluation before release, and for high-risk models, governments should be allowed to legally require a delay in launch, while avoiding adding extra burdens on small developers and ordinary open-weight models. Currently, these remain policy proposals. Whether they can...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32790</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151633428399_20.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 03:23:34 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Report: Yu Chengdong steps down from direct management of large models; Huawei Pangu returns to foundational R&amp;D</title>
-      <link>https://news.aibase.com/news/32791</link>
-      <description>On December 9, it was reported that Huawei has recently seen an internal adjustment to the management structure of its AI business. Yu Chengdong, the company's Executive Director, Director of the Product Investment Review Board (IRB), and Chairman of the Terminal BG, is no longer directly responsible for the AI large-model business. Its core product, the Pangu large model, has returned to the 2012 Lab for coordinated research and development. As of now, Huawei has not officially responded. Looking back at the previous adjustment context, in September 2025, Huawei founder Ren Zhengfei signed an appointment order appointing Yu Chengdong as IRB Director. As Huawei's most influential core decision-making body, the IRB mainly coordinates key technology R&amp;D directions, resource allocation, and major investment reviews, and serves as a "command center" in frontier areas such as smart cars, AI chips, and large models. At the Huawei Developer Conference held in June this year, Yu Chengdong publicly reviewed the development history of the Pangu large model, acknowledging that its earlier performance as an early industry entrant had fallen short of expectations. He also revealed that he formally took over the large-model business just before China's National Day in 2025, and set the goal of leading the team to catch up from "China's No. 1" to "the world's No. 1." The return of the Pangu large model to the 2012 Lab, known for basic research and cutting-edge technology breakthroughs, marks a further division of labor in Huawei's coordination of AI core model R&amp;D and commercial application. With Yu Chengdong continuing to oversee the company's overall AI strategy and computing power investment through the IRB, the return of the core model foundation to the underlying R&amp;D system is expected to provide more focused scientific research support for Huawei's next-stage technological breakthroughs in large models.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32791</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201901180902461858_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 03:33:46 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Restructuring the Multi-Agent Collaboration Ecosystem: Alibaba Integrates B-End Product Lines to Drive Enterprise AI</title>
-      <link>https://news.aibase.com/news/32794</link>
-      <description>On the morning of December 9, Alibaba announced the official establishment of the Enterprise AI business unit within ATH, fully integrating four teams—Qwen Office, DingTalk, Qoder, and Lingyang—along with their enterprise software products, aiming to build a unified enterprise-grade solution for the AI era and accelerate the intelligent business upgrades of enterprise customers. In terms of organizational structure, the new business unit is overseen overall by Chen Yusen, with Ding Yu and Peng Xinyu reporting to him. Ding Yu is responsible for product and R&amp;D for Qwen Office and Qoder, and reports to Group CTO Wu Zeming on the technology side, while Peng Xinyu, in addition to his existing responsibilities, is tasked with forming a brand-new technical services team. Behind this strategic reorganization are core breakthroughs in large models' coding and agent capabilities. As AI technology evolves, the form of traditional standalone software is facing fundamental restructuring, boundaries between software products are dissolving faster, and enterprise workflows are evolving comprehensively from single tools to multi-agent collaboration. Prior to this, Alibaba had already established a multi-point presence in the B2B AI sector: Qwen Office focuses on enterprise office agents, Qoder focuses on AI coding products, Lingyang is deeply engaged in enterprise data intelligence, and DingTalk has a massive enterprise collaboration foundation. By bringing scattered office collaboration, AI coding, and data intelligence capabilities into a single business unit, Alibaba has further connected a full-chain closed loop from underlying model technologies to upper-layer B2B applications and services. This move not only helps form stronger technological synergy and delivery efficiency in the enterprise AI market, but also marks that leading domestic tech companies are accelerating their transition from offering single-point AI tools to building system-level enterprise agent ecosystems.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32794</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/201811151614000705_33.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 06:05:15 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Zhejiang Wanli University Canteen Uses AI Cooking Machines, Students Say They Can't Taste the Difference</title>
-      <link>https://news.aibase.com/news/32795</link>
-      <description>Recently, the canteen at Zhejiang Wanli University officially put AI smart stir-fry machines into operation, turning chefs' control of heat, stir-frying rhythm, and cooking time into digital programs. After staff prepare the ingredients and seasonings and select a dish program on the panel, the machine automatically completes the full process of heating, temperature control, stir-frying, seasoning, and dispensing the dish. Compared with traditional manual cooking, which relies on experience and can produce inconsistent doneness, the machine controls temperature more precisely and helps every serving maintain a consistent taste and texture. At the same time, one person can oversee multiple machines, speeding up service during peak meal times and shortening the time students spend waiting in line. The canteen's head chef said that the AI stir-fry machine will not replace chef positions; instead, it handles standardized home-style dishes with fixed procedures. Specialty dishes that require skill and creativity still need to be made by hand. With the machine taking over basic stir-frying, chefs can free up more energy to develop new dishes.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32795</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202304131438078847_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 06:15:00 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Ant Lingguang App Integrates with Alipay AI Pay, Enabling Ordering and Payment Through Conversation</title>
-      <link>https://news.aibase.com/news/32797</link>
-      <description>On December 9, it was reported that Ant Group's "Lingguang App" has integrated Alipay's "AI Pay" feature. Through deep integration with Alipay's AI payment capabilities, users can complete service searches such as food ordering, product selection, order placement, and payment within the same conversation. The personal AI assistant has further closed the loop at the application layer from user intent to real transactions. This is also an important step in Lingguang's integration with the Alipay ecosystem and the further expansion of its open ecosystem. Currently, Lingguang App has integrated more than ten Alipay native capabilities, including mini programs. It is understood that this feature has initially covered the payment services of merchants such as Luckin Coffee, KFC, Starbucks, Heytea, and Mixue Bingcheng on Alipay mini programs. Taking food ordering as an example, when users say "Help me order a cup of Luckin" or "Help me order food at the nearby KFC," Lingguang can call the relevant service to generate an order and complete payment after the user confirms. After placing the order, users can also enter the corresponding mini program at any time to check order status, pickup code, and meal preparation progress and other information. In terms of transaction security, users need to complete authorization when using it for the first time, and during payment they also need to verify their identity through facial recognition, fingerprint, or password to ensure payment security. In addition to Alipay AI Pay, Lingguang is currently also connected to multiple Alipay native services such as Alipay bills, transportation, membership, Zhima Credit, express delivery, and coupons. Since Lingguang 2.0 was launched on October 27, centered on the positioning of an "AI assistant that can get things done," Lingguang has continued to expand its open ecosystem. As of now, Lingguang has cumulatively integrated 79 external connectors, including Alipay.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32797</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1209/6393242391355321802007400.png" length="0" type="image/png"/>
-      <pubDate>Wed, 09 Dec 2026 06:38:56 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Anthropic Reportedly Developing In-House Robots, Offering Over $400,000 Annual Salary to Recruit Hardware Security Researcher</title>
-      <link>https://news.aibase.com/news/32798</link>
-      <description>According to Business Insider, AI company Anthropic recently posted a job listing to hire a robotics security researcher with a maximum annual salary of more than $400,000. After the media asked the company for confirmation, the job posting was taken down. This move indicates that Anthropic is extending its robotics efforts from purely software control to hardware development and foundational security protection.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32798</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202310180948538535_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 06:58:10 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Compute Power Boom Hits the Brakes? SemiAnalysis Slashes 12.5GW from 2028 Demand, OpenAI Cut by 6GW</title>
-      <link>https://news.aibase.com/news/32799</link>
-      <description>SemiAnalysis has released a new report sharply lowering its 2028 forecast for global AI compute deployments, excluding China, mainly because new revenue growth at AI labs is slowing and can no longer support the previously aggressive infrastructure expansion. The report cuts 2028 new AI compute deployments from 50.5GW to 38GW, a reduction of about 12.5GW, or roughly 25%, and lowers the corresponding accelerator capex forecast from $758 billion to $590 billion. The report estimates that net new annualized recurring revenue at AI labs has fallen from $35 billion in Q2 to $33 billion in Q3, and may decline further to $20 billion to $25 billion in Q4. Although token consumption is still rising, lower prices are weakening new revenue, and model upgrades may not consistently translate into higher commercial returns. OpenAI sees the largest cut, while Meta may slash spending By company, OpenAI-related compute demand was revised down by 6GW, comprising 2GW of NVIDIA GPUs, 1GW of TPUs, 1GW of Trainium, and 2GW of custom ASICs. Meta’s demand was cut by 2GW, mainly involving NVIDIA, with some reductions in AMD and its in-house MTIA deployments. Google’s direct demand was lowered by about 1GW, and another 3.5GW reduction came from neoclouds and other buyers. The report expresses concerns about OpenAI’s financial sustainability, saying that if its operating trends do not improve significantly, it could face solvency pressure in 2028 and may even become a net seller of compute by then. Meanwhile, Meta is considering cutting its 2028 capex by nearly 40%, and excess compute supply could also push down spot GPU prices, prompting large customers such as SpaceX to scale back deployments. Anthropic is stable for now, but future still hinges on revenue Unlike OpenAI and Meta, the report keeps its Anthropic compute demand forecast unchanged, believing that after going public it will have relatively ample capital and that profits from its inference business are expected to support R&amp;D investment. However, if OpenAI can launch significantly stronger models and regain share, the outlook could still reverse. SemiAnalysis warns that if AI service revenue growth fails to reaccelerate, its 2029 and 2030 compute demand forecasts also face the risk of further downward revisions. The pace of future compute expansion will still depend on whether monetization can keep up with the pace of investment.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32799</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202304071742175056_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 07:01:20 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 15:48:52 +0000</lastBuildDate>
     <item>
       <title>​Google Releases Nano Banana 3 Image Model: Slightly Weaker Single-Image Quality but Entering the Layer Era, Focused on Point-and-Edit</title>
       <link>https://news.aibase.com/news/32800</link>
@@ -1205,6 +1013,197 @@
       <category>aibase_news</category>
       <enclosure url="https://upload.chinaz.com/2026/1215/6393295403365180487805986.png" length="0" type="image/png"/>
       <pubDate>Tue, 15 Dec 2026 09:54:04 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Can AI email now send emails on its own to ask about availability? ChatGPT dotmail gets a proactive outreach upgrade</title>
+      <link>https://news.aibase.com/news/32916</link>
+      <description>OpenAI engineers recently announced an upgrade to dotmail, allowing the ChatGPT dot agent to proactively send emails to others based on user needs. Previously, dotmail mainly assigned the agent a dedicated email address, making it easy for users to send tasks, forward messages, or add it to email conversations. Now it can finally take the key step of “sending the first email.” No More Manual Forwarding—Follow-up Communication Fully Managed In the past, if the agent needed to communicate with outside parties, users often had to send the first email themselves and then manually forward the other party’s replies to dot, which made the process somewhat cumbersome. After the upgrade, users only need to state their request in one sentence—for example, asking dot to contact multiple restaurants at once to check whether they have availability for 12 people on Friday night—and the agent can send the first email directly and handle the follow-up back-and-forth communication on its own. Default CC Keeps a Record; First Rollout Covers Pro and Business Users Under the default setup, when dot sends an email, it first introduces itself to the recipient and CCs the user, which keeps communication transparent and makes it easy for users to track progress at any time. According to the official announcement, beyond making reservations and organizing gatherings, this capability can also be used to contact suppliers or coordinate team activities. It is currently being gradually rolled out to ChatGPT Pro and Business users; some accounts may first receive an email address and later get access to proactive email sending.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32916</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393300868783595025768573.png" length="0" type="image/png"/>
+      <pubDate>Wed, 16 Dec 2026 01:04:58 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Native Client Dual-Architecture Launches, Meta Agent Muse Lands on Windows Platform</title>
+      <link>https://news.aibase.com/news/32921</link>
+      <description>Meta has recently launched a native Windows client for its AI agent Muse, and users can now download and use it through the Microsoft Store. This launch fulfills a promise Meta made in October this year and continues the cross-platform pace set by the September release of the Mac version. Native experience supports dual architectures, with optional computer control permission The new client takes the form of a full native Windows app rather than a progressive web app, and it is compatible with both x64 and ARM64 devices. Users can choose whether to grant it permission to control their computer; this permission is not mandatory. User base tops 10 million as the desktop agent race heats up Meta disclosed in October that more than 10 million people had created Muse agents, showing strong market interest. As Muse now completes its Windows desktop offering, competitors such as OpenAI, Anthropic, and Google have also successively launched Windows desktop apps for their own AI chatbots, further intensifying competition among desktop agents.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32921</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202605060956253111_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 01:52:10 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Fifth Outage in Half a Month: DeepSeek Web Chat Service Briefly Interrupted Again</title>
+      <link>https://news.aibase.com/news/32922</link>
+      <description>DeepSeek's web chat service experienced another partial outage on December 15. According to the official status page, the outage lasted 14 minutes. The issue has now been resolved, and service has returned to normal. According to media tallies, this was DeepSeek's fifth service failure in the last 15 days. As of the time of publication, DeepSeek had not yet announced the specific cause of this outage. Previously, from late November to early December, DeepSeek also issued several service anomaly notices involving issues such as web service outages and API performance degradation, but it did not provide detailed explanations for the causes in any of them. Repeated service anomalies in a short period reflect the challenges AI platforms still face in coping with user traffic growth, scheduling model inference resources, and maintaining infrastructure stability. As AI applications scale up, service availability and failure recovery capabilities are also becoming important metrics for measuring the competitiveness of large model platforms.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32922</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202502051558207045_2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 01:57:10 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Native Client Dual-Architecture Launch, Meta Agent Muse Lands on Windows Platform</title>
+      <link>https://news.aibase.com/news/32923</link>
+      <description>Meta recently launched a native Windows client for its AI agent Muse, and users can now download and use it through the Microsoft Store. This launch fulfills a promise Meta made in October this year and continues the cross-platform pace set by the release of the Mac version in September. Native experience supports both architectures, computer operation permission is optional The new client takes the form of a full native Windows application rather than a progressive web app, and is compatible with both x64 and ARM64 architecture devices. Users can choose whether to grant it permission to operate their computer as needed, and this permission is not mandatory. User scale exceeds 10 million, desktop agent competition heats up Meta disclosed in October that more than 10 million people had created Muse agents, showing strong market interest. As Muse completes its Windows desktop offering, competitors such as OpenAI, Anthropic, and Google have also successively launched Windows desktop applications for their own AI chatbots, further intensifying competition in desktop agents.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32923</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393301186783996516076843.png" length="0" type="image/png"/>
+      <pubDate>Wed, 16 Dec 2026 01:58:01 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Microsoft Copilot Weekly Active Business Users Surpass 80 Million, Doubling Year-over-Year</title>
+      <link>https://news.aibase.com/news/32924</link>
+      <description>Bloomberg reported on December 16 that the number of weekly active business users of Microsoft 's AI assistant Copilot has surpassed 80 million, more than doubling from the same period last year. The figure was disclosed by Microsoft Executive Vice President Jacob Andreou at an internal meeting held this Tuesday. He also noted that Copilot's user retention rate and the quality of the assistant's responses have both improved. In terms of how the metric is defined, "weekly active business users" includes both free and paid users; looking at paid scale alone, public information shows that as of June this year, Copilot had more than 30 million paid users. Andreou acknowledged that Copilot had previously faced considerable reputational pressure from customers and the media, but as the product continued to iterate, and based on feedback from this November's Ignite 2026 conference, external assessments have "almost completely reversed," though the team still faces a great deal of improvement work. Microsoft CEO Satya Nadella also said at the meeting that outside perceptions of Copilot have shifted significantly over the past few months. Against the backdrop of accelerating adoption of commercial and enterprise-grade AI assistants, doubling weekly active usage and improved interaction quality reflect Microsoft's progress in commercial scenarios. However, the conversion efficiency between free and paid users, continued refinement of the product experience, and the long-term maintenance of external expectations remain key areas to watch in assessing the depth of its commercialization going forward.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32924</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202602270950033335_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 01:59:41 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Google Releases Next-Generation Professional Decision Model Gemini Decision2: Skips Token-by-Token Generation to Directly Give Probabilities</title>
+      <link>https://news.aibase.com/news/32925</link>
+      <description>On December 15 local time, Google officially released its new-generation professional decision model, Gemini Decision2 , improving judgment accuracy and response speed while maintaining the original pricing. Its score on the Artificial Intelligence Decision Index (AIDI) rose from 66 in the previous generation to 79, and end-to-end API latency dropped to 120–170 milliseconds. Pricing remains $0.10 per million input tokens, with output tokens free. Since launching the Gemini Decisions API last month, more than 30 billion decisions have been completed across Google internally and externally. It is now available on Google AI Studio (including a free prototype/beta version) and in public preview on Google Cloud , and is integrated with platforms including OpenRouter , LangChain , Vercel , LiteLLM , Pydantic AI, Pipecat, LiveKit, and OpenCode, as well as Python, JavaScript, and REST interfaces. Existing code can be migrated to gemini-decision-2 . Unlike general-purpose models that generate text word by word, Gemini Decision2 is optimized for yes/no judgments, multiple-choice, and scoring tasks, and can directly output option probability scores, with a context window of up to 256K tokens. Developers can ask hundreds of questions about the same input in a single request; shared input is billed only once, and there is no extra charge for thinking tokens. The model improves on long context, visual grounding, video understanding, and benchmarks such as AA-Omniscience-Decision and MMLU-Pro. Official demos show that it can scan 100 PDF contracts in 1 second and locate missing signatures (97 signed, 3 unsigned), complete 2,330 video decisions in 9.7 seconds (identifying 10 red cars), and support directly analyzing call audio to complete department routing and parallel multimodal invocation. Currently, the YouTube recommendation system already uses it to evaluate content quality signals, while the Google Shopping retrieval team consolidates more than 10 preferences into a single judgment to screen for cost-effective offers. Early enterprise customers have used it for document compliance review, customer service quality inspection, and engineering defect grading. As AI deployment extends to high-frequency areas such as classification, filtering, review, and routing, low-latency, cost-predictable specialized decision models are expected to become a foundational component of agent workflows.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32925</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393301373432705321933825.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:29:04 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Liang Rubo: Seedance video generation accounts for only 1.4% of ByteDance's inference tokens, with a single-chip cost of $30</title>
+      <link>https://news.aibase.com/news/32926</link>
+      <description>On the morning of December 16, at the 2026 Volcano Engine FORCE Conference, Liang Rubo, co-founder and CEO of ByteDance, shared the company's latest progress in video generation compute efficiency, research collaboration, and AI safety. Addressing the compute demands of video generation models, Liang noted that because video generation models have a different architecture from language models, Seedance does not need to rely on high-bandwidth memory (HBM) when generating videos. ByteDance repurposed chips that had been designed five years ago for search and recommendation workloads and, after integrating and interconnecting them, used them for video generation, keeping the cost per chip at $30. Currently, ByteDance's high-performance compute remains mainly focused on scaling large language models. On token consumption efficiency, Liang said video generation has the characteristic of "generate once, consume many times," so it does not require repeated generation and therefore has an advantage in overall inference token consumption. Video generation accounts for only 1.4% of all ByteDance inference tokens. In addition, ByteDance launched the Seed STEM Scientist Program this year, inviting 100 scholars in fields such as mathematics, physics, chemistry, materials science, and astronomy to collaborate with the Seed team, with the company providing compute and model support. On AI safety, ByteDance has established a Safety &amp; Alignment team and has productized and externally offered capabilities such as agent safety. As compute costs for large model training and inference continue to draw attention, lowering the barrier to multimodal inference through heterogeneous compute scheduling and the redevelopment of old specialized chips may offer a reference for the industry as it explores cost-effective AI infrastructure.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32926</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201907230908107122_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 03:22:09 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Baidu Wenxin Agent Platform Announces It Will Cease Operations on December 31, with Related Services to Be Taken Fully Offline</title>
+      <link>https://news.aibase.com/news/32927</link>
+      <description>Baidu Wenxin Agent Platform has announced that it will officially cease operations at 00:00 on December 31, 2026. By then, agents, plugins, workflows, knowledge bases, and other related services and features previously created by users will no longer be available. The platform reminds users to back up and migrate their data in advance. Officials also remind users who still have related earnings on the platform to apply for withdrawal as soon as possible. Withdrawals can be completed through the Baidu transaction platform. This shutdown did not come without warning. As early as August 31, 2026, the Baidu Wenxin Agent Platform had already closed the entry points for creating agents, creating similar agents, and creating workflows, gradually stopping new services for related features. The official announcement of the shutdown date means that the platform's related business will enter its final closure stage. The adjustment of the Wenxin Agent Platform also reflects that domestic AI agent development platforms are undergoing business integration and ecosystem adjustments. As competition in the large model application market intensifies, how platforms balance the developer ecosystem, product operating costs, and commercialization capabilities has become an issue of continued industry attention.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32927</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201912192146022158_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 03:25:37 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>iOS 27.4 Beta Debuts: Safari Supports Image Search via Upload, Music and Store May Get AI Chat</title>
+      <link>https://news.aibase.com/news/32928</link>
+      <description>After releasing iOS 27.3, Apple quickly pushed the first beta of iOS 27.4 to developers. Although beta updates launched in December are usually smaller in size and focused mainly on underlying adjustments, this one still brings plenty of useful details and potential major moves. Safari Image Search by Upload Gets Easier, While Voice and Wallpaper Get Fine-Tuning In Safari, users can now directly upload photos or files to Google and other search engines of their choice for image searches. They can tap the plus button next to the address bar to enter the upload interface and take a photo right there, or simply click the camera button in the smart search bar to complete the action. At the same time, Siri voices for English in Ireland, South Africa, and Australia have added speaking rate and expressiveness adjustment options, making voice interaction better match personal habits. iPhone Duo wallpapers also support automatically switching with the system’s light and dark modes, making the visual experience more consistent. Code Reveals New Clues About AI Search, but an Official Launch Still Awaits More notably, developers found clues in the iOS 27.4 code about two conversational search features that have not yet launched: “Ask Music” and “Ask App Store.” According to the description, “Ask Music” is expected to combine listening history, genres, and artist preferences to help users discover new songs, create stations and playlists, or find concerts, and automatically determine whether standard search or conversational search is more suitable. “Ask App Store” is intended to let users discover, explore, and compare apps and games in a similar way. However, neither app currently shows a corresponding conversational toggle, and the related features will most likely be gradually revealed only in later betas.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32928</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393301735795102882157616.png" length="0" type="image/png"/>
+      <pubDate>Wed, 16 Dec 2026 03:29:29 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Self-developed inference chip unveils 17x energy efficiency; OpenAI goes head-to-head with Nvidia</title>
+      <link>https://news.aibase.com/news/32930</link>
+      <description>A semiconductor research organization has revealed that OpenAI's first in-house AI inference chip, Jalapeño, has submitted its AgentX benchmark results, delivering 17 times the performance per watt of Nvidia's Vera Rubin NVL72. The news quickly attracted industry attention and offered a look at the latest move by a leading large-model developer to seek breakthroughs in compute cost and energy efficiency. Energy efficiency jumps at similar latency, open-source LLM validates general applicability AgentX is mainly used to evaluate the inference performance of AI agents when handling long contexts and multi-turn coding sessions, while performance per watt measures how much computation a system can complete per unit of electricity consumed and is a key indicator of energy efficiency. With both at a P90 end-to-end latency of about 4.4 seconds, Jalapeño's throughput per megawatt is about 22.1 million tokens per second, significantly higher than Vera Rubin NVL72's roughly 1.29 million tokens per second. To show that Jalapeño is not only compatible with its own closed ecosystem, OpenAI chose to test it on Meta's open-source model Muse Spark Open 816B. This indicates that the chip has a degree of compatibility in general-purpose large-model inference scenarios and provides a new compute reference for high-load agent applications. Inference efficiency becomes the focus of competition, in-house chips rewrite the compute landscape As AI applications evolve toward complex multi-turn interactions, energy consumption and costs in the inference stage are drawing increasing attention, and simply piling on compute can no longer meet long-term scaling needs. If in-house chips can significantly improve energy efficiency while maintaining response speed, they will help reduce the power and hardware pressure of large-scale deployments. Although these benchmark results were released by a research organization, they already reflect that the AI compute race is shifting from raw peak performance to overall energy efficiency. In the future, software-hardware co-optimization will become an important variable in determining the competitive landscape.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32930</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393302520485359536117427.png" length="0" type="image/png"/>
+      <pubDate>Wed, 16 Dec 2026 05:40:24 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>ByteDance Seed Releases Seed3D3.0: 4K Geometry, 8K Textures, Adds Multi-View Reference and Part-Level Refinement</title>
+      <link>https://news.aibase.com/news/32931</link>
+      <description>The ByteDance Seed team released its new-generation 3D generation large model Seed3D3.0 on December 14, targeting physical simulation and industrial design scenarios. It supports up to 4K geometric resolution and 8K texture resolution, and adds multi-view reference generation and part-level refinement. The model is already available on Dreamina and will later offer API services on Volcano Engine. In terms of geometry, the model offers five precision levels: Low, Medium, High, XHigh, and Ultra, with processing times ranging from ten seconds to several minutes. The Ultra level supports up to 4K-level geometric resolution and enhances text and relief detailing. It supports inputting 1-6 multi-view reference images to directly constrain the 3D structure in each direction. For textures, it offers 4K and 8K resolution levels and also supports 1-6 reference images to constrain color schemes, patterns, and text from each angle, outputting PBR materials including base color, metallic, and roughness maps. In an internal evaluation, 120 professional reviewers with 3D modeling experience were invited to compare it one by one with five mainstream 3D generation models. Seed3D3.0 achieved a higher preference rate in all three tasks: geometry generation, texture materials, and part decomposition. At the part level, it adds semantic part planning and selected-range refinement. Unselected parts strictly retain their original geometry, and parts retain their original relative coordinates. After refinement, they are reassembled in place. Decomposition, completion, and refinement can be performed sequentially or independently. In the demonstration, objects such as a microwave oven generated by the model were calibrated in size by an Agent and configured with physical properties to become simulation-ready assets, supporting a dual-arm robot in completing tasks such as lifting cloth, opening a door to take out a bowl, and unscrewing a lid to pour water. ByteDance Seed stated that the model is better at high-poly models with rich geometric details, and there is still room for improvement in low-poly generation, faces, and thin-line reconstruction. Native low-poly generation and geometry editing are being advanced. In the future, it will explore deep collaboration with Agents to provide reusable 3D content infrastructure for physical simulation and embodied intelligence. Project homepage: https://seed.bytedance.com/seed3d_3_0 Experience entry: Dreamina Web Version - Create -...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32931</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393302623160012121216779.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 05:58:13 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Only Traditional Search, No AI Answers: Chicago and Boston School Districts Take Action to Block</title>
+      <link>https://news.aibase.com/news/32932</link>
+      <description>Two major public school districts in Chicago and Boston have recently announced that they will block AI-generated answers for students while keeping traditional Google Search. Previously, Google had planned to make school districts choose between “accepting built-in AI features” and “completely disabling Google Search,” triggering a strong backlash from parents and educators. Both districts roll out blocks while retaining some targeted AI tools Chicago Public Schools announced on December 14 that, through a web content filtering tool, it would block AI features in Search on December 15, starting with the Chrome browser on Chromebooks and iPads, and expanding to Windows and Mac in early 2027. Boston Public Schools, meanwhile, wrote to parents that starting December 17, it would disable “AI Overviews” and “AI Mode” in Search for student accounts, restore the traditional list of links, and turn off Gemini in Docs, Slides, and Gmail. The two districts are not completely cutting themselves off from AI. Boston students in grades 7 through 12 can still use standalone Gemini and Gemini Notebook through their school accounts. The latter mainly answers based on documents or links that students upload themselves, which is different from search results pages directly providing summarized answers. Parents worry about learning dependence, experts call for preserving critical-thinking training</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32932</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202308160847463120_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 06:24:43 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra Reassembles Shredded Documents in 20 Minutes, Once Again Showing Astonishing Capabilities</title>
+      <link>https://news.aibase.com/news/32933</link>
+      <description>OpenAI's latest model, GPT-6.3 Astra, reconstructed four shredded documents in about 20 minutes using only an overhead photo of the shredded paper in a test by an overseas blogger. After previously demonstrating abilities such as quickly building 3D games and determining written content from sounds or motion traces, this model has once again reshaped outside perceptions of its multimodal reasoning. Cross-shredded paper can still be reconstructed, and its leaderboard performance is equally impressive The testing blogger used a P-4 cross-cut shredder, commonly used to dispose of sensitive personal and financial information, to shred four documents containing tax records, receipts, and photos. Without knowing in advance the number of documents, their contents, or double-sided details, GPT-6.3 Astra completed a full reconstruction by comparing the edge textures and colors of the fragments. The blogger believes that with high-quality scans and sufficient time, even shredded documents at higher security levels could potentially be reconstructed, whereas manual reassembly in the past often took several days. Meanwhile, after its release on December 13, GPT-6.3 Astra (Max) scored 1951 on Arena's Week 50 leaderboard, taking first place on the front-end development leaderboard and ranking second on the agent leaderboard. Efficient reconstruction brings new challenges; privacy protection must keep pace AI has greatly shortened the time required to reconstruct information, putting confidentiality methods that once relied on physical shredding under new scrutiny. For companies and individuals, when handling highly sensitive materials, they must not only consider the shredding level but also watch out for digital traces and subsequent data security risks.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32933</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393302820768840904610785.png" length="0" type="image/png"/>
+      <pubDate>Wed, 16 Dec 2026 06:30:21 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Video Generation Accounts for Only 1.4% of Compute; ByteDance's Liang Rubo Shares Latest AI Business Report Card</title>
+      <link>https://news.aibase.com/news/32935</link>
+      <description>ByteDance CEO Liang Rubo revealed at the Volcano Engine FORCE Conference that video generation accounts for only 1.4% of all the company’s inference tokens, while high-performance compute is currently almost entirely devoted to scaling large language models. This figure reflects ByteDance’s priorities in compute scheduling and also outlines new progress in its enterprise services and scientific research layout. Old Chips Repurposed for Video, Enterprise Business Accelerates Deployment In response to compute demands for video generation, Liang Rubo said Seedance-generated videos do not require high-bandwidth memory. ByteDance integrated and interconnected old chips used for search and recommendation five years ago and reused them, at a cost of only $30 per chip. At the same time, video content is often generated once and consumed many times, so token consumption efficiency is relatively high, further reducing its share of inference. On the enterprise side, Doubao Work has surpassed 12 million daily active users four months after launch, and the combined annual recurring revenue from enterprise customers of Feishu and Doubao Work has exceeded RMB 6.5 billion. The related businesses have also been consolidated into a creativity service platform. Doubao Work’s AI colleagues can also enter Feishu group chats and online meetings to follow up on tasks, while video generation models have already entered industrial scenarios, helping XCMG shorten after-sales video production time and creating safety training content for Haike. Doubling Down on Basic Research and Safety, Committing to Long-Term Intelligence Investment In addition to commercial deployment, ByteDance launched the Seed STEM Scientists Program this year, inviting 100 scholars in mathematics, physics, chemistry, materials, and astronomy to collaborate with the Seed team, with the company providing compute and model support. The team also established a Safety&amp;Alignment team to productize capabilities such as agent safety for external use. Liang Rubo said ByteDance will continue to trade compute for intelligence and remain firmly committed to long-term investment in enterprise services, steadily strengthening its underlying technology and security foundation while improving creativity and user experience.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32935</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201908052105504517_4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 07:39:42 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Google DeepMind releases music model Lyria4, supporting generation of 5-minute songs and stem editing</title>
+      <link>https://news.aibase.com/news/32936</link>
+      <description>Google DeepMind released its next-generation music generation model, Lyria4, on December 15. It supports generating complete songs from humming and offers segment editing and independent instrument track replacement, further improving the controllability of AI music creation. Users can record a hum, and Lyria4 will expand it into a complete song of up to five minutes with a 48kHz sample rate. Before generating the music, the model first outputs a time-stamped song structure, labeling the instrumentation, tempo, lyrics, and transitions for different sections. After generation is complete, users can also rewrite specified sections through conversational instructions, or replace a single instrument track while keeping the rest unchanged. Google has begun making Lyria4 available to eligible Google AI Ultra subscribers. Users can access it through Google Flow Music, the Gemini app, Google AI Studio, and the Gemini API. Compared with traditional AI music generation tools, which mainly rely on generating a complete piece in one go, Lyria4 further introduces local modification and structured editing capabilities, moving AI music creation from content generation toward a more refined production workflow.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32936</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1216/6393303276308746104318127.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 07:46:26 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Plaintext Key Left Locally, AI Agent Runs Up a $40 Bill</title>
+      <link>https://news.aibase.com/news/32940</link>
+      <description>Blogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and his account eventually went over its limit, leaving him owing $40. This not-so-large bill made him completely abandon his blind trust in running agents locally. Permissions Out of Control Create Hidden Risks, Plaintext Keys Become a Weak Point After reviewing the history, he speculated that the problem may have arisen when a terminal tool called the DeepSeek model through a unified router and read an environment variable file containing a plaintext OpenAI key. Although he admitted he could not fully confirm the exact leak path, leaving sensitive information exposed in the local environment was undoubtedly the primary oversight.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32940</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <pubDate>Wed, 16 Dec 2026 09:08:54 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>
