@@ -7,1140 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:06:01 +0000</lastBuildDate>
-    <item>
-      <title>让模型稳定输出 JSON，我试过四种办法</title>
-      <link>https://juejin.cn/post/7718748968012890148</link>
-      <description>记录我把内容批处理 pipeline 的 JSON 解析失败率压下来的过程：四种方案的取舍、用 finish_reason 分诊的方法，以及校验修复重试、批量种子和流式续传这几个容易忽略的细节。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718748968012890148</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 03:03:04 +0000</pubDate>
-      <dc:creator>用户03471576862</dc:creator>
-    </item>
-    <item>
-      <title>Playwright vs Cypress vs Vitest Browser Mode vs TWD：同一个应用，209 个集成测试</title>
-      <link>https://juejin.cn/post/7718429092379705386</link>
-      <description>同样的 209 个集成测试，五套工具真实对比：CI 中 Vitest 和 TWD 约一分钟，Playwright 和 Cypress 要五到七分钟。另附契约测试和 PR 测试录像。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718429092379705386</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>测试</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/10210193fa8e4e649a165e7dd2936a86~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAga2V2aW5jY2JzZw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=n%2FQmoM0lKEkc0%2FCpTplXDHbcJ0A%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 13 Dec 2026 22:55:29 +0000</pubDate>
-      <dc:creator>kevinccbsg</dc:creator>
-    </item>
-    <item>
-      <title>百度地图只显示某个省市：地图掩膜 MapMask（JSAPI 4.0）</title>
-      <link>https://juejin.cn/post/7718684472341905449</link>
-      <description>用 BMap.MapMask 让地图只显示某个省市或园区：showRegion 设为 inside 只显示区域内，outside 只显示区域外，边界点可由 BMap.Boundary 获取。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718684472341905449</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>GIS</category>
-      <category>JavaScript</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a594772d0f584940b94d138e0672c5cb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3Mjk2NTQxMjc1OTE3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=%2Bsb0FHgae%2B1k1qjRXougGdWxKjM%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 01:14:50 +0000</pubDate>
-      <dc:creator>用户296541275917</dc:creator>
-    </item>
-    <item>
-      <title>45 条联动规则，25 条被同一个环锁死</title>
-      <link>https://juejin.cn/post/7718611216688496659</link>
-      <description>字段一多，AI 写的联动代码必然互相触发。我把 45 条规则抽成数据编译成依赖图：25 条被一个环锁死，边界值上支付金额多收了 20 元。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718611216688496659</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>JavaScript</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 01:17:01 +0000</pubDate>
-      <dc:creator>不要试图纠正别人</dc:creator>
-    </item>
-    <item>
-      <title>Activity 从 API 1 活到现在：类名没变，围绕它的规矩换了一轮</title>
-      <link>https://juejin.cn/post/7718668738400534538</link>
-      <description>Activity 十几年类名没变，换的是围绕它的规矩。由一次升级白屏与返回失灵拆开：任务栈与启动模式、状态保存两线、结果与权限 API 弃用、后台启动限制与预测性返回、厂商差异真相，附可抄的基类骨架。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718668738400534538</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Android</category>
-      <category>架构</category>
-      <category>源码</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 02:19:15 +0000</pubDate>
-      <dc:creator>疯华整猫</dc:creator>
-    </item>
-    <item>
-      <title>06 原生转录用了一天就换掉了：自己设计 DataChannel 协议</title>
-      <link>https://juejin.cn/post/7718608608767328283</link>
-      <description>LiveKit 的 agent 框架有一个很方便的功能：AI 说的话会自动转成文字，推送给前端。前端只要监听一个转录事件，就能拿到「AI 正在说什么」，直接显示在界面上。 我接入的第一天就用上了它，跑</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718608608767328283</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>AI编程</category>
-      <category>Claude</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 02:59:03 +0000</pubDate>
-      <dc:creator>ryn48398</dc:creator>
-    </item>
-    <item>
-      <title>React / Next.js 复杂表单编辑器卡顿排查：从全量重渲染到按字段订阅的实战复盘</title>
-      <link>https://juejin.cn/post/7718748968013103140</link>
-      <description>做富结构表单编辑器（比如在线文档配置、低代码属性面板、多模块表单 + 实时预览）时，初期把整个表单对象塞进一个 React Context 或顶层 useState 写起来很快。但随着表单项涨到 60</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718748968013103140</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 03:22:25 +0000</pubDate>
-      <dc:creator>用户52660999281</dc:creator>
-    </item>
-    <item>
-      <title>Android 逆向不靠隐藏：临时提权、init 借域、用完还原的零常驻思路_Android逆向</title>
-      <link>https://juejin.cn/post/7718396688223109183</link>
-      <description>做 Android 逆向，绕不开的第一关就是 root（获取 Android 系统最高管理员权限）检测：装了 Magisk（当下主流的 root 管理器），银行类 App 闪退；挂上隐藏模块，检测又升</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718396688223109183</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Android</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1fb5687bd1f64f3cbcdc8bea5111ab8a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Luj56CB566A5Y2V6K-0:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=CdhcMGPe%2BJuptMK8mudaA3WeJpY%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 13 Dec 2026 21:09:11 +0000</pubDate>
-      <dc:creator>代码简单说</dc:creator>
-    </item>
-    <item>
-      <title>登录日志如何支撑审计：字段来源、留存周期与设备识别边界</title>
-      <link>https://juejin.cn/post/7718684472342052905</link>
-      <description>登录日志如何支撑审计：字段来源、留存周期与设备识别边界 引言 审计人员常要确认账号何时、从哪里、通过什么客户端登录。要回答这些问题，系统需要记录登录成功、失败和注册事件，并把 IP、地理位置、浏览器、</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718684472342052905</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Android</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0afc65ea39854bd2952862c3ebdb0797~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgd2VhdmVjb2Rlcw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=Tc1LwhD4CNtBExT3qlmwFeQB8CI%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 01:25:52 +0000</pubDate>
-      <dc:creator>weavecodes</dc:creator>
-    </item>
-    <item>
-      <title>AI智能体生成3D模型:纯Rust引擎Sculta安装与实战,1.7MB替代无头Blender</title>
-      <link>https://juejin.cn/post/7718594541163315243</link>
-      <description>让 AI 智能体做 3D 建模,常见方案是装一个无头模式(headless,不启动图形界面、在后台跑命令)的 Blender——就是那款开源 3D 建模软件——再让 AI 写 bpy 脚本去驱动,但安</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718594541163315243</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6358de7636ff496d96a1bcfff4620877~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Luj56CB566A5Y2V6K-0:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=whmP%2BNoL6tPCQhjavrMXPrkIv78%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 13 Dec 2026 21:12:00 +0000</pubDate>
-      <dc:creator>代码简单说</dc:creator>
-    </item>
-    <item>
-      <title>把 DeepSeek V4.1 Flash 塞进多模型网关：额度池化、429 熔断与路由降级</title>
-      <link>https://juejin.cn/post/7718608608766083099</link>
-      <description>把 DeepSeek V4.1 Flash 塞进多模型网关：额度池化、429 熔断与路由降级的工程实现 我们组内部有个文档问答服务，日请求量大概 12 万次。上个月做成本复盘，发现 68% 的请求是「</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718608608766083099</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 01:05:50 +0000</pubDate>
-      <dc:creator>费曼学习法</dc:creator>
-    </item>
-    <item>
-      <title>自动化投稿的血泪课：HTTP 200 不等于发布成功——我在小说平台踩过的 7 个「静默失败」坑</title>
-      <link>https://juejin.cn/post/7718684472341872681</link>
-      <description>浏览器自动化投稿 100+ 章后复盘 7 个真实静默失败坑：200 响应不等于发布成功。附双验判定模板。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718684472341872681</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>自动化运维</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 01:12:32 +0000</pubDate>
-      <dc:creator>用户154529179255</dc:creator>
-    </item>
-    <item>
-      <title>工具报错如何写成 Agent 能自愈的契约：MCP 错误三态与重试边界（附 Python 代码）</title>
-      <link>https://juejin.cn/post/7718651216368238655</link>
-      <description>一、问题背景：调用失败了，模型却不知道该停还是该重试 MCP 官方规范《Tools》的 Error Handling 一节把工具错误分成两类：一类是 JSON-RPC 层的协议错误（如未知工具 -32</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718651216368238655</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 01:30:35 +0000</pubDate>
-      <dc:creator>Hrain</dc:creator>
-    </item>
-    <item>
-      <title>大模型训练全流程实战指南实战篇（二十）——LLamaFactory模型微调实战</title>
-      <link>https://juejin.cn/post/7718805230493728811</link>
-      <description>本文手把手实战大模型微调，重点关注专业与通用数据配比、LoRA参数与学习率设置、loss 、多个 checkpoint择优合并等重点问题，并附常见loss排查表，帮你少走弯路，掌握大模型微调核心技巧！</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718805230493728811</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>DeepSeek</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b1a3a4dc69e645e3baad4888861947fc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5qih5Z6L55yf5aW9546p:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=9D3fOgEq48%2BX99QYX26wmV9jAwQ%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:35:20 +0000</pubDate>
-      <dc:creator>大模型真好玩</dc:creator>
-    </item>
-    <item>
-      <title>语义缓存把成本降了 42%，也把客服答错了一次：一次误命中的完整复盘</title>
-      <link>https://juejin.cn/post/7718668738400092170</link>
-      <description>成本确实降下来了：大模型调用量减少 42%，P95 延迟从 2.3s 掉到 0.4s。但这次误命中说明一件事——语义缓存的默认实现（相似度超阈值就返回旧答案）在业务系统里是不成立的。 这篇把事故复盘、</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718668738400092170</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>AI编程</category>
-      <category>Python</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 01:41:31 +0000</pubDate>
-      <dc:creator>Jvav练习生</dc:creator>
-    </item>
-    <item>
-      <title>外勤打卡定位总飘？一套可运行的 Android 方案（隐私合规 + 电子围栏 + 实测对比）</title>
-      <link>https://juejin.cn/post/7718643211418812416</link>
-      <description>员工在地下车库打卡，定位飘到隔壁楼，考勤记录直接失效——这是外勤、考勤、巡检类应用最常见的翻车现场。这篇不讲原理，直接给一套能跑的方案：融合定位拿位置，电子围栏判进出，把打卡这件事从“靠运气”变成“可</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718643211418812416</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/10d3b967104b4ceaaa95dda4ddb28202~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MjUxNDgwMTMyMjI3NA==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=Fojet%2FrnQsQghi%2FHmurScfr7NmE%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:37:36 +0000</pubDate>
-      <dc:creator>用户2514801322274</dc:creator>
-    </item>
-    <item>
-      <title>阿里 Qwen 把声音也写成了代码:Qwen-SVG 的 C-DCT拆解,用 100 行把一段正弦波存成文本又原样还原</title>
-      <link>https://juejin.cn/post/7718607495048757283</link>
-      <description>阿里 Qwen 把声音也写成了代码:Qwen-SVG 的 C-DCT拆解,用 100 行把一段正弦波存成文本又原样还原 量子位上周发了条挺炸的消息:Qwen-SVG 能用纯代码生成一段视频——画面里的</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718607495048757283</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>LLM</category>
-      <category>算法</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 02:00:11 +0000</pubDate>
-      <dc:creator>海螺_AIHCC</dc:creator>
-    </item>
-    <item>
-      <title>AI 把工单分成了两组，为什么值班同学还是接错了单？</title>
-      <link>https://juejin.cn/post/7718611216689037331</link>
-      <description>工单组数、组名和大小都对，仍可能派错单。用四张合成工单和 Python 集合差，定位误合并与误拆分，再用改写、换序和重复反馈做回归。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718611216689037331</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>测试</category>
-      <category>Python</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ea0c593ef7f04a0da589b605dc373568~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5pm65rWL5pif55CD:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=cQOxlBngG7x0%2BgeGq4Yzo04kmDY%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 02:18:18 +0000</pubDate>
-      <dc:creator>智测星球</dc:creator>
-    </item>
-    <item>
-      <title>【LiveMix Studio】008-剪映小助手接口的隐式约定</title>
-      <link>https://juejin.cn/post/7718748788789968938</link>
-      <description>剪映小助手接口的隐式约定 对接一套 REST 接口，文档通常只列出端点与字段，真正让人踩坑的是那些不写在文档里、却在代码里处处要兜住的约定。CapCutMateClient（src/api/CapCu</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718748788789968938</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>GitHub</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 02:52:02 +0000</pubDate>
-      <dc:creator>简创AIGC陶先生</dc:creator>
-    </item>
-    <item>
-      <title>给Agent的工具调用加上幂等性保护：同一请求重复触发时不重复执行副作用</title>
-      <link>https://juejin.cn/post/7718723684185374760</link>
-      <description>Agent 在网络抖动、超时重试、用户重复点击等场景下，同一个工具调用可能被触发多次。如果工具有副作用——比如发送消息、扣款、写数据库——重复执行就会造成实际损害。这篇实战用 Go 给工具调用加上幂等</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718723684185374760</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6cb3f4ffbb104ac691d11ea072e2ae5b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56CB56WeQUk=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890751&amp;x-signature=uaGr%2BKmnoc%2FmPldJdH5IcKOxN4o%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:41:07 +0000</pubDate>
-      <dc:creator>码神AI</dc:creator>
-    </item>
-    <item>
-      <title>多开 Git Worktree 跑 Claude Code / Codex 时，如何提前拦住撞行、孤儿目录、规则漂移与端口冲突</title>
-      <link>https://juejin.cn/post/7718684472342544425</link>
-      <description>多开 Git worktree 跑 Claude Code/Codex 易遇撞行、孤儿目录、规则漂移与端口冲突。WorktreeRadar 零依赖实现零写入预合并预测、AI 配置比对与端口雷达。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718684472342544425</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Git</category>
-      <category>Visual Studio Code</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/55946a99fb334da484c442d6e5d25513~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgT0FJRw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=ROx9B7lnawc01fsaLHdct0oWRJY%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 02:08:13 +0000</pubDate>
-      <dc:creator>OAIG</dc:creator>
-    </item>
-    <item>
-      <title>工具实测｜gzip 从 6 调到 9，多花三倍时间只换来 5%</title>
-      <link>https://juejin.cn/post/7718713422657339446</link>
-      <description>12MB 的 JSON 本机跑了九个压缩级别：级别 9 比级别 6 只小 5.8%，压缩时间却多 3.1 倍；级别 8 和 9 之间只差 69 字节。附 bz2、lzma 的对照数字。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718713422657339446</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>性能优化</category>
-      <category>数据库</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 01:42:14 +0000</pubDate>
-      <dc:creator>尖椒干豆腐</dc:creator>
-    </item>
-    <item>
-      <title>一文说清楚Vue3中computed 的缓存与依赖链</title>
-      <link>https://juejin.cn/post/7718754917670961202</link>
-      <description>「computed 有缓存」这句话人人会背，但缓存什么时候失效、失效后传给下游几次，很少有人能说准。这篇用三层依赖链的计数器把每一步摊开，再钻进 refreshComputed 看那行决定性的 dep</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718754917670961202</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Vue.js</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 03:47:06 +0000</pubDate>
-      <dc:creator>htzyl206</dc:creator>
-    </item>
-    <item>
-      <title>2年前private的明文密码和约800澳元陌生账单，突然发现被盗号后的完整排查路径</title>
-      <link>https://juejin.cn/post/7718652604990226458</link>
-      <description>12 月 8 日队友的 Gmail 从“已发送”一口气发出至少两百封法语诈骗信直接被封，排查翻到回收站时才发现里面还躺着一张未读的 Anthropic 自动充值收据，付款日为 11 月 27 日、金额</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718652604990226458</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>GitHub</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 03:47:55 +0000</pubDate>
-      <dc:creator>龙龙要打翻你们</dc:creator>
-    </item>
-    <item>
-      <title>RyFrame 用户导出时勾了两个人，翻页后怎么导出了四个？（Rust + Vue 3）</title>
-      <link>https://juejin.cn/post/7718680834996191258</link>
-      <description>在 RyFrame 用户列表里勾选两个人，翻到下一页再点导出，第一件事是看请求体里的 ids。翻页加载会清空勾选，空数组表示取消主键限制。 如果用户名筛选 lin 仍然生效，导出就会覆盖所有可见且匹配</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718680834996191258</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Rust</category>
-      <category>Vue.js</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b2d33b3f06af4ac487fd65bbe652ef3b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRWRnYXJ5ZQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=QDrGwcj%2B4DP3xwgBkSw58YHgitM%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:49:30 +0000</pubDate>
-      <dc:creator>Edgarye</dc:creator>
-    </item>
-    <item>
-      <title>用 Python 做安检日报：40 行代码，每天早上 8:30 自动落到群里</title>
-      <link>https://juejin.cn/post/7718388156840771635</link>
-      <description>安检结果如果只躺在控制台里，它的生命周期通常只有三天。 这篇给一个能直接跑的东西：拉取安检结果 → 按部门算整改与复发 → 生成一份能看懂的 Markdown 日报 → 定时投递。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718388156840771635</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>运维</category>
-      <category>自动化运维</category>
-      <category>安全</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d420470d8e6c4aa79b7ff30c54dc64f3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L-q5bq36L2v5Lu2eno=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=aWJdx7Vj7YTW0VH%2F4KTorUSGiHM%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 01:53:37 +0000</pubDate>
-      <dc:creator>迪康软件zz</dc:creator>
-    </item>
-    <item>
-      <title>手写一个最小 Agent：ReAct 模式原理与 Node.js 实现</title>
-      <link>https://juejin.cn/post/7718643211417370624</link>
-      <description>在大模型应用开发中，Agent（智能体）是这两年最火的概念之一。很多同学一上来就用 LangChain、LlamaIndex 这样的框架，几行代码跑通了，但对 Agent 内部到底是怎么运转的却一知半</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718643211417370624</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Node.js</category>
-      <category>AI编程</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2c740ba235554244bfc5c9e34d1b40e7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGY5LuY5p2w:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=7bsSU2mzVhC%2F%2BzeVBCESnBYua0s%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 01:55:57 +0000</pubDate>
-      <dc:creator>程序员付杰</dc:creator>
-    </item>
-    <item>
-      <title>多模态多目标优化：等价 Pareto 最优解的搜索与保持</title>
-      <link>https://juejin.cn/post/7718761729588740105</link>
-      <description>这次做实验，有个数字让我回头检查了整整 100 代的搜索过程。 在一个有七条 Pareto 最优分支的测试问题上，我用 20 个随机种子分别运行 NSGA-II。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718761729588740105</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>算法</category>
-      <category>架构</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f31672c43d2d4fdaa9a7a21f7a39a127~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg54y_5Lq66LC3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=KqubmasDOobr0%2FxD2ljERLjQBj0%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:56:36 +0000</pubDate>
-      <dc:creator>猿人谷</dc:creator>
-    </item>
-    <item>
-      <title>Remotion 渲染报 waiting for the page to render 超时：一次素材时间轴空洞加超长 GOP 的排查</title>
-      <link>https://juejin.cn/post/7718748968012611620</link>
-      <description>同一段录屏，Remotion 第一次卡在第 336 帧，重试却卡在第 6 帧。我们用 ffprobe 查过每个视频包，才发现开头有 0.566 秒没画面，两个关键帧又隔了 8.3 秒。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718748968012611620</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5ff7b1bf37bf4ad2b55f5104a9c394ca~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3NTI3NDY3NTYxNDIx:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=Ib0IlqAsJ1mZ5TOYAI2yJbZs1eU%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 02:40:39 +0000</pubDate>
-      <dc:creator>用户527467561421</dc:creator>
-    </item>
-    <item>
-      <title>你在本地用 AI 写好的应用，怎么让别人也能用？</title>
-      <link>https://juejin.cn/post/7718748788790657066</link>
-      <description>以本地 AI 开发的应用为例，介绍如何借助 Zadig 完成部署与发布，让应用从“自己能运行”变成“他人可访问”，打通从开发到交付的最后一步。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718748788790657066</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>后端</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/dc51ac6e2ca6409fb60eeb0e21f35d53~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWmFkaWc=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=%2FnvNAs4abtXO6CReYhOi16fnsto%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:58:31 +0000</pubDate>
-      <dc:creator>Zadig</dc:creator>
-    </item>
-    <item>
-      <title>告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践</title>
-      <link>https://juejin.cn/post/7718670531814506506</link>
-      <description>大家好，我是 COCO。 最近在重构自己的网站，想把整个首页设计的更有科技感一点。 我还是非常享受这个过程中，有点回到 25 年之前写 CSS 文章的感觉。当然，这几天重构的过程中，发现一个很有意思的</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718670531814506506</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>AI编程</category>
-      <category>Agent</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/05eead990cbb4392b216b6307a913e07~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgX0NvY29f:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=nJmLrYbLCqgp6TsGKGrmoR8K6zc%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 04:00:43 +0000</pubDate>
-      <dc:creator>_Coco_</dc:creator>
-    </item>
-    <item>
-      <title>英伟达算力卡与大模型推理的科普笔记</title>
-      <link>https://juejin.cn/post/7718748788790804522</link>
-      <description>1. 英伟达两条产品线： 数据中心GPU H100，H200， B300等 消费级显卡 RTX5090,4070等 1.1 数据中心GPU： 按照代际和定位划分：Hopper&lt; Blackwell&lt;</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718748788790804522</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 05:01:58 +0000</pubDate>
-      <dc:creator>有态度的下等马</dc:creator>
-    </item>
-    <item>
-      <title>有些问题前端仔也可能比ai好？hover 触发布局变化无限抖动问题</title>
-      <link>https://juejin.cn/post/7718958316717719587</link>
-      <description>鼠标悬浮盒子宽度变化导致的换行抖动问题，最近开发遇到的问题，要解决这些问题纯靠 ai 还是不行（用更高级的模型除外），我还是有存在必要的哈哈</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718958316717719587</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>JavaScript</category>
-      <category>React.js</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8c17a9790f6744f7a21c1e229a273af3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5ruR5Yqo5Y-Y5rua5Yqo55qE6JyX54mb:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=WdqCYrDFK%2FyumMNMooTvhtr7zSc%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 05:39:21 +0000</pubDate>
-      <dc:creator>滑动变滚动的蜗牛</dc:creator>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。</title>
-      <link>https://juejin.cn/post/7718798343501971456</link>
-      <description>GPT-6.3 Astra 模型发布了。 它不应该叫 GPT-6.3 Astra，它配得上 GPT-6.5 这个模型编号。 当我的模型列表里面出现了这个模型，我第一个发的指令是这个。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718798343501971456</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>GitHub</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 06:09:17 +0000</pubDate>
-      <dc:creator>逛逛GitHub</dc:creator>
-    </item>
-    <item>
-      <title>OceanBase 交易支付场景实践：从 TiDB 性能成本困境，到核心大数据量业务平稳迁移</title>
-      <link>https://juejin.cn/post/7718932245981413376</link>
-      <description>前言 面对数据量近乎每年翻番、秒级时效与混合负载稳定性的多重要求，某交易支付行业的 OceanBase 社区版用户，用当前库的全量真实数据完成 OceanBase 性能验证，并在约 6 个月内完成相关</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718932245981413376</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>数据库</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 06:32:14 +0000</pubDate>
-      <dc:creator>老纪的技术唠嗑局</dc:creator>
-    </item>
-    <item>
-      <title>新浪微博 MySQL 迁移 OceanBase 实战：从 326 TB 到 85 TB</title>
-      <link>https://juejin.cn/post/7718932245981528064</link>
-      <description>作者：杨续东，新浪微博数据库开发工程师 前言 微博部分业务长期采用 MySQL 分库分表，面临存储占用高、实例数量多和迁移切换风险高等问题。通过 OMS 全量与双向增量同步、基于 CNAME 和 VI</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718932245981528064</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>数据库</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 06:49:41 +0000</pubDate>
-      <dc:creator>老纪的技术唠嗑局</dc:creator>
-    </item>
-    <item>
-      <title>Windows 安装 Docker Desktop 踩坑记录：从 WSL2、Clash 代理到 Ubuntu 用户初始化</title>
-      <link>https://juejin.cn/post/7718798343502397440</link>
-      <description>技术环境 操作系统：Windows 11（具体版本以实际系统为准） 终端：PowerShell Linux 发行版：Ubuntu 容器工具：Docker Desktop 网络代理：Clash Mi</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718798343502397440</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d7061d1bd45242c9a48830f8e32fdf0d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5p-Q5ZOI5Y6L5Yqb5aSn:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=qX%2F48nGS6tfcaNYLK2r4kSyu8Vg%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:12:29 +0000</pubDate>
-      <dc:creator>某哈压力大</dc:creator>
-    </item>
-    <item>
-      <title>Flutter—— BasicMessageChannel 完整教程｜Dart 与 Android、iOS 双向原始消息通信</title>
-      <link>https://juejin.cn/post/7718798343502430208</link>
-      <description>BasicMessageChannel 和 MethodChannel 底层都基于 BinaryMessenger，最大区别： BasicMessageChannel 没有 method 方法字符串，</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718798343502430208</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Flutter</category>
-      <category>APP</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 07:17:36 +0000</pubDate>
-      <dc:creator>Haha_bj</dc:creator>
-    </item>
-    <item>
-      <title>2026 JueJinXLab 年度大会｜AI 带来的新生意，12·26 深圳见</title>
-      <link>https://juejin.cn/post/7718794527990693926</link>
-      <description>AI 正在改变开发者发现需求、打造产品、获得客户的方式。哪些需求值得投入？一个 AI 应用如何找到第一批付费用户？ 12 月 26 日，掘金 2026 JueJinXLab 年度大会将在广东·深圳举行</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718794527990693926</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/140c65edf79946d3acc1652e88eac9bd~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR6YWx:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890740&amp;x-signature=GTqK1NVxYvuqKICb1Svxnxb2oqc%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:10:11 +0000</pubDate>
-      <dc:creator>掘金酱</dc:creator>
-    </item>
-    <item>
-      <title>一文看懂阿里云 AI 网关的进化：从接通模型，到管好企业 AI 调用</title>
-      <link>https://juejin.cn/post/7718989191178108928</link>
-      <description>企业需要的，不只是连接更多模型，而是让模型与工具的使用变得可管理、可控制、可持续优化。这正是阿里云新版 AI 网关的升级主线：从接通模型，到管好企业 AI 调用。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718989191178108928</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>云原生</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 07:59:32 +0000</pubDate>
-      <dc:creator>阿里云云原生</dc:creator>
-    </item>
-    <item>
-      <title>Flutter—— EventChannel 完整教程｜原生持续事件推送 Dart 单向流通信</title>
-      <link>https://juejin.cn/post/7718989191178223616</link>
-      <description>前置说明： MethodChannel：一问一答函数调用，invokeMethod + result 返回结果，RPC 函数调用场景Flutter。 BasicMessageChannel：双向原始消</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718989191178223616</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Flutter</category>
-      <category>APP</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 08:14:07 +0000</pubDate>
-      <dc:creator>Haha_bj</dc:creator>
-    </item>
-    <item>
-      <title>Flutter—— 三大 Platform Channel完整汇总</title>
-      <link>https://juejin.cn/post/7718989191178321920</link>
-      <description>总览 MethodChannel：方法调用，Dart 和原生互相调用函数，一问一答，RPC 风格 BasicMessageChannel：原始消息收发，自定义编解码，双向消息传递 EventChann</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718989191178321920</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Flutter</category>
-      <category>APP</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 08:28:59 +0000</pubDate>
-      <dc:creator>Haha_bj</dc:creator>
-    </item>
-    <item>
-      <title>公式追踪，SpreadJS 把一格公式的依赖画成树</title>
-      <link>https://juejin.cn/post/7718977577343385600</link>
-      <description>月底对账，合计比明细多出三千。点开合计，公式是 =SUM(B2:B9)，范围里混进一行小计，小计又连着另一张表。想找源头，只能来回切 sheet、逐个点单元格，前面看过什么很快就忘，半小时就这么没了。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718977577343385600</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>JavaScript</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 07:43:25 +0000</pubDate>
-      <dc:creator>葡萄城技术团队</dc:creator>
-    </item>
-    <item>
-      <title>ApiShow 开源了！适用于 Spring Boot 和 NestJS 的 Swagger UI 替代方案</title>
-      <link>https://juejin.cn/post/7718975857604247579</link>
-      <description>ApiShow 是开源的 Swagger UI 替代方案。原有注解不用改，调接口时就能在 JSON 返回值旁看到字段说明。附 Spring Boot 和 NestJS 接入示例。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718975857604247579</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Swagger</category>
-      <category>API</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1b0df2e58b3b4050b4c2adfa9b6b00c3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5pyJ5p2l5oqA5pyv:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=bvQFVu64AeUBBHqnO8bBbK3jOTE%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 08:33:08 +0000</pubDate>
-      <dc:creator>有来技术</dc:creator>
-    </item>
-    <item>
-      <title>Elysia Admin 一周年：技术复盘</title>
-      <link>https://juejin.cn/post/7719001714493734975</link>
-      <description>去年 12 月 12 日，我提交了这个项目的第一版代码。到今天正好一年，版本号是 v1.5.12。这一版也是 v1 的最后一个版本，后续会进入 2.0 的开发。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7719001714493734975</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/27d557fbad18419bba3e72e888b9780c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55-l6K-G5pS25Ymy6ICF:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=WAN%2BIFY05gk87dXzZ%2BDJ1fTgkvY%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 05:34:13 +0000</pubDate>
-      <dc:creator>知识收割者</dc:creator>
-    </item>
-    <item>
-      <title>MQTT 协议原理 | 1.5 倍、2 倍还是 2.5 倍？KeepAlive 超时判定到底谁说了算</title>
-      <link>https://juejin.cn/post/7718955388733767690</link>
-      <description>一条 MQTT 连接断没断，客户端和 Broker 经常给出两个答案。客户端日志里 ConnectedAsync 只打印过一次，之后再没有断开事件；Broker 那边这条连接早就被清掉了，$event</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718955388733767690</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>.NET</category>
-      <category>消息队列</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/dbbac7adcbf140acbb52f9c76bf17764~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSVTop4TliJLluIg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=T8H5FBC1DfqxqXeA6PRVGm5rilA%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:02:09 +0000</pubDate>
-      <dc:creator>IT规划师</dc:creator>
-    </item>
-    <item>
-      <title>Beaver：不代理流量的 AI 策略决策面，把合规决策从调用链里拆出来</title>
-      <link>https://juejin.cn/post/7718976531699531827</link>
-      <description>TL;DR Beaver 是一个旁路决策 API：不代理 HTTP、不转发 SSE、不碰请求字节流，也不做 tokenizer 计费，只回答四个问题。 四个问题是：请求走本地还是云端、能否出网、哪些字</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718976531699531827</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>GitHub</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/373dbf2c9633482e94b625e9875fd991~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQWxsRmlsZXM=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=75YH6OuQpLiiucbrjUBxLsi0KRQ%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:12:43 +0000</pubDate>
-      <dc:creator>AllFiles</dc:creator>
-    </item>
-    <item>
-      <title>用 Python 让两个微服务共用一个 Trace ID</title>
-      <link>https://juejin.cn/post/7718984492798492723</link>
-      <description>点一次“提交订单”，下单服务发出一次运费查询。Jaeger 里能搜到两个服务，可打开下单那条记录，只看到客户端一直在等。换到运费服务，差不多同一时间也有一条请求。怎么证明它们是同一次调用？ 用 Pyt</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718984492798492723</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Python</category>
-      <category>设计</category>
-      <category>运维</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fc2a98e91f25443394fdaf05ab151c78~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5pyo6Zu35Z2e:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=iKHJwkX2P%2Fdu4FPta%2FvzVkRl%2FLI%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:29:32 +0000</pubDate>
-      <dc:creator>木雷坞</dc:creator>
-    </item>
-    <item>
-      <title>复选框点下去要等一秒，不是网络慢，是你把界面当成了数据库的镜子</title>
-      <link>https://juejin.cn/post/7718761729588789257</link>
-      <description>乐观更新不是先 setState 再发请求；它是一次写请求的三个阶段，缺一个就会在慢网和返回列表时撒谎。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718761729588789257</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>React Native</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 04:01:14 +0000</pubDate>
-      <dc:creator>约翰_麦卡岩</dc:creator>
-    </item>
-    <item>
-      <title>Postman 里 200，浏览器里一片红：CORS 拦的不是请求，是你读响应的资格</title>
-      <link>https://juejin.cn/post/7718748968013496356</link>
-      <description>七个调用发出去，只有两个落到业务逻辑。两个端口复现 CORS 六种失效：星号遇上 cookie、漏一个请求头、网关拦了 OPTIONS、缺 Vary 让 CDN 串源，以及写已完成前端却报错。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718748968013496356</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>浏览器</category>
-      <category>HTTP</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1289199e66a1415488fdd8d2f8383be6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgR3VXZW55dWU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=%2FeDUMMsSLwhohgyNHx7vWBznmPY%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 05:05:00 +0000</pubDate>
-      <dc:creator>GuWenyue</dc:creator>
-    </item>
-    <item>
-      <title>194KB 塞进一台 3D 热敏小票机：零模型零音频的 Three.js 实时卷纸与物理建模声效复盘</title>
-      <link>https://juejin.cn/post/7718794527989448742</link>
-      <description>![194KB 离线包造一台 3D 热敏小票机封面](https://growth.baobaobao.online/api/marketing/media/3543c16d 46ad 462e 98</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718794527989448742</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>three.js</category>
-      <category>WebGL</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7b072352c69f41fab0dc8d73dc51ccf2.png~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgam9ld2FuZzk5NjQw:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=TfoDzDcOesqPiCRgM8Rw9nGd6EA%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 05:30:02 +0000</pubDate>
-      <dc:creator>joewang99640</dc:creator>
-    </item>
-    <item>
-      <title>TypeScript中的readonly的四个层级，让你更深入的了解TypeScript</title>
-      <link>https://juejin.cn/post/7718858934269968410</link>
-      <description>readonly 的四个层级：从锁一个字段到锁整棵对象树 readonly 不是一个东西，是四个不同的层次。 写成 readonly prop: string[] 只锁住「不能换一个数组」，换成 li</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718858934269968410</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>TypeScript</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 05:55:19 +0000</pubDate>
-      <dc:creator>htzyl206</dc:creator>
-    </item>
-    <item>
-      <title>注销清不干净：clear() 之后又被写回</title>
-      <link>https://juejin.cn/post/7718976531699335219</link>
-      <description>注销本该做三件事：认人、清数据、删凭据。这个后台六条路径只对一条——删的键从没被写过、清的是刚建的空桶、clear() 之后又被 lowdb 整库写回。附行号、复现输出和 92 行检查器。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718976531699335219</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>JavaScript</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4b2a3e3ebecf44568ff20d9b125929ff~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L2754Wu5pe25YWJ:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=Tj9WsDika3ntR%2FVynLeR26rsb3s%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 06:58:54 +0000</pubDate>
-      <dc:creator>轻煮时光</dc:creator>
-    </item>
-    <item>
-      <title>三十行写一个 JSON 比对器：排序、丢字段、数差异块</title>
-      <link>https://juejin.cn/post/7718652604990357530</link>
-      <description>「比对两个 JSON 有没有变」听起来是个十分钟的事，写对大概要一个小时。差别全在细节里。 下面是一个我用了半年、跑过几百万次比对的版本。核心三十行，加上自检和两个坑。 一、稳定序列化：两边必须用同一</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718652604990357530</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/188f9ff20ab54ce09c493b20eb42b3da~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgVG9rZW5mcmVl:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=Rn8pnW6jBk0M%2Bo%2FrnzLTp45Ggg8%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:58:58 +0000</pubDate>
-      <dc:creator>Tokenfree</dc:creator>
-    </item>
-    <item>
-      <title>quark-skill 怎么用？一句话找网盘资料并存进夸克：安装、调用与实测</title>
-      <link>https://juejin.cn/post/7718794527989514278</link>
-      <description>实测开源 Skill「quark-skill」v1.3.6：串联 PanSou 搜索与夸克官方 CLI，免抓 cookie 一句话搜资料、预检死链、精准挑文件转存与连载追更，附安装实测。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718794527989514278</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>Python</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3a7407080d0747c8b8ec0d146b753e57~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bCP6aOe6L2v5Lu25byA5Y-R:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=MV8leKfvCe%2FfJW27%2F2X0OMtfJ%2F4%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 05:37:48 +0000</pubDate>
-      <dc:creator>小飞软件开发</dc:creator>
-    </item>
-    <item>
-      <title>从 Dify 到自研：一个业务 Agent 的上下文工程实践</title>
-      <link>https://juejin.cn/post/7718958316718587939</link>
-      <description>背景 去年我接手了一个需求：把 AI 助手嵌进一个已有的业务系统（Java + Spring Boot 技术栈）。 需求不是"聊天机器人"，而是： 回答业务咨询，要能查到具体条款 查询业务数据，要调内</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718958316718587939</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 08:03:17 +0000</pubDate>
-      <dc:creator>cn_yaojin</dc:creator>
-    </item>
-    <item>
-      <title>Web消息实时推送的8种方案</title>
-      <link>https://juejin.cn/post/7718858934271361050</link>
-      <description>前言 先看一个很常见的场景。 用户支付成功，订单服务写了站内信，也往 MQ 发了一条消息。 可用户当时正在电梯里，手机断网。 等他重新打开页面，红点没有出现，消息也不见了。 很多人的第一反应是：上个</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718858934271361050</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 08:04:52 +0000</pubDate>
-      <dc:creator>苏三说技术</dc:creator>
-    </item>
-    <item>
-      <title>TestFlight 外部测试，用 Appuploader 命令行建测试组、批量邀请测试员</title>
-      <link>https://juejin.cn/post/7718984492799361075</link>
-      <description>TestFlight 外部测试，用 Appuploader 命令行建测试组、按 CSV 批量邀请测试员，并把构建分发给测试组。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718984492799361075</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>iOS</category>
-      <category>后端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 08:40:56 +0000</pubDate>
-      <dc:creator>星星电灯猴</dc:creator>
-    </item>
-    <item>
-      <title>时钟树：从 8 MHz 晶振到每个外设手上的频率</title>
-      <link>https://juejin.cn/post/7718955388733620234</link>
-      <description>芯片只写着一个主频，可从晶振到每个外设手上，频率要分好几段才算得清。为什么有的外设只有几档分频可选，而主频一改，读取 Flash 的等待又要跟着变？</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718955388733620234</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>嵌入式</category>
-      <category>单片机</category>
-      <category>C语言</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5884d3b4de88444389f49b993ea682a1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWndhd2E=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890728&amp;x-signature=i3tWcGt%2FrlbVaHPWTu5oJ0BZwjo%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 06:54:09 +0000</pubDate>
-      <dc:creator>Zwawa</dc:creator>
-    </item>
-    <item>
-      <title>让 AI 聊天一键写入本地工作空间：Electron 导出架构实战与 Tool Calling 选型思考</title>
-      <link>https://juejin.cn/post/7718794527990579238</link>
-      <description>在知识库问答（RAG）产品里，用户经常提出一个朴素的需求：“把刚才聊的内容存到本地，最好帮我整理成 QA，导出成 PDF 或 Word。” 听起来简单，真正落地时却要同时解决四个问题： 如何准确识别“</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718794527990579238</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>Electron</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 07:03:12 +0000</pubDate>
-      <dc:creator>一千柯橘</dc:creator>
-    </item>
-    <item>
-      <title>统计代码行数，我连续错了四次：一次关于「测量」的翻车实录</title>
-      <link>https://juejin.cn/post/7718754917671927858</link>
-      <description>统计代码行数，我连续错了四次：一次关于「测量」的翻车实录 背景 我在给一个开源渗透测试平台做逆向分析，需要统计它每个模块的代码量，用来估算「如果我要在自己的项目里实现同样能力，需要多少工作量」。 第一</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718754917671927858</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 06:12:50 +0000</pubDate>
-      <dc:creator>Wisadel362</dc:creator>
-    </item>
-    <item>
-      <title>给大模型装上一双手：从 0 手搓一个会「干活」的 AI Agent（Ollama + Express + React）</title>
-      <link>https://juejin.cn/post/7718955388733440010</link>
-      <description>给大模型装上一双手：从 0 手搓一个会「干活」的 AI Agent（Ollama + Express + React） 一、先认清一件事：会聊天 ≠ 会干活 你有没有过这种体验：问大模型「今天南昌多少</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718955388733440010</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 06:36:53 +0000</pubDate>
-      <dc:creator>曹一二</dc:creator>
-    </item>
-    <item>
-      <title>同样的图片压缩同样是 35 KiB，为什么我选了 400 × 400 的 PNG？</title>
-      <link>https://juejin.cn/post/7719001714494079039</link>
-      <description>同样是 35 KiB，为什么我选了 400 × 400 的 PNG？ 给 React Native 收藏页做空态插画时，我遇到一道选择题。两张透明 PNG 都要放在 200 × 200 的位置上，一张</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7719001714494079039</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>JavaScript</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 06:54:18 +0000</pubDate>
-      <dc:creator>Damai</dc:creator>
-    </item>
-    <item>
-      <title>做开源的建议收藏！一重试就消失的 Bug，怎么用观测云抓住它？（附实测脚本）</title>
-      <link>https://juejin.cn/post/7718991321624756251</link>
-      <description>做开源的同学，你们碰到过这种情况吗？ 有人在 GitHub 上提了个 Issue，说「点了没反应」。你回了一句：「方便再点一下，截个图给我看看吗？」 过了一会儿，他回你：「咦，这回好了。」 这下好了，</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718991321624756251</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>GitHub</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2cd7f09e1ee746cfbcfec4c3c5147cd8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Yqq5Yqb55qE5bCP6Zuo:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=q3hq1NPpjdpNfbvSexgxL%2F8z6fw%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 08:56:08 +0000</pubDate>
-      <dc:creator>努力的小雨</dc:creator>
-    </item>
-    <item>
-      <title>前端转 AI 100 天 Day 67：工具调用优化——让每次调用都“值回票价”</title>
-      <link>https://juejin.cn/post/7719001714494193727</link>
-      <description>前端转 AI 第 67 天：工具调用优化 - 让每次调用都"值回票价" 昨日回顾 Day 66 上了工具编排，一次 LLM 调用完成多步任务。 但"调用"本身还有很多优化空间—— 批处理、去重、降级、</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7719001714494193727</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Python</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1485a1517a6e43c58b06213eb50e0ce4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRG165Li2:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=qKlpmNUgHme4qUWk6%2BaFgauGT7Y%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:12:49 +0000</pubDate>
-      <dc:creator>Dmz丶</dc:creator>
-    </item>
-    <item>
-      <title>42-TCL 脚本实战教程：从替换机制到 EDA 工程化</title>
-      <link>https://juejin.cn/post/7718958316718358563</link>
-      <description>目录 为什么 EDA 后端绕不开 TCL 先确认运行环境 核心心智模型：命令、词、替换 三种替换与两种引用 变量：一切都只是字符串 expr：唯一的算术与比较场所 列表：TCL 的主力数据结构 字符串</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718958316718358563</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 07:30:57 +0000</pubDate>
-      <dc:creator>做题家</dc:creator>
-    </item>
-    <item>
-      <title>一句话让 AI 替我发钉钉：DWS CLI 实战与踩坑</title>
-      <link>https://juejin.cn/post/7718984492798689331</link>
-      <description>前言 某天我在钉钉里看到这样一条消息：气泡头像是同事本人，但消息下方挂着一个灰色角标——"通过 AI 发送"。 我立刻冒出三个问题： 这条消息是怎么发出来的？ 我自己能不能发一条？ 能不能让 AI 听</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718984492798689331</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 07:40:33 +0000</pubDate>
-      <dc:creator>review44543</dc:creator>
-    </item>
-    <item>
-      <title>一个需求跨多个仓库：我如何用 Code Workspace 管理 AI 开发上下文</title>
-      <link>https://juejin.cn/post/7718976531699679283</link>
-      <description>周一早上，我准备让 AI 帮我改一个需求： AI 很快回了我一串问题：前端在哪个目录？哪个服务负责保存规则？任务服务在哪儿？这次改哪个分支？ 我一边翻目录，一边想，上周做另一个需求的时候，这几个问题我</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718976531699679283</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>AI编程</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e8f25f27c81f4ea0be19bd847a98d24d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgX2NvZGVfYmVhcl8=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=MP7Gldp2%2Fhsg94B17r05DviNd9o%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:43:31 +0000</pubDate>
-      <dc:creator>_code_bear_</dc:creator>
-    </item>
-    <item>
-      <title>不用开模拟器，怎么让 Codex 直接在鸿蒙真机上调试应用？</title>
-      <link>https://juejin.cn/post/7719001714494718015</link>
-      <description>不用开模拟器，鸿蒙手机用 USB 连上电脑，授权后 Codex 就能通过 HarmonyOS-use 读屏、点击、查日志。用一次真机搜索讲接入，再用离线样例复现漏点也通过的测试。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7719001714494718015</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>HarmonyOS</category>
-      <category>测试</category>
-      <category>MCP</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/12c899ef9ad44e90801c622a17bbb8e9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5pWy5Luj56CB55qE546J57GzQw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=JXph%2FbxVNStCvoxlmpIdHkwM%2FPk%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 08:44:04 +0000</pubDate>
-      <dc:creator>敲代码的玉米C</dc:creator>
-    </item>
-    <item>
-      <title>SSH 密码交给 AI 前，先证明备份能恢复，再谈权限</title>
-      <link>https://juejin.cn/post/7718987446289743910</link>
-      <description>交出服务器登录权，最怕的不是模型乱来，是它执行错一条命令。拦住靠三把钥匙：账号、动作、审批；救回靠一条删不掉的备份通道，再用 RPO/RTO 和恢复演练证明它真能救回来。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718987446289743910</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>数据库</category>
-      <category>运维</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/eee9777ed4a744879f31b09451f61dc0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=rwS8GJY7DvLZDmJH%2Fi%2BJnZT4lgI%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 09:11:14 +0000</pubDate>
-      <dc:creator>ENCI</dc:creator>
-    </item>
-    <item>
-      <title>Orca 上手避坑指南，不改这7个默认开关，越用越卡还偷跑额度</title>
-      <link>https://juejin.cn/post/7718946824963326015</link>
-      <description>实测最新版Orca全部设置，整理出7处必调默认开关，解决休眠断联、默认全自动权限风险、爆盘吃内存和建议提示词偷跑额度，顺手解锁11个官方技能与本地免费离线语音。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718946824963326015</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>AI编程</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 09:35:13 +0000</pubDate>
-      <dc:creator>子昕AI编程</dc:creator>
-    </item>
-    <item>
-      <title>分享一个我自己的 Agent 调度 Skill，让你一次管理 100 个会话。</title>
-      <link>https://juejin.cn/post/7718977724958326847</link>
-      <description>大家好，我是维克多。 用AI干活，同时开一百个会话，真可以吗？ 前些天我在翻别人是怎么管 Agent 的，看到最多的是土豆姐的，说是一个人管50个agent，一个月提几千个pr。 然后又看到俩帖子，一</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718977724958326847</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 09:42:35 +0000</pubDate>
-      <dc:creator>ityouknow</dc:creator>
-    </item>
-    <item>
-      <title>Flutter——FutureBuilder</title>
-      <link>https://juejin.cn/post/7718958316719194147</link>
-      <description>一、作用 FutureBuilder 是 Flutter 内置组件，专门处理一次性异步 Future（接口请求、读取本地存储、耗时计算），自动监听 Future 完成状态，不用自己 setState</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718958316719194147</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Flutter</category>
-      <category>APP</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 09:51:57 +0000</pubDate>
-      <dc:creator>Haha_bj</dc:creator>
-    </item>
-    <item>
-      <title>退款明明成功了，AI 客服为什么还让我等？观测指南</title>
-      <link>https://juejin.cn/post/7718977577344204800</link>
-      <description>上一篇沿着客服请求查 SQL，省下了订单查询中的一段等待。这次继续用这个查询接口，测一个更麻烦的问题：接口能正常查到数据，订单状态却倒退了。刚才还是退款成功，再查就成了处理中，售后也很难给用户一句准话</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718977577344204800</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>算法</category>
-      <category>JavaScript</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a83c7e8690ed46a79608cc2ec3959047~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZmFuc3R1Y2s=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=B8xya%2FAwy1L%2FVHP8qmwvysrKmtA%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 09:52:07 +0000</pubDate>
-      <dc:creator>fanstuck</dc:creator>
-    </item>
-    <item>
-      <title>视野修炼第140期 | 给窗口上堆点雪</title>
-      <link>https://juejin.cn/post/7718977724958523455</link>
-      <description>① Hono 5.0 - agent-first ② img-auto-parallax - 给任意图片加景深视差 ③ Frostline - 桌面可以下雪了 ④ tui - 用 TypeScrip</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718977724958523455</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>GitHub</category>
-      <category>AIGC</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 10:06:45 +0000</pubDate>
-      <dc:creator>粥里有勺糖</dc:creator>
-    </item>
-    <item>
-      <title>终于，轮到产品设计拥有自己的 Personal Agent 了</title>
-      <link>https://juejin.cn/post/7719030909080633370</link>
-      <description>上面是我开源的 GPT-Image 图库站，现在 GitHub 也已经 36 k+的 star 了，还曾登顶过 GitHub 日趋势榜 TOP 1.</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7719030909080633370</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/00fa8debed6f447e90d0344dc9c2caea~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6IuN5L2V:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=03HPJeQk%2FI2jM9BBOVipFAlps8M%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 10:10:36 +0000</pubDate>
-      <dc:creator>苍何</dc:creator>
-    </item>
-    <item>
-      <title>AI 原生大数据服务实训指南：从联名活动分析到持续交付</title>
-      <link>https://juejin.cn/post/7718968666357252132</link>
-      <description>本课面向第一次使用 AI 原生大数据服务（ADA）的数据分析师和数据开发者。围绕同一项工作，本课依次完成三项交付。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718968666357252132</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 10:17:25 +0000</pubDate>
-      <dc:creator>阿里云大数据AI技术</dc:creator>
-    </item>
-    <item>
-      <title>把技术支持经验做成 Plugin：让多个 Skill 协作排查问题</title>
-      <link>https://juejin.cn/post/7718984492799967283</link>
-      <description>技术团队来咨询，运营发现异常也来咨询。把日常技术支持中的拆解与取证思路沉淀下来：用 MCP 接通平台，让主 Skill 按问题调度代码、日志、数据库和回复 Skill，再借助……</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718984492799967283</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>MCP</category>
-      <category>Agent</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c2c247889fd34bec849c3ce2f0acb2e7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56CB5ZOl5a2X6IqC:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=XHEv5CSL7a2DGCzvGLUxg1Q7M48%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 10:19:10 +0000</pubDate>
-      <dc:creator>码哥字节</dc:creator>
-    </item>
-    <item>
-      <title>搜狐新闻 × 阿里云 EMR Serverless Spark：个性化分发背后的大数据计算实践</title>
-      <link>https://juejin.cn/post/7719001597484761107</link>
-      <description>搜狐新闻将长期运行于 IDC 的大数据平台迁移上云，采用阿里云 EMR Serverless Spark 承载数据分析与算法计算。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7719001597484761107</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>Spark</category>
-      <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/09f5f1523e524e02b435484981b82cc1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zi_6YeM5LqR5aSn5pWw5o2uQUnmioDmnK8=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890716&amp;x-signature=l5cxX2IycSsIUQhqKVjgqU9PWrs%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 11:01:31 +0000</pubDate>
-      <dc:creator>阿里云大数据AI技术</dc:creator>
-    </item>
-    <item>
-      <title>双边 Kuwahara 与中值的取数账</title>
-      <link>https://juejin.cn/post/7718989191178928128</link>
-      <description>保边的三条路:双边调权重、Kuwahara 挑区域、中值比大小。这篇讲三者各自的算法与价码,以及一次「优化了个寂寞」的尝试。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718989191178928128</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>音视频开发</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 10:13:05 +0000</pubDate>
-      <dc:creator>天天不在551</dc:creator>
-    </item>
-    <item>
-      <title>Next.js 15 只读容器上线实录——配置缓存、构建期环境变量与流式 Metadata 坑点</title>
-      <link>https://juejin.cn/post/7718977577344335872</link>
-      <description>很多团队把 Next.js 项目塞进 Docker、再往外挂一层 CDN 后，表面上看构建顺利、页面能打开，但真正运营起来，往往会遇到一串离奇的问题</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718977577344335872</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Docker</category>
-      <category>CDN</category>
-      <category>Next.js</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1a03f619233847199c056753b7585eb3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6LS-5YWs5a2Q:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890702&amp;x-signature=6w9QFwm4UuXsQCp5uMxok7%2Bdw%2Bo%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 10:19:33 +0000</pubDate>
-      <dc:creator>贾公子</dc:creator>
-    </item>
-    <item>
-      <title>在 Windows 上用 Docker 跑 Gitea：一个局域网 Git 服务的完整落地记录</title>
-      <link>https://juejin.cn/post/7718973683704823848</link>
-      <description>这篇把前面整段对话里的东西串起来：为什么建局域网仓库、为什么选 Docker + Gitea、163 邮箱的 SMTP 怎么配、本地已有仓库怎么推上去，以及跑起来之后真正需要操心的事。安装步骤和排错都</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718973683704823848</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>开源</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 09:23:58 +0000</pubDate>
-      <dc:creator>架构彭鱼宴</dc:creator>
-    </item>
-    <item>
-      <title>LangChain 中间件从零上手：用 `createMiddleware` 给 Agent 装上插件系统</title>
-      <link>https://juejin.cn/post/7718989191179059200</link>
-      <description>一、中间件到底插在哪 先抛开代码，看一次 Agent 运行的生命周期： 中间件可以挂在任意一个位置。更重要的是，它不只是「路过时打印一行日志」，它还可以： 带状态：通过 stateSchema 给 A</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718989191179059200</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>JavaScript</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 10:34:33 +0000</pubDate>
-      <dc:creator>mONESY</dc:creator>
-    </item>
-    <item>
-      <title>给 LLM 流水线做回归测试：把 mock 打在唯一出口上</title>
-      <link>https://juejin.cn/post/7718946824962998335</link>
-      <description>去年接手的项目里有一条内容生产流水线：组装 prompt、调模型、解析结果、按意图路由、落库。代码量不大，但很脆——改一句 prompt 里的判断规则，或者调整一次输出结构，跑起来"看起来正常"，因为</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718946824962998335</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 09:01:48 +0000</pubDate>
-      <dc:creator>去码头搞点薯条123</dc:creator>
-    </item>
-    <item>
-      <title>OpenViking 内容理解大模型再升级，登顶 OmniDocBench 和 PureDocBench 两大榜单</title>
-      <link>https://juejin.cn/post/7718982527567233043</link>
-      <description>OpenViking 内容理解大模型再升级，提升复杂公式识别与表格结构还原能力，在 OmniDocBench 与 PureDocBench 上分别取得 98.58 和 80.45 分。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718982527567233043</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>开源</category>
-      <category>AIGC</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 11:29:15 +0000</pubDate>
-      <dc:creator>字节跳动开源</dc:creator>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 01:03:23 +0000</lastBuildDate>
     <item>
       <title>【轻量化复刻大模型 / π0.5】（10）交互式演示</title>
       <link>https://juejin.cn/post/7719030909081042970</link>
@@ -1154,20 +21,6 @@
       <category>juejin</category>
       <pubDate>Mon, 14 Dec 2026 12:08:41 +0000</pubDate>
       <dc:creator>罗西的思考</dc:creator>
-    </item>
-    <item>
-      <title>AI公司依托Akamai边缘优势，平台处理能力提升25%-30%</title>
-      <link>https://juejin.cn/post/7718989191178436608</link>
-      <description>spiderSilk作为中东领先AI网络安全企业，依托Akamai的托管Kubernetes与全球边缘网络，构建弹性、低延迟的分布式算力底座，实现威胁感知、暴露面扫描与风险推演的高效协同。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718989191178436608</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>云计算</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/811d228ad78b477cbe8d820fe4f4c0fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQUtBTUFJ:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890702&amp;x-signature=yiq7WtWPYRQ7926VwgHjQAmOCT4%3D" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 08:32:39 +0000</pubDate>
-      <dc:creator>AKAMAI</dc:creator>
     </item>
     <item>
       <title>Flutter—— Stream、StreamBuilder、StreamController</title>
@@ -1231,14 +84,14 @@
       <category>Android Jetpack</category>
       <category>Kotlin</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f2656f90bf634e5386a9d52b31c47c9b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iA5pyJ54y_6K-J:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890702&amp;x-signature=5%2FrFlZNKDrp2%2Fq1w9UQu00VI9Pk%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f2656f90bf634e5386a9d52b31c47c9b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iA5pyJ54y_6K-J:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=lX2jr2g2MM3txfFWU2B0kQoqvc4%3D" length="0" type="image/jpeg"/>
       <pubDate>Mon, 14 Dec 2026 13:42:40 +0000</pubDate>
       <dc:creator>稀有猿诉</dc:creator>
     </item>
     <item>
       <title>Redis 缓存穿透、击穿、雪崩：Spring Boot + MyBatis-Plus 生产级实战</title>
       <link>https://juejin.cn/post/7718999476400750592</link>
-      <description>商品详情页 QPS 一上来，最危险的往往不是 Redis 慢，而是缓存失效后，请求一起涌向 MySQL。本文用一套可落地的 Spring Boot + MyBatis-Plus 代码，把穿透、击穿、雪</description>
+      <description>商品详情页 QPS 一上来，最危险的往往不是 Redis 慢，而是缓存失效后，请求一起涌向 MySQL。本文用一套可落地的 Spring Boot + MyBatis-Plus 代码，把穿透、击穿、雪崩和缓存一致性一次讲透，适合准备面试或正在做高并发缓存改造的开发者。 一、先把三个问题分清，别急着上方案 我之前排查过一次商品详情页故障：Redis 命中率突然跳水，DB 连接池几秒打满。大家第一反应是“Redis 扛不住了”，最后才发现，是批量预热的 key 用了同一个 TTL，到点集体下班。 穿透、击穿、雪崩都会导致回源，但病因完全不同： 一句话记忆： 穿透是查“无”，击穿是防“热”，雪崩是防“齐”。 完整读链路可以设计成下面这样： 这里有个很重要的认知： 缓存的职责是加速，不是无条件兜底。任何一条读路径，都要先想清楚“Redis 此刻返回 null 或超时，会发生什么”。 二、先搭好读写骨架，后面少踩一半坑 1. Key、序列化和代码分层先统一 建议统一使用 业务:实体:id ，例如 product:detail:1001 。后面做监控、扫描、按业务清理都会方便很多。 MyBatis-Plus 只负责数据库访问，缓存逻辑放在 Service 或独立缓存组件里， 不要塞进 Mapper，也不建议直接把 MyBatis 的二级缓存语义和 Redis 分布式缓存混用 。 别再用默认 JDK 序列化：不可读、跨语言不友好，排查问题时看着也难受。对象里如果有 LocalDateTime ，Jackson 记得注册 JavaTimeModule 。 2. 缓存 VO，不要图省事缓存 Entity 和 Page 三、缓存穿透：布隆过滤器和空值缓存，不是二选一 有人拿 id=-1 、 id=99999999 或随机 ID 狂刷，Redis 没有，MySQL 也没有。如果每次都回源，缓存基本形同虚设。 常见组合是三层： 参数校验 ： id == null 、 id &lt;= 0 、格式或长度不合法，直接拒绝； 布隆过滤器 ：在 Redis 之前挡掉绝大部分不存在的 ID； 空值缓存 ：少量漏网请求查到空结果后，写入短 TTL 哨兵。 只用空值缓存，攻击者不断换 ID，Redis 会塞进大量垃圾 key；只用布隆过滤器，又有误判和数据维护问题。两个一起用，才是完整闭环。 1. Redisson 布隆过滤器：预热时千万别一次捞全表 启动时用 MyBatis-Plus 做 主键游标分页 ，每批只取 ID： 技术亮点：主键游标分页比 selectList() 全量加载和 LIMIT offset,size 深分页都更适合大表预热。 每批 5000 条，只查 ID，避免千万级数据一次进内存把堆打爆。 技术亮点：主键游标分页比 selectList() 全量加载和 LIMIT offset,size 深分页都更适合大表预热。 每批 5000 条，只查 ID，避免千万级数据一次进内存把堆打爆。 布隆过滤器的特点是： 说“不存在”，一定不存在；说“存在”，只是可能存在。 它只能做前置拦截，不能代替 DB 判断。 容量和误判率可以这样估算： 其中 n 是预期元素数， m 是位数组长度， k 是哈希函数个数， p 是误判率。实际项目不必手算所有参数，Redisson 会根据 tryInit(n, p) 处理，但你要明白：**误判率从 1% 硬压到 0.1% 甚至 0.01%，代价是更多内存。**缓存场景通常没必要盲目追求极低误判率，误判一次最多就是多走一次 Redis/DB 兜底。 Redisson 的过滤器数据存在 Redis 中，多实例天然共享。重启时要区分两种情况：Redis 数据仍在就直接复用；如果 Redis 数据也丢了，则通过启动预热或离线任务重建。 2. 空值一定要用“可读哨兵”，不要直接写 Java null DB 查不到时，写入短 TTL 空值： 这里不要用 StrUtil.isNotBlank(json) 把空串和未命中混在一起。用 "" 做空串哨兵也可以，但 __NULL__ 语义更清楚。 Redis 中的 null 表示 key 未命中；空值缓存必须真实存在一个可识别的 value。 空值 TTL 通常设 30～60 秒；如果业务对新增可见时间没那么敏感，也可以放宽到 1～5 分钟。核心不是背数字，而是控制两件事： 随机 ID 不会长期占用内存； 数据后来真的写入时，不会被旧空值挡太久。 新增或恢复商品时，要在事务提交后同时做： 否则可能出现“DB 已经有商品，布隆却把它拦掉”，或者空值哨兵继续让用户看到不存在。 3. 商品下架后，布隆过滤器怎么办 原生布隆过滤器不支持删除，常见选择如下： 如果基于 Redis 原生命令自建过滤器，可以用 BF.RESERVE 创建，再考虑原子切换；使用 Redisson 时，更稳妥的是 bf:product:v2 重建完成后切换版本指针。 踩坑提醒：布隆过滤器“无漏判”有个前提——该加入的数据都加入了。 新增数据漏写、预热漏批，都会造成新商品被误拦，这不是算法误判，而是数据同步出了问题。 踩坑提醒：布隆过滤器“无漏判”有个前提——该加入的数据都加入了。 新增数据漏写、预热漏批，都会造成新商品被误拦，这不是算法误判，而是数据同步出了问题。 四、缓存击穿：互斥锁和逻辑过期，选错场景都难受 热点商品 product:10086 过期的那一瞬间，如果一万个请求同时回源，DB 可能不是慢，而是直接没了。 两套主流方案没有绝对高下： 1. 普通热点：Redisson 互斥锁 + 双重检查 下面这版把几个容易翻车的点都带上了：有限重试、key 级锁、Double Check、看门狗和降级。 技术亮点：拿到锁后必须再查一次缓存。 没有这次 Double Check，前面排队的线程拿到锁后仍会重复查库，锁只解决了“同时查”，没解决“连续重复查”。 技术亮点：拿到锁后必须再查一次缓存。 没有这次...</description>
       <guid isPermaLink="true">https://juejin.cn/post/7718999476400750592</guid>
       <category>chinese</category>
       <category>tech</category>
@@ -1248,18 +101,6 @@
       <category>juejin</category>
       <pubDate>Mon, 14 Dec 2026 13:44:04 +0000</pubDate>
       <dc:creator>Rain的Java大神之路</dc:creator>
-    </item>
-    <item>
-      <title>2026下半系统分析师总结</title>
-      <link>https://juejin.cn/post/7718998076199534627</link>
-      <description>2026 下半年系统分析师（软考高级）成绩复盘，唯独综合知识挂科。反思刷题式备考已到上限、AI 与架构类题目的比例变化，并给出下一轮构建知识图谱的改进思路。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7718998076199534627</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>程序员</category>
-      <category>juejin</category>
-      <pubDate>Mon, 14 Dec 2026 13:45:42 +0000</pubDate>
-      <dc:creator>无声2017</dc:creator>
     </item>
     <item>
       <title>LangBot 4.12 实测：给自建后端接上 DeepSeek，比想象中多三个坑</title>
@@ -1308,7 +149,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/142e55eabca14f0893183f3a40c1a080~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890702&amp;x-signature=CkuW0B0pyQDmpqHRdMoCIqHCU6c%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/142e55eabca14f0893183f3a40c1a080~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=3M6zj6vBb%2FnvNoa2nIVODgmRGaM%3D" length="0" type="image/jpeg"/>
       <pubDate>Mon, 14 Dec 2026 14:47:25 +0000</pubDate>
       <dc:creator>甲维斯</dc:creator>
     </item>
@@ -1323,7 +164,7 @@
       <category>前端</category>
       <category>GitHub</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/50d7448ca9654b678bbfd9676ced5bff~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5YiY5Y-R6LSi:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890702&amp;x-signature=Rn46J7zYovYBr2JVR1bIrEzZFfc%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/50d7448ca9654b678bbfd9676ced5bff~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5YiY5Y-R6LSi:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=08%2BBa3O7W5Ss2zo%2FH9ZbHhuoHiQ%3D" length="0" type="image/jpeg"/>
       <pubDate>Mon, 14 Dec 2026 15:23:48 +0000</pubDate>
       <dc:creator>刘发财</dc:creator>
     </item>
@@ -1338,9 +179,1193 @@
       <category>AIGC</category>
       <category>OpenAI</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2af8e9915c68421c99932e7d39fc5abb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg546L6Iul6aOO:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797890702&amp;x-signature=zNCh0v9DvCUVVsFDpDCdYl%2BAAys%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2af8e9915c68421c99932e7d39fc5abb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg546L6Iul6aOO:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=wwmqnVocfSGB48%2BcCYT93SCsprU%3D" length="0" type="image/jpeg"/>
       <pubDate>Mon, 14 Dec 2026 15:53:55 +0000</pubDate>
       <dc:creator>王若风</dc:creator>
+    </item>
+    <item>
+      <title>“护城河”崩塌之后：逆向狂欢与商业隐忧 -- 肘子的 Swift 周报 #166</title>
+      <link>https://juejin.cn/post/7719049794890956826</link>
+      <description>AI 正冲垮逆向工程的「护城河」与净室边界。本期分享 AI Agent 开发体会，精选 Swift Export、SwiftUI 性能与原理、AlarmKit 实测及 macOS 虚拟化工具。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719049794890956826</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>iOS</category>
+      <category>Swift</category>
+      <category>SwiftUI</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8e525840c97b4184ac2354bf2fbca2d2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Lic5Z2h6IKY5a2Q:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=8l7%2BJeAck%2BfpE5IZy0upg2R7tq0%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 23:45:27 +0000</pubDate>
+      <dc:creator>东坡肘子</dc:creator>
+    </item>
+    <item>
+      <title>🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图</title>
+      <link>https://juejin.cn/post/7719046676643692587</link>
+      <description>在企业 Agent 开发中，有一类需求看起来很简单，却很容易在上线后暴露风险：业务要求严格按照指定顺序执行，系统却把下一步做什么交给了 LLM。LLM 适合处理自然语言理解、意图识别和复杂推理。Sta</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719046676643692587</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>Agent</category>
+      <category>LangChain</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6fcc9eb8a1274660b574e62edfcfa4b2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU2FpbGluZw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=IIn%2F5765deyNrWLnwm7uRyUZ7wM%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 00:03:37 +0000</pubDate>
+      <dc:creator>Sailing</dc:creator>
+    </item>
+    <item>
+      <title>用 GPT-6.3 Astra 做实时 3D，重现《江城子·密州出猎》</title>
+      <link>https://juejin.cn/post/7719049794891071514</link>
+      <description>因为之前使用gpt astra 6.2 做了一版江城子·密州出猎，用户看到觉得很土，所以给他换了另外一个风格的3D场景，效果用户很满意。趁着6.3出来了，赶紧捡起这个旧的项目重新试一下。做完后直接一个</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719049794891071514</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>数据可视化</category>
+      <category>OpenAI</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b15776a95b874312802ad2db699ecfee~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5p-z5p2J:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=FKbzvveH%2Fo4g3ffIMlAMtPa1ptY%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 00:38:13 +0000</pubDate>
+      <dc:creator>柳杉</dc:creator>
+    </item>
+    <item>
+      <title>从分享链接到本地视频：link-downloader 如何解析上千个网站？</title>
+      <link>https://juejin.cn/post/7719030909082009626</link>
+      <description>朋友发来一条抖音短链接。把它粘进浏览器，你看到的是带标题、评论和播放器的网页。把同一条链接粘进 link-downloader，几秒后，你却能选择清晰度，把视频保存为本地文件。短链接里连 .mp4 都</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719030909082009626</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Android</category>
+      <category>iOS</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 00:42:15 +0000</pubDate>
+      <dc:creator>墨狂之逸才</dc:creator>
+    </item>
+    <item>
+      <title>从一条分享链接到可下载的直链：拆解开源项目 link-downloader 的解析原理</title>
+      <link>https://juejin.cn/post/7719030909082058778</link>
+      <description>从一条分享链接到可下载的直链：拆解开源项目 link-downloader 的解析原理 刷到"粘贴链接就能下视频"的工具时，做客户端的人多半会好奇：网站明明没给下载按钮，软件是怎么把视频"变"出来的？</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719030909082058778</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>Android</category>
+      <category>iOS</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 00:47:46 +0000</pubDate>
+      <dc:creator>墨狂之逸才</dc:creator>
+    </item>
+    <item>
+      <title>开源项目|给 DeepSeek Harness 加一个创作工作台和一个精选插件面板</title>
+      <link>https://juejin.cn/post/7719064515811295283</link>
+      <description>现在各种创作者 AI 工具太多，加入了各种短剧之类，没有一款简洁的，冲 MiniMax 等各个平台冲多少用多少的创作者工具，于是我做了一款 DeepSeek Harness 插件和一个精选市场。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719064515811295283</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 00:59:10 +0000</pubDate>
+      <dc:creator>周末程序猿</dc:creator>
+    </item>
+    <item>
+      <title>为什么 String 能 Clone 却不能 Copy？别急，先搞懂这 7 个 Rust trait</title>
+      <link>https://juejin.cn/post/7719002816510279734</link>
+      <description>想复制一个 String，同时保留原值？如果直接赋值，会移动它，此时可以用 .clone()。 你有没有想过，为什么这里要调用 .clone()，有些类型却直接赋值就能复制？</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719002816510279734</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Rust</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e5717ef212eb44a8a65a3762c0b9baec~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgUm9ja0J5dGU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987796&amp;x-signature=X3%2FFCPut3H9D8Xiu01Sn4ticxCM%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 01:02:54 +0000</pubDate>
+      <dc:creator>RockByte</dc:creator>
+    </item>
+    <item>
+      <title>5 个让你的下一个 iOS 项目开发更简单的 SwiftUI 特性</title>
+      <link>https://juejin.cn/post/7718998076200321059</link>
+      <description>1. UnitCurve 当你使用 .easeInOut 时，SwiftUI 会让物体在开始时缓慢移动，中间加速，最后再减速。但你无法看到这条曲线，也无法查询它的具体数值。 UnitCurve 在 i</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7718998076200321059</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 01:07:28 +0000</pubDate>
+      <dc:creator>JarvanMo</dc:creator>
+    </item>
+    <item>
+      <title>面试被问「Java 常用数据结构」，别再背定义了：10 种结构一次讲透原理、源码与选型</title>
+      <link>https://juejin.cn/post/7719077815521493028</link>
+      <description>上周一个读者找我复盘面试：面试官随口一句"聊聊你常用的数据结构"，他从数组背到红黑树，复杂度倒背如流，结果面试官全程面无表情，最后只问了一句——"那为什么 MySQL 用 B+ 树、Redis 用跳表</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719077815521493028</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>面试</category>
+      <category>Java</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c3bb3170594040469097f50fe6fa0692~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgUmFpbueahEphdmHlpKfnpZ7kuYvot68=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=148BS4g0lFhFV6l5X22OCzE97ks%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 01:21:43 +0000</pubDate>
+      <dc:creator>Rain的Java大神之路</dc:creator>
+    </item>
+    <item>
+      <title>Flutter Release 也有机会抓取 Dart Heap 引用链了</title>
+      <link>https://juejin.cn/post/7719048320681918474</link>
+      <description>Dart 最近提出的几个 VM API 想法还是可以的，比如 #65170 就很有意思，它准备提供一个 Dart_VisitLiveObjectGraph，让 Embedder 有机会在生产环境遍历</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719048320681918474</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>Flutter</category>
+      <category>Android</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0ef0163a74d0418893f1a886622c5a63~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5oGL54yrZGXlsI_pg60=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=otaQ3%2FowyECgo21PYTcFq5Idq3k%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 01:28:01 +0000</pubDate>
+      <dc:creator>恋猫de小郭</dc:creator>
+    </item>
+    <item>
+      <title>一套配置多引擎通吃！SeaTunnel 3.1.0 上手实战</title>
+      <link>https://juejin.cn/post/7719064515811672115</link>
+      <description>之前分享了几款数据库同步工具，有准实时的，有定时的基本都属于个人维护的项目。本节介绍一款包罗万象有数据集成平台，更是由Apache基金会出品：SeaTunnel</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719064515811672115</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Java</category>
+      <category>程序员</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 01:30:19 +0000</pubDate>
+      <dc:creator>SimonKing</dc:creator>
+    </item>
+    <item>
+      <title>AI 帮你做测试！Midscene Test 新手教程：从装环境到跑通第一条用例</title>
+      <link>https://juejin.cn/post/7719066628310482995</link>
+      <description>做过 UI 自动化的同学，大概率都有过这样的崩溃时刻： 其实UI 自动化这活可以换个玩法。 字节开源的 Midscene 最近推出了一套新的测试框架 Midscene Test。。。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719066628310482995</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>开源</category>
+      <category>测试</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 01:50:43 +0000</pubDate>
+      <dc:creator>狂师</dc:creator>
+    </item>
+    <item>
+      <title>@ohos/pulltorefresh 源码解读：手势、阻尼与七态状态机——下拉刷新是怎么炼成的</title>
+      <link>https://juejin.cn/post/7719066628310548531</link>
+      <description>@ohos/pulltorefresh 源码解读：手势、阻尼与七态状态机——下拉刷新是怎么炼成的 先看下拉刷新表面简单，其实不简单 "下拉刷新"这四个字听起来就是"拉一下，刷新一下"。但真正实现起来，你要回答一连串问题： 怎么知道用户在"下拉"而不是"上拉"？ 拉多少距离才算"该刷新了"？ 拉的过程里，列表要不要跟着动？动画怎么配合？ 松手后，什么时候触发刷新？刷新完怎么收起来？ 刷新中用户又滑走了怎么办？组件销毁了回调还执行吗？ @ohos/pulltorefresh 用一套"手势识别 + 阻尼位移 + 七态状态机 + Promise 刷新"的组合来回答这些问题。 本文内容 ：拆解这套组合—— onActionUpdate 怎么处理手势位移并判断下拉/上拉、 getTranslateYOfRefresh 怎么做五档阻尼计算（越拉越难拉）、七态状态机怎么驱动 UI 与动画、 onActionEnd 怎么按 0.75 阈值启动刷新、 onRefresh / onLoadMore 返回的 Promise 怎么控制收起时机、以及 isDestroyed 怎么防止组件销毁后回调仍执行。读完你会确切知道：下拉刷新不是"拉一下"，而是一套精密的手势与状态配合。 📦 仓库地址 ｜ 本文基于 v2.1.4-rc.0 源码根目录： library/src/main/ets/components/PullToRefresh/ ，下文路径均相对于此。 📦 仓库地址 ｜ 本文基于 v2.1.4-rc.0 源码根目录： library/src/main/ets/components/PullToRefresh/ ，下文路径均相对于此。 一、先建立图景：拉杆弹簧 把下拉刷新想象成 拉杆弹簧 ： 下拉动作 是"拉杆"——你往下拉，弹簧被压缩。 阻尼 是"弹簧的劲度系数"——越往下拉，弹簧越难压（越拉越费劲）。 状态机 是"弹簧的不同压缩状态"——自由态 → 下拉 1 段 → 下拉 2 段 → 刷新中 → 刷新完成 → 上拉 1 段 → 上拉 2 段 → 加载中。 动画 是"回弹"——松手后弹簧回弹，触发刷新，刷新完再回弹到自由态。 核心结论先说清楚：下拉刷新不是"拉一下触发"，而是"拉杆（手势）→ 阻尼（位移计算）→ 弹簧压缩状态（状态机）→ 回弹触发（Promise 刷新）"的连续过程。 二、手势识别：onActionUpdate 的位移处理 onActionUpdate 是手势更新的核心。它在 PullToRefresh.ets 的 onActionUpdate(event) 里： 📄 PullToRefresh.ets 它做三件事 ： ① 刷新/加载中的 dismiss 处理 ： IS_REFRESHING 或 IS_REFRESHED 时，如果用户 上滑 （ distanceY &lt; 0 ）， isRefreshDismissing = true 并 closeRefresh() —— 刷新中用户上滑就取消刷新 。 IS_LOADING 时，如果用户 下滑 （ distanceY &gt; 0 ）， isLoadDismissing = true 并 closeLoad() —— 加载中用户下滑就取消加载 。 ② 自由态或下拉/上拉状态中的手势处理 ： isTop 判断：兼容 yOffset 浮点数接近 0 的情况（ yOffset &gt; -0.0001 &amp;&amp; yOffset &lt; 0.001 也算在顶部）。 为什么要兼容？因为列表滑到顶时 yOffset 可能是 0.000000123 这样的浮点数，直接 == 0 判断会漏掉 。 下拉条件： IS_FREE &amp;&amp; isTop &amp;&amp; isPullAction （自由态 + 在顶部 + 下拉）或已处于 IS_PULL_DOWN_1/2 。 上拉条件： IS_FREE &amp;&amp; listOffsetOld == listOffsetNew &amp;&amp; listOffsetOld != 0 &amp;&amp; touchYNew &lt; touchYOld &amp;&amp; scroller.isAtEnd() 或已处于 IS_PULL_UP_1/2 。 ③ 位移计算与状态更新 ： 下拉： trYTop = getTranslateYOfRefresh(trY) （带阻尼），按 refreshHeight 分 IS_PULL_DOWN_1 （&lt;refreshHeight）和 IS_PULL_DOWN_2 （&gt;=refreshHeight）。 上拉： trYBottom = getTranslateYOfLoadMore(trY) （带阻尼），按 loadImgHeight 分 IS_PULL_UP_1 和 IS_PULL_UP_2 。 if(trY &lt; 0) { this.scroller.scrollTo({xOffset: 0, yOffset: 0}) } 是 防止下拉回滑时列表跟着滑动 ——下拉过程中如果用户回滑（向上），先把列表滚回顶部，避免列表跟着手势乱跑。 isRefreshDismissing 和 isLoadDismissing 是防重复关闭的标记 ：避免用户反复滑动导致 close 被调多次。 三、阻尼计算：getTranslateYOfRefresh 的五档灵敏度 getTranslateYOfRefresh 负责 计算下拉位移（带阻尼） 。它在 PullToRefresh.ets ： 📄 PullToRefresh.ets 这就是"越拉越难拉"的阻尼感实现 ： sensitivity 默认 0.7 ，所以： 前 20% 位移：实际位移 = 手势位移 × 1.0 × 0.7 = 手势位移 × 0.7 20%~40%：× 0.8 × 0.7 = × 0.56 40%~60%：× 0.6 × 0.7 = × 0.42 60%~80%：× 0.4 × 0.7 = × 0.28 80% 以上：× 0.2 × 0.7...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719066628310548531</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>HarmonyOS</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 02:00:24 +0000</pubDate>
+      <dc:creator>OH_TPC</dc:creator>
+    </item>
+    <item>
+      <title>堆了 300 万条消息那天，我把 MQ 选型表重画了一遍</title>
+      <link>https://juejin.cn/post/7719064515811999795</link>
+      <description>那张选型表我还留着，三列吞吐参数被划得乱七八糟。 三百多万条堆在队列里那天，第一反应是「换一个更快的」。组里有人翻出三家 MQ 的 benchmark，一张表按 TPS 从高到低排，讨论得挺热烈。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719064515811999795</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Java</category>
+      <category>RabbitMQ</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/459218c0c93844268a243be782d0d4e1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Y235q-b55qE5oqA5pyv56yU6K6w:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=HFVsj8zl1HPJNlPlD%2BjkcJaOZkI%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 02:01:53 +0000</pubDate>
+      <dc:creator>卷毛的技术笔记</dc:creator>
+    </item>
+    <item>
+      <title>为什么我们删掉了 Agent 80% 的工具</title>
+      <link>https://juejin.cn/post/7719012921184157736</link>
+      <description>删掉绝大多数工具之后，我们的 Agent 反而变强了。 我们曾花了几个月时间，打造了一款相当复杂的内部 Text-to-SQL Agent——d0。当时我们为它配备了一大堆专用工具、厚重的提示词工程（</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719012921184157736</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 02:04:58 +0000</pubDate>
+      <dc:creator>oil欧哟</dc:creator>
+    </item>
+    <item>
+      <title>一条决策要能自证，我给 AI 加了三个锁</title>
+      <link>https://juejin.cn/post/7719044885031452691</link>
+      <description>上周有人问我一个问题：你怎么证明这条决策是当时做的，不是后来补的？ 这个问题比策略本身更要命。策略亏钱可以改，账本说不清就没法改——你连"当时到底知道什么"都答不上来，所有复盘都是猜。 所以我给每条决</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719044885031452691</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 02:22:34 +0000</pubDate>
+      <dc:creator>lyshlc</dc:creator>
+    </item>
+    <item>
+      <title>Codex（6.3 Astra）最新焚诀，快快快快快快。</title>
+      <link>https://juejin.cn/post/7719077815522181156</link>
+      <description>Codex+GPT‑6.3 Astra：开启持久模式、精简 AGENTS.md，用结果导向提示词、可验证目标，支持纠偏、音视频、3D 与多子代理；按需选推理档位，存在长任务短板。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719077815522181156</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>GPT</category>
+      <category>OpenAI</category>
+      <category>Agent</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/abb1a3a913a94c7b9be7b6b3cb957e86~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rKJ6buY546L5LqM:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=fM%2FX8wD6P385LmrMZ4OtBTZnJtU%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 02:32:57 +0000</pubDate>
+      <dc:creator>沉默王二</dc:creator>
+    </item>
+    <item>
+      <title>Java I/O 流与 Servlet 响应流完全入门指南</title>
+      <link>https://juejin.cn/post/7718998076199141411</link>
+      <description>一、什么是「流（Stream）」？一张表看懂整个家族 把 流（Stream） 想象成 一根水管，数据是水管里的 水： 往程序里 读数据 = 输入流（InputStream / Reader） 从程序往</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7718998076199141411</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <pubDate>Mon, 14 Dec 2026 11:44:36 +0000</pubDate>
+      <dc:creator>偶尔也得学一下</dc:creator>
+    </item>
+    <item>
+      <title>收敛业务通信代码：统一事件与消息发布 SDK 的设计实践</title>
+      <link>https://juejin.cn/post/7718987446290497574</link>
+      <description>前言 满屏飞的ApplicationEventPublisher 在Spring 里面 事件监听是非常常见的一种写法，比如当我们想要拉起来消息通知，但是消息通知属于被所有模块所关注的类，这个时候，我们</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7718987446290497574</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/30ef93998f3f4e0f9afcf273e0645ada~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6ZW_5a6J5LiN6KeB:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=uFuQw6FYjmQDqrVSmgIOIGWC%2FRI%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 11:54:47 +0000</pubDate>
+      <dc:creator>长安不见</dc:creator>
+    </item>
+    <item>
+      <title>目标价砍36%：Python拆英伟达收入账</title>
+      <link>https://juejin.cn/post/7719110819489693759</link>
+      <description>一、问题：一次收入确认方式的改变，怎么就砍掉36%估值 12 月 14 日美银把英伟达目标价从 280 美元砍到 180 美元（-36%），StoneX 从 270 砍到 200（-26%）。表面看是</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719110819489693759</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Java</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 03:12:15 +0000</pubDate>
+      <dc:creator>leo在掘金</dc:creator>
+    </item>
+    <item>
+      <title>Netty 之 EventLoopGroup</title>
+      <link>https://juejin.cn/post/7718982527567495187</link>
+      <description>Netty 通过“单线程 + 事件驱动 + 无锁队列”的组合，既保证了高并发下的线程安全，又通过懒加载机制避免了资源浪费，是 Reactor 模型在 Java 领域的极致实践</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7718982527567495187</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Netty</category>
+      <category>juejin</category>
+      <pubDate>Mon, 14 Dec 2026 12:43:10 +0000</pubDate>
+      <dc:creator>斑鸠喳喳</dc:creator>
+    </item>
+    <item>
+      <title>从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流</title>
+      <link>https://juejin.cn/post/7719110819489841215</link>
+      <description>一个新模型刷屏，最慌的往往不是竞品，而是接入方：HTTP 超时、Tomcat 线程打满、JSON 解析失败，第二天账单还翻倍。这篇从“惨绝人寰”的梗讲起，拆清原生音视频、Code as Action、</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719110819489841215</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Java</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ce0e6196722941d69fd6cb2b5c2439b8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgUmFpbueahEphdmHlpKfnpZ7kuYvot68=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=1ex558v59arE8Nq5a4fCq%2F5Gh%2FM%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 03:25:40 +0000</pubDate>
+      <dc:creator>Rain的Java大神之路</dc:creator>
+    </item>
+    <item>
+      <title>解决SpringCloudGateway集成knife4j文档</title>
+      <link>https://juejin.cn/post/7719038179030581274</link>
+      <description>前言 无力吐槽，不知道是knife4j的问题还是swagger的问题，这个微服务网关集成路径问题折磨了我两个小时，官方文档的配置也跑不起来，作者联系不上，交流群加不进去,网上的资源也很少，大多数不清不</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719038179030581274</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Spring Cloud</category>
+      <category>juejin</category>
+      <pubDate>Mon, 14 Dec 2026 15:46:47 +0000</pubDate>
+      <dc:creator>程序员Zero</dc:creator>
+    </item>
+    <item>
+      <title>Java 线程池队列从 20 调到 1000，为什么前 60 秒平均吞吐量下降约 25%？</title>
+      <link>https://juejin.cn/post/7719096262658785320</link>
+      <description>1. 同样提交 3600 个任务，为什么第 60 秒相差 900 个？ 给线程池多留一些排队空间，能让它在同样的时间里完成更多任务吗？我把队列容量从 20 调到 1000，结果却恰好相反。 我用 JDK 17 在本地跑了两组实验。每秒提交约 60 个任务，持续 60 秒，每个任务用 Thread.sleep(100) 模拟阻塞等待。两组都配置了 4 个核心线程，最多允许 8 个工作线程，只改了队列容量。 到第 60 秒，两组都提交了 3600 个任务，一个也没拒绝。可 A 组已经完成了 3595 个，B 组只完成了 2695 个。 只改了队列容量，怎么就差了 900 个任务？ 我把两份日志从头对齐，最先拉开差距的是工作线程数。A 组第 2 秒就有 7 个线程，B 组前 49 秒却一直只有 4 个。两组的上限明明都是 8，为什么 B 组迟迟用不上第 5 个线程？ 2. 线程池什么时候才会增加工作线程？ 在这个例子里， maximumPoolSize 决定了线程数的上限。什么时候用上第 5 个线程，还要看新任务能否入队。 按 JDK 17 的线程池文档 和 OpenJDK 17 的 execute 实现 ，假设线程池正常运行、线程创建成功，使用本次实验的有界队列，提交过程可以简化为三步。 当前工作线程数少于 corePoolSize 时，创建工作线程执行新任务。这里看的是池中已有的线程数，即使有空闲线程也适用。 达到核心线程数后，先尝试用 offer 入队。成功后，由工作线程从队列中取任务。 如果队列已满，无法入队，就尝试新建一个工作线程执行这次提交的任务。线程数已经到达上限时，实验使用的 AbortPolicy 会抛出 RejectedExecutionException 。 先用 A 组的配置做一次手动推演。假设线程池起初为空，连续提交一批任务，期间没有任务执行完毕。 第 24 个任务成功占了最后一个位置。如果在第 25 个任务到来前，有工作线程从队列里取走一个任务，第 25 个就能入队，线程池仍然只有 4 个工作线程。 关键在于 新任务到来时，队列还有没有空位 。换成容量 1000，第 25 个任务到来时，队列里才排了 20 个任务。它可以直接入队，线程池也就用不上第 5 个线程。 实际运行时，工作线程还在不断从队列取任务。如果新任务到达得比取走得快，多出的 980 个位置会让扩容推迟多久？ 3. 怎样设计实验，才能看出队列容量的影响？ 3.1 为什么选每秒 60 个任务？ 我最初打算每秒提交 20 个任务。动手之前算了一下，每个任务占用线程约 100 ms，忽略调度和其他开销，一个线程每秒就能处理约 10 个任务。 每秒均匀提交 20 个任务，光靠核心线程就能处理完。换成每秒 100 个，扩容到上限也赶不上。我最终选了两者之间的 60 个/秒 ，让 4 个线程忙不过来，又给扩容后的线程池留出消化积压的机会。 3.2 同样是每秒 60 个，怎么提交？ 把 60 个任务一次交给线程池，按第 2 节的推演，A 组可能从第 29 个就开始拒绝。为了观察队列逐渐填满的过程，我把提交时间尽量均匀地铺开，计划每隔约 16.67 ms 提交一个任务。 两组都用 ArrayBlockingQueue 和 AbortPolicy 。我用独立的定时器约每秒采样一次，记录工作线程数、队列长度和累计完成数。提交和采样都可能受调度影响，具体的运行命令和日志字段放在附录。 先算一个预期。4 个线程都忙起来后，每秒约有 60 个任务到达、40 个任务完成，队列每秒净增约 20 个。照这个速度，A 组大约 1 秒 填满队列，B 组需要 50 秒 。两组首次观察到扩容的时间，会相差约 49 秒吗？ 4. 从两组日志还原扩容和积压过程 下面的三张图来自原版程序，A、B 两组各完整运行一次。监控在提交循环之前启动，图中的点按实际采样时间绘制。下文的“第几秒”指该秒附近的采样点。 4.1 两组首次观察到扩容，确实相差约 49 秒 A 组第一次采样已有 5 个线程，第二次达到 7 个。B 组第 49 次采样仍是 4 个，第 50 次已经有 7 个。两组历史最大线程数都是 7。日志能告诉我首次 看到 扩容的时间，无法精确定位第 5 个线程的创建时刻。 这和前面的估算吻合。扩容时间差了约 49 秒，这段时间里，B 组来不及处理的任务积了多少？先看两组线程数已经拉开、B 组还没扩容的第 15 秒。 4.2 第 15 秒，B 组少完成的 302 个任务去了哪里？ 两组都提交了 900 个任务。B 组少完成了 302 个，队列里多出 304 个，差的 2 个刚好对应 A 组多出的 2 个活跃线程。这里的计数恰好能对上。线程池提供的活跃数和完成数是近似值，各字段也在不同瞬间读取，不能要求每次采样都精确相等。 B 组第 15 秒排队 304 个，第 30 秒增至 609 个，接近每秒净增 20 个的估算。第 49 秒和第 50 秒的队列长度却都是 994，线程数从 4 增至 7。为什么一次都没看到 1000？ 一次采样间隔内，队列可以先填满，再因新任务入队失败触发扩容，随后又有工作线程取走任务。994 是采样观察到的最大值，瞬时峰值可能被漏掉。 4.3 为什么第 60 秒 B 组处理得更快，却还落后 900 个任务？ B 组扩容后也有了 7 个工作线程，开始追赶 A 组。到第 60 次采样，刚过去一个采样区间的吞吐量，B 组约为 69.31 个/秒，A 组约为 60.91 个/秒。要看 B 组追上了多少，得回到扩容前的第 49 秒。 第 49 秒，A 组完成了 2934 个任务，B 组完成了 1943 个，已经相差 991 个 。从第 49 次到第 60 次采样，A 组又完成了 661 个，B 组完成了 752 个。B 组在这段时间里追回了 91 个，到第 60 秒仍落后 900 个。...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719096262658785320</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Java</category>
+      <category>性能优化</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cd9e94a3273e442ca0c18b40d01fb0c8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgc3R1ZHlsbG0=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=es0bToyCSNI2L0VCbYtcO%2BLWIHc%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 04:04:49 +0000</pubDate>
+      <dc:creator>studyllm</dc:creator>
+    </item>
+    <item>
+      <title>AI 写新项目 89% 成功率，改老代码只剩 31%：问题不在代码，在你看不见的历史</title>
+      <link>https://juejin.cn/post/7718989191179370496</link>
+      <description>AI 在绿地项目里很能打，一碰老代码就翻车——因为它看不见"为什么这么写"。我做了个工具，从 git 历史和 TODO 注释里挖出隐性知识，生成 AI 可读的 CONTEXT.md。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7718989191179370496</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Git</category>
+      <category>juejin</category>
+      <pubDate>Mon, 14 Dec 2026 12:05:47 +0000</pubDate>
+      <dc:creator>拾码人</dc:creator>
+    </item>
+    <item>
+      <title>给 Agent 造一台安全虚拟桌面：Loop 与 loop-sandbox 协作全拆解</title>
+      <link>https://juejin.cn/post/7719001597484941331</link>
+      <description>拆解 Loop 与 loop-sandbox 的双通道协作协议，以及基于 Xvfb/Xfce4、双管线 VNC、首帧鉴权流桥接、互斥租约和 X11 指针校准的安全虚拟桌面实现。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719001597484941331</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0e18a6bb3f864d11b3f066ba0e4d04e1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5ZCJ57GzXzIwMjY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987788&amp;x-signature=FcI5ZyA%2BeczTYVg%2FcV3uvvjeJOE%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 12:20:42 +0000</pubDate>
+      <dc:creator>吉米_2026</dc:creator>
+    </item>
+    <item>
+      <title>DeepSeek V4.1-Flash-1214 基准成绩的框架、复测与子集口径</title>
+      <link>https://juejin.cn/post/7719090366804967450</link>
+      <description>DeepSeek 更新了 V4.1-Flash，版本号 1214。五项基准全涨，五项分数都涨了，做选型之前确认：框架加成、复测状态、子集口径。把每项的测法拆开，做一套复测的设计。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719090366804967450</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>测试</category>
+      <category>LLM</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 04:15:41 +0000</pubDate>
+      <dc:creator>星核0penstarry</dc:creator>
+    </item>
+    <item>
+      <title>一次普通追问怎么吃掉 24 万 Token？用 40 行 Python 算清 Agent 上下文账本与 Prompt Cache 击穿陷阱</title>
+      <link>https://juejin.cn/post/7719001714515804179</link>
+      <description>只发了一句 30 Token 的追问，为何后台账单却飙到 24 万 Token？用纯 Python 账本模型拆清无状态 API 的二次方重传、72.4% 工具输出膨胀与前缀缓存击穿陷阱，并给出 4 条</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719001714515804179</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7b50eaf97cdc4553b3b222256418b884~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgS3lsZeeIseedoeiniQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=T0tyZ4lN424y3bRrPIdj8M1aKdE%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 13:42:03 +0000</pubDate>
+      <dc:creator>Kyle爱睡觉</dc:creator>
+    </item>
+    <item>
+      <title>DS1214顶风更新，勇气可嘉，实力...</title>
+      <link>https://juejin.cn/post/7719074274628042787</link>
+      <description>“大肥鱼”选择在这个时间点更新，确实很猛，“肌肉男版梁文峰.jpg”在脑海中浮现。 但是，很可惜“实力不允许啊”，GPT-6.3 Astra 已经是 Next Level 了。 曾经用开源痛击 Clo</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719074274628042787</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9584e3414f5f49978dbd0d706a91be53~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=GBmovyw522%2BiwWgQwrmbY1oFG%2FM%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 04:23:52 +0000</pubDate>
+      <dc:creator>甲维斯</dc:creator>
+    </item>
+    <item>
+      <title>家人要考法考，我这个程序员干脆做了个软件</title>
+      <link>https://juejin.cn/post/7719096262658998312</link>
+      <description>家人要考法考，我这个程序员干脆做了个软件 最近，家里有人在准备法考。 我本来以为，买几本教材，找个老师听听课，再刷刷历年真题，差不多就行了。 直到自己也跟着研究了一下。 民法、刑法、刑诉、民诉、行政法</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719096262658998312</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/49f332025c074c4aa81cf7cd876f7a94~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zuo5Lit6aOY6I2h55qE6K6w5b-G:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=Mb%2B%2Bu1ntrbbUw2iF%2FyqVXqBsdT8%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:00:29 +0000</pubDate>
+      <dc:creator>雨中飘荡的记忆</dc:creator>
+    </item>
+    <item>
+      <title>Agent - 错误处理</title>
+      <link>https://juejin.cn/post/7719071801003032626</link>
+      <description>受限于模型能力，大模型输出的内容可能并不符合格式要求，ToolStrategy通过Handle_errors参数提供了结构化过程错误处理策略： handle_error=True：LangChain默</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719071801003032626</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>LangChain</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 05:06:26 +0000</pubDate>
+      <dc:creator>刘师兄</dc:creator>
+    </item>
+    <item>
+      <title>用 ROS 2 Humble + Gazebo Harmonic 搭一台能跑的四足机器狗：技术栈与踩坑全记录</title>
+      <link>https://juejin.cn/post/7718982527567265811</link>
+      <description>用 ROS 2 Humble + Gazebo Harmonic 搭一台能跑的四足机器狗：技术栈与踩坑全记录 前言 本文面向已经熟悉 ROS 2 的开发者，记录一套从零到"能跑能跳能翻倒保护"的四足机</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7718982527567265811</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>机器人</category>
+      <category>juejin</category>
+      <pubDate>Mon, 14 Dec 2026 11:36:22 +0000</pubDate>
+      <dc:creator>q037180</dc:creator>
+    </item>
+    <item>
+      <title>远程桌面画面延迟 1 秒，鼠标却同步：四个不在网络上的 bug</title>
+      <link>https://juejin.cn/post/7719030146166472731</link>
+      <description>远程桌面画面延迟 1 秒，鼠标却同步：四个不在网络上的 bug 摘要 局域网内做远程桌面，鼠标移动几乎实时，但传回来的画面要慢 1 秒左右，而且只有移动鼠标时画面才刷新。 第一反应通常是网络。但键鼠和</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719030146166472731</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Go</category>
+      <category>juejin</category>
+      <enclosure url="https://p26-juejin-sign.byteimg.com/tos-cn-i-k3u1fbpfcp/758b53bc18cd4c32ae93aa6d151c814f.jpg~tplv-k3u1fbpfcp-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6LCB5Zyo6buE6YeR5b285bK4:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=s%2BvDGlh4CH7%2FeBuuS1BJatCzcVI%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 13:38:58 +0000</pubDate>
+      <dc:creator>谁在黄金彼岸</dc:creator>
+    </item>
+    <item>
+      <title>从 Java 的 ReentrantLock 迁到 Redis 锁，我栽在"可重入"这三个字上</title>
+      <link>https://juejin.cn/post/7719049794890776602</link>
+      <description>组里从 Go 转过来一个同事，写了三年 Go，Java 上手很快。我给他 review 第一把 Redis 分布式锁，代码看着挑不出毛病：唯一 value、带租约、Lua 验 va</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719049794890776602</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Redis</category>
+      <category>Java</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f49f49ba054f412fb1185700b45c484b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSc6Zuq5YqN6L6w:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=ZmlOHtWWqaAOeJnVxBUpih%2Fjqbs%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 16:38:22 +0000</pubDate>
+      <dc:creator>夜雪劍辰</dc:creator>
+    </item>
+    <item>
+      <title>存储篇：StorageClass 动态供应实战（告别手动创建 PV）</title>
+      <link>https://juejin.cn/post/7719038179030745114</link>
+      <description>一、前言：静态供应的痛点 在上一篇《K8s 存储核心：一文搞懂 PV 与 PVC》中，我们走的是静态供应（Static Provisioning） 流程： 这个流程在小集群里没问题，但一旦上生产就会暴</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719038179030745114</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Kubernetes</category>
+      <category>云原生</category>
+      <category>面试</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c3c4b4af556242cbad33feb4c7d56eff~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6aOO5ZC556i75a2Q:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=mSfwWGyQIVcAV0yOkW07bWdlfUU%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 22:34:08 +0000</pubDate>
+      <dc:creator>风吹稻子</dc:creator>
+    </item>
+    <item>
+      <title>JWT 签名段删掉照样 200：六个「只解码、不验签」的口子，我全复现了一遍</title>
+      <link>https://juejin.cn/post/7719040580437196841</link>
+      <description>改掉 token 第二段的 role 就能进后台？本机实测 JWT 六个校验口子：只 decode、alg=none、算法混淆、exp 失效、kid 穿越、退出不注销，附四套解法与清单。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719040580437196841</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>安全</category>
+      <category>JavaScript</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6b5744aa5df34ea195a58951ff03c98f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgR3VXZW55dWU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=G4oKqnIuLzIAVKkdqbYu89d5Eng%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 00:18:46 +0000</pubDate>
+      <dc:creator>GuWenyue</dc:creator>
+    </item>
+    <item>
+      <title>第 2 期：坐标系与坐标转换（WGS84 / GCJ-02 / Web Mercator）</title>
+      <link>https://juejin.cn/post/7719111514276036644</link>
+      <description>GIS 前端每日知识点・第 2 期：坐标系与坐标转换（WGS84 / GCJ-02 / Web Mercator） 概念与场景 坐标系决定一个经纬度 "落在哪张地图上"。前端最常打交道的三套：WGS8</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719111514276036644</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e50423aebee3449092981f052f9fc999~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bCP6bm_5bCP6ZmG:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=Lq7K7H%2BJW4lrAUmp1nqFqHxw4ng%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:47:05 +0000</pubDate>
+      <dc:creator>小鹿小陆</dc:creator>
+    </item>
+    <item>
+      <title>查湖表这件事：Trino 秒级即席，Kyuubi 打通 JDBC 生态</title>
+      <link>https://juejin.cn/post/7719048320681705482</link>
+      <description>数据入湖只是半程。Trino 用 MPP 秒级即席查询与联邦 Join，Kyuubi 用 JDBC 网关让 DBeaver 查湖仓。两条路都绕不开 S3FileIO 的 region 坑，第三次踩了。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719048320681705482</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Kubernetes</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b17f8b134cc04bcfb1b880fe7c2f1ce6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgcGVuZ2hhaWxvbmc=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=WWt6we%2ByD1sppjVISwk0LKop5NQ%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 01:09:17 +0000</pubDate>
+      <dc:creator>penghailong</dc:creator>
+    </item>
+    <item>
+      <title>平台抽成 ¥0.10 一直“未入账”：一个分佣系统的「钱守恒」重构（划转 / 结转 / 幂等全解）</title>
+      <link>https://juejin.cn/post/7719033074613354496</link>
+      <description>一笔抽成“未入账”，掀开是账务少了出账腿。实录分佣重构：规则加出账方、划转一出一进同事务、结转同户对冲净额为零、唯一键幂等，附生产验证与遗留，讲清分账系统如何做到钱守恒。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719033074613354496</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Java</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 02:06:09 +0000</pubDate>
+      <dc:creator>不重启</dc:creator>
+    </item>
+    <item>
+      <title>从 MySQL 换到 PostgreSQL</title>
+      <link>https://juejin.cn/post/7718976531700154419</link>
+      <description>PG vs MySQL：不是谁更强，是谁更适合你的场景 一句话结论 业务简单、读多写少、团队熟 MySQL → 选 MySQL；需要复杂查询、JSON、地理/向量、扩展能力 → 选 PostgreSQ</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7718976531700154419</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>数据库</category>
+      <category>juejin</category>
+      <pubDate>Mon, 14 Dec 2026 08:21:30 +0000</pubDate>
+      <dc:creator>稀土蚯蚓</dc:creator>
+    </item>
+    <item>
+      <title>Spring Boot 3 微服务鉴权排障：WebFlux 冲突、/**/pay 被吞成 401、公开支付越权与 Refresh Token 轮换</title>
+      <link>https://juejin.cn/post/7719048320682328074</link>
+      <description>记录鉴权连踩的 4 个坑：Gateway引common 引发WebFlux/Servlet冲突、Spring6禁止/**/pay且异常被吞成401、公开支付越权收口及Token 防重放轮换。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719048320682328074</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Java</category>
+      <category>Spring Boot</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1564530c63fe4ca09e8969db2717c350~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWk5TQ0NX:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=%2BqE46gfs6zwQagLLZ9XsQY8Yg6U%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 02:12:20 +0000</pubDate>
+      <dc:creator>ZNSCCW</dc:creator>
+    </item>
+    <item>
+      <title>3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在</title>
+      <link>https://juejin.cn/post/7719089686044246050</link>
+      <description>昨天（12 月 14 日），DeepSeek 悄悄放了一个新版本：DeepSeek-V4.1-Flash-1214。 网页端、App 和 API（路由名依然是 deepseek-flash）已经无缝切</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719089686044246050</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/dbaabc2fe52f4d8a9b6f5175ffbd0d0b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=zDrZpJBF84MmRNPNiRIopjhmwwg%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:56:27 +0000</pubDate>
+      <dc:creator>蝎子莱莱爱打怪</dc:creator>
+    </item>
+    <item>
+      <title>浙大博一学生宣称“彻底解决 JEPA”，先别急着给大模型判死刑</title>
+      <link>https://juejin.cn/post/7719096262659260456</link>
+      <description>12 月 13 日晚上，AI 圈因为一条只有三句话的推文闹翻了。 发帖的是浙江大学计算机系博一学生孙俊涵（ @DavidSunok47 ）。他在 X 上直接写：自己已经彻底解决了 JEPA，多模态的新时代要来了，后面会开源。过了大概四十分钟，他又在评论区补了一句更冲的——真正的 AI 革命要来了，大语言模型确实走错了路。 这条推文很快冲破了 34 万浏览，连提出 JEPA 的杨立昆（Yann LeCun）都跑来评论区围观。没过多久，国内微信群和社交平台上就开始传他的私聊记录，说他把这次的成果叫作“真正的智能”，还传阿里 Qwen 团队已经紧急联系他开会了。 消息传了一圈，情绪越拱越高，好像明天大模型就要集体下岗了一样。其实把前因后果捋一遍，你会发现这事远没到下结论的时候。 事情目前到哪一步了？ 先把传闻和能核实的东西分开看。 12 月 13 日晚上的发帖是真的，杨立昆去评论区围观也是真的。但至于微信私聊里说的“真正的智能”，还有“阿里 Qwen 团队紧急找他开会”，目前全都是博主和微信群里的二手转述，当事人没认，阿里那边也没发声。 最关键的是，翻了一遍他的 GitHub 和 Hugging Face 主页， 新论文、新代码、模型权重，现在一样都没有 。他最近一次代码更新还停留在 12 月 4 日的一个评测套件 CLEAR-LeWM 。 换句话说，现在连个演示 Demo 都没端出来，全凭几句话吊着大家的胃口。 如果换个没名气的账号在网上喊“大模型走错了路、我解决了世界难题”，大家划过去连看都不会看一眼。这次圈里人之所以没直接当吹牛笑话，是因为孙俊涵确实不是野路子。他是浙大竺可桢学院本科毕业，现在师从浙大章国锋教授，也和清华赵昊教授那边有合作，而且 2026 年下半年，他在 JEPA 这个方向上实打实发过两篇能复现的开源工作： 第一篇是今年 7 月开源的 INTACT 。以前用 JEPA 世界模型控制机器人，模型虽然能预测未来画面，但一到真正动手就抓瞎，每走一步都得用在线搜索算法暴力试算大概 9000 条候选路径，算一步要花近 1.5 秒，根本没法实时干活。孙俊涵团队做了个共享权重的动作算子，把“物理变化”和“目标意图”对齐到了同一个空间里，又加了非对称梯度把目标锁死——他自己打过一个很接地气的比方，说就像高三定了考清北，不能嫌累就中途偷偷把目标降成别的学校。最后把搜索量压到了原来的 4% 左右，甚至不用搜索就能直接输出动作。这篇发出来后，杨立昆直接点了赞。 第二篇是 11 月开源的 SADL ，专门治 JEPA 最头疼的“表征坍缩”。他们设计了一个单侧正则损失函数，在 10 组随机种子的控制实验里，硬是把模型的坍缩率从 50% 压到了 0%。把 SADL 和 INTACT 拼在一起跑 4 个仿真控制任务，单轮训练的直接控制成功率从 28.2% 飙到了 95.6%。11 月 19 日发布那天，杨立昆亲自在底下留了言夸赞。 有这两份战绩打底，他突然放一句狠话，圈里人自然会多看两眼。至于大厂是不是真去找他开会了，就算是真的也不奇怪。现在是 2026 年底，各家基础模型团队都在抢原生多模态和世界模型的人才，看到一个刚被杨立昆点名表扬的顶尖高校博士生放出风声，研究员第一时间约个会摸摸底、顺便聊个入职意向，太正常不过了，跟“大厂已经验证技术无敌”完全是两码事。 JEPA 到底是个什么东西？ 很多没盯过论文的人刷到这新闻可能一头雾水：JEPA 到底是什么，凭什么天天被拿来跟大语言模型对着干？ JEPA 是杨立昆在 2022 年提出的一套架构，中文叫“联合嵌入预测架构”。原理其实一点都不复杂，拿开车举个例子就能听明白。 你在路上正常开着车，右前方突然有辆车打转向灯想加塞。你脑子里瞬间提取出来的，其实是三个很抽象的量：对方车速多少、离你多远、切进来的角度大不大。算完这三件事，你脚下就松油门了。你绝对不会在脑子里把那辆车漆面的反光、路边每一片树叶怎么晃动都一帧一帧画出来。 但现在主流的生成式 AI（比如视频生成模型，或者靠像素重建学物理的模型），干的恰恰就是这种费力不讨好的活。为了预测下一秒，它必须老老实实把画面里每一个像素都还原出来。风吹草动、光影噪点这些跟物理规律毫无关系的随机细节，吃掉了海量的算力，模型累得半死，还不一定真懂“杯子推到桌边会摔碎”。 JEPA 的思路很干脆： 直接把负责“画图”的像素解码器砍掉。 它里面主要就三个东西：一个上下文编码器，负责看当前画面，把杂音过滤掉，提炼出核心状态；一个目标编码器，训练时负责看真实的后续画面，提炼出“标准答案”的特征；还有一个预测器，拿着当前状态，直接在抽象空间里猜下一秒的特征应该长什么样。从头到尾不要求模型把图重新画出来，只要猜出来的“抽象意思”和真实结果对得上，就算过关。 听着确实很聪明，也省算力。但这么好的思路提了三四年，为什么一直没干翻自回归大模型？因为它在实际训练里有三道极难跨过去的坎： 模型爱偷懒作弊（表征坍缩） ：既然不让我还原像素，那编码器很快就会学会一个终极捷径——不管输入什么画面，我都输出同一串常数。这样预测结果和标准答案一比，误差直接归零，模型以为自己考了满分，其实脑子里一片空白。SADL 在小规模仿真任务和图像数据集上把这漏洞堵住了，但要是把参数量和数据量放大几百倍，还能不能稳住不崩，目前谁也不知道。 跨模态拧不到一块去 ：文字是人类高度压缩过的离散符号，视频和音频是信息极度冗余的连续信号，机械臂的关节运动又是低维的物理控制量。想把这些完全不同颗粒度的东西塞进同一个抽象空间里，既能聊逻辑又能懂物理，工程和数学难度都非常高。 一直缺一张能打的成绩单 ：大家天天吐槽自回归大模型笨重、费电，但它有一个无解的优势——扩展定律极稳，只要肯买卡、肯喂数据，效果就老老实实往上涨。JEPA 这边一直没拿出一个在开放域多模态任务上，同算力正面赢过主流视觉语言模型的开源底座。 所以孙俊涵说自己“彻底解决了...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719096262659260456</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>后端</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b72e118980b6472794a41fd1030d13af~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGYX-Wwj-mbqA==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=LR2RYaB%2F5snGa9mRgmXUJD7yp0Y%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:57:21 +0000</pubDate>
+      <dc:creator>程序员_小雨</dc:creator>
+    </item>
+    <item>
+      <title>DeepSeek 1214实测：稳稳接住长任务</title>
+      <link>https://juejin.cn/post/7719149243932753929</link>
+      <description>12月14日，DeepSeek 将 V4.1 Flash 更新到 V4.1-Flash-1214。官方更新日志把重点放在长程复杂任务、并行工具调用和 Computer Use 上；API 调用方式与价</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719149243932753929</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>AIGC</category>
+      <category>DeepSeek</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e840c8bad6de49639364ba801959c13f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5qmZ5bqP5ZGY5bCP56uZ:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=pqPLWOvJ6bVnbT%2BeYFqX7yNcQSg%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 06:25:21 +0000</pubDate>
+      <dc:creator>橙序员小站</dc:creator>
+    </item>
+    <item>
+      <title>动态多目标优化：变化环境下的进化搜索与自适应机制</title>
+      <link>https://juejin.cn/post/7719107685405622281</link>
+      <description>把一个月的请求、故障和切换代价放在一起，应该怎样选？环境变化后，算法需要多快才能找回好方案？环境变化前，我们又能否选出一套经得起变化的方案？</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719107685405622281</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>算法</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b91c87e1323f45e88396bd8a6c141831~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg54y_5Lq66LC3:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=w4YKU6MOPzsjxLMS1v8FA%2B8HDeI%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 06:43:24 +0000</pubDate>
+      <dc:creator>猿人谷</dc:creator>
+    </item>
+    <item>
+      <title>别再给 AI Agent 安排产品经理、技术总监和程序员了</title>
+      <link>https://juejin.cn/post/7719149243932852233</link>
+      <description>把AI包装成“产品、总监、开发”互相传话，越用越慢还常误报。本文结合本地多Agent控制台踩坑，改用程序自动记账与直查，统计从31秒降到18毫秒，把AI留给真正需要判断的事。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719149243932852233</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>AI编程</category>
+      <category>Agent</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/331d4029a4f34b64834c2ef62f6e052e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiN5LiA5qC355qE5bCR5bm0Xw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987781&amp;x-signature=pv75UaCqyo8gNkL5NAfKdNxCeqY%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 06:48:55 +0000</pubDate>
+      <dc:creator>不一样的少年_</dc:creator>
+    </item>
+    <item>
+      <title>大图直传边缘网关的超时与误扣费治理：499 断连识别、单次 HMAC 释放票据与零污染合成金丝雀</title>
+      <link>https://juejin.cn/post/7719071800999624754</link>
+      <description>复盘大文件直传无状态按次计费网关的四处工程加固：边缘区分 499 客户端断连与上游 5xx、逐请求 HMAC-SHA256 释放票据签名、前端 5s 有界解锁与 Python 标准库合成金丝雀。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719071800999624754</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 02:29:29 +0000</pubDate>
+      <dc:creator>szp2005</dc:creator>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 怎么配，才能花更少的钱拿到更好的结果？</title>
+      <link>https://juejin.cn/post/7719326543907241994</link>
+      <description>最近在做 DocFlow，一个融合 Agent、RAG 和知识图谱的全栈实战项目 ，实测支持百人实时协同，支持 Word（DOCX）、PDF 导入 ，Agent 能检索资料、改写文档、操作表格，背后实现了 主 Agent 统筹、子 Agent 并行查证与结果复核 ，以及上下文自动压缩、长短期记忆和任务恢复，RAG 则涵盖 父子分块、BM25＋向量混合检索、RRF 融合、重排与原文引用溯源 ，适合想深入源码、动手做 AI 应用的同学 最近在做 DocFlow，一个融合 Agent、RAG 和知识图谱的全栈实战项目 ，实测支持百人实时协同，支持 Word（DOCX）、PDF 导入 ，Agent 能检索资料、改写文档、操作表格，背后实现了 主 Agent 统筹、子 Agent 并行查证与结果复核 ，以及上下文自动压缩、长短期记忆和任务恢复，RAG 则涵盖 父子分块、BM25＋向量混合检索、RRF 融合、重排与原文引用溯源 ，适合想深入源码、动手做 AI 应用的同学 同时整理了 80 篇 Agent 开发、72 篇 RAG、70 篇知识图谱文章，共 222 篇学习资料 ，从基础原理到工程实践，可以结合源码边学边做，感兴趣可以加我微信 yunmz777 ，了解项目与配套资料，一起交流 AI 开发。 同时整理了 80 篇 Agent 开发、72 篇 RAG、70 篇知识图谱文章，共 222 篇学习资料 ，从基础原理到工程实践，可以结合源码边学边做，感兴趣可以加我微信 yunmz777 ，了解项目与配套资料，一起交流 AI 开发。 GPT-6.3 Astra 是 OpenAI 迄今推出的最强模型，可在我看来，95% 的人都没用对。其实只要改几项设置，效果就会大不一样。下面是我的完整配置。👇 GPT-6.3 Astra 配置指南｜同样的得分，每项任务的成本从 4.91 美元降到 1.31 美元。 GPT-6.3 Astra 昨天刚发布，我猜大多数人会直接切到新模型，其他设置一概照旧。这样一来，每次做任务都可能多花钱，还会错过几种最能体现新旧模型差别的提示词。 哪些任务值得调高推理强度？输入超过 272K，账单为什么会突然涨一截？Codex 和最长能跑 24 小时的持续模式（Persistent mode）又该怎么配？把这几项调好，用上 OpenAI 最强的模型，做完一件事花的钱还有可能比用 6.2 时更少。 开始之前，欢迎免费订阅我最推荐的 AI 简报 Not Repost，每天早上都能收到来自 X、YouTube 和 Substack 的新消息。🧠 GPT-6.3 Astra 正式亮相。 只看一节的话，就看这里 在 ChatGPT、Codex 和 API 里都能用到这个模型，模型 ID 是 gpt-6.3-astra 。 价格没变，每百万个 token 的普通输入、缓存命中输入和输出分别为 8 美元、0.40 美元和 40 美元。 默认用中档 medium ，任务没做成再升到高档 high 。 每次请求的输入尽量控制在 272K 个 token 以内，一旦超出，整次请求都要按更高的价格计算。 Pro 模式和 Ultrafast 已经取消，旧代码继续传这两个选项会报错。 持续模式可以花最多 24 小时处理同一个任务，交给它时，最好附上一项必须通过的测试。 Terminal-Bench 4.1 单项任务成本对比。6.3 的中档追平了 6.2 的最高档，图中百分比为得分，右侧为每项任务的美元成本。 为什么现在用中档就够了 OpenAI 把每项任务的成本列在了得分旁边。看完这张表，我会重新考虑什么时候才值得把推理强度拉满。 在 Terminal-Bench 4.1 上，6.2 开到最高档，得分是 62.4%，每项任务花 4.91 美元。换成 6.3，中档就能拿到同样的 62.4%，每项只花 1.31 美元 。把 6.3 也调到最高档，得分升到 67.3%，每项花 4.40 美元，依然比上一代的最高档便宜。 有一点要留意，低档的表现反而退了一点。6.2 用低档能拿到 51.8%，6.3 只有 49.7%。问问题、写提交说明、改个名字，用低档就行，真要动代码，我会换一档。 我平时这样分配推理强度。 只有碰上那种一旦答错，损失就会超过 4 美元的少数任务，我才会用最高档 max 。 最基本的一次 API 调用 这里有两个地方很容易弄错。 首先， 推理过程也会占用 max_output_tokens 的额度 。OpenAI 建议给推理和最终回答合计预留至少 25,000 个 token，上限设得太低，遇上难题，模型可能还没来得及写出答案就用完了额度。 其次，如果你沿用的是 6.2 的代码，记得删掉 reasoning 里的 mode ，再把 service_tier 从 "ultrafast" 改成 "fast" ，或者干脆去掉这个字段。 输入只多了 2,000 个 token，费用怎么快翻倍了？ 单次请求的输入一旦超过 272K 个 token，长上下文价格就会适用于整次请求。按每百万个 token 算，普通输入涨到 16 美元，缓存命中输入涨到 0.80 美元，输出涨到 60 美元。 假设两次都输出 10,000 个 token，输入都没命中缓存，账单会是这样。 就多了 2,000 个输入 token，调用成本几乎翻倍。所以要把一大段仓库内容发给模型之前，我会先估一下总量。 如果装不下，我会先去掉依赖锁文件、自动生成的代码、测试用的样例数据、构建产物和压缩过的代码文件。这几类加起来，通常能占到整份仓库导出内容的 20% 到 40%。 换上新模型，我会先试这六组提示词 在下面这些场景里，我觉得 6.3 的表现明显好过 6.2。把方括号里的内容换成你自己的，就可以直接发给模型。 1. 清理以前写的规则 OpenAI 提到，很多为旧模型写的指令，放到 6.3 上反倒会让效果变差。我会先让它逐条过一遍。 2. 用高档做计划，用中档写代码...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719326543907241994</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>后端</category>
+      <category>面试</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/28080b4018a64b1b9707b1fa037890e2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgTW9tZW50:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=V6lbMdqp09%2F1nPK4TgfovV6w08s%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 08:41:32 +0000</pubDate>
+      <dc:creator>Moment</dc:creator>
+    </item>
+    <item>
+      <title>Python logging 够用吗？用 cells-log ，你不需要再关心如何初始化，如何结构化你的日志</title>
+      <link>https://juejin.cn/post/7719096262658949160</link>
+      <description>logging 能用，但每条日志都在替你做决定：字符串还是结构、控制台还是文件、异步还是可靠。cells-log 把这些决定一次做完，并用benchmark告诉你每秒10万记录的成本，五分钟即可上手。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719096262658949160</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Python</category>
+      <category>开源</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 04:46:11 +0000</pubDate>
+      <dc:creator>HarmonSir</dc:creator>
+    </item>
+    <item>
+      <title>Redis 持久化 | fork 停了 69 ms，慢日志里一条慢命令都没有</title>
+      <link>https://juejin.cn/post/7719071800999657522</link>
+      <description>凌晨的一次手动快照，让一个 8 GiB 实例的主线程停了 69 ms、物理内存多占了 127 MB。监控上 P99 几乎没动，只有 max 从 3.0 ms 跳到 115.8 ms，慢日志里一条慢命令</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719071800999657522</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Redis</category>
+      <category>.NET</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5a80651961b44d129d2d3396effaf2af~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSVTop4TliJLluIg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=RM6ZE2nfKE7S0nGqd79lVb823ls%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 02:35:04 +0000</pubDate>
+      <dc:creator>IT规划师</dc:creator>
+    </item>
+    <item>
+      <title>脚本往编辑器里贴了 11,000 字，点发布却点空了三次</title>
+      <link>https://juejin.cn/post/7719149243932196873</link>
+      <description>三种编辑器内核、两次回读、六个坑：一份能直接抄的编辑器适配层方案，含坐标漂移、字段误读、图片上传的验证代码和三个判定信号。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719149243932196873</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>程序员</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2c314b42b11c421cbb46822f1b4acefd~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYmFkaG9wZQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=23UW4XxoOLmpXnEYfYaQVfALgPg%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 04:51:41 +0000</pubDate>
+      <dc:creator>badhope</dc:creator>
+    </item>
+    <item>
+      <title>流式接口的并发限流：Semaphore 别只包住 create()</title>
+      <link>https://juejin.cn/post/7719180554167451674</link>
+      <description>流式接口的并发限流：Semaphore 别只包住 create() 压测那天我们把 LLM 网关的并发上限设成 8，Semaphore(8) 写得清清楚楚。上线一周，429 没少过</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719180554167451674</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Python</category>
+      <category>FastAPI</category>
+      <category>LLM</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 05:46:10 +0000</pubDate>
+      <dc:creator>凡凡百炼成仙</dc:creator>
+    </item>
+    <item>
+      <title>MQTT 协议原理 | 优雅停机了，遗嘱还是发出去了</title>
+      <link>https://juejin.cn/post/7719071800999690290</link>
+      <description>本篇只讨论 DISCONNECT 与 AUTH 两个控制报文：字节结构、在连接生命周期里的位置、状态机出口，以及由此衍生的工程选择。遗嘱消费、证书体系、Broker 会话存储与集群同步、KeepAli</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719071800999690290</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>.NET</category>
+      <category>消息队列</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7ce16ab7421740e7a8b003bff83dd695~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSVTop4TliJLluIg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=%2Fvvz3JCpGZNcwLZrcxxlWx532QE%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 02:35:58 +0000</pubDate>
+      <dc:creator>IT规划师</dc:creator>
+    </item>
+    <item>
+      <title>酒店独立站SSR与结构化数据实战</title>
+      <link>https://juejin.cn/post/7719064515812180019</link>
+      <description>拆解酒店英文直订独立站AI搜索零引用根因，给出Next.js SSR预渲染、Hotel与FAQPage JSON-LD模板、robots.txt分层放行及无JS自动化验活脚本。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719064515812180019</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 02:19:57 +0000</pubDate>
+      <dc:creator>尚超</dc:creator>
+    </item>
+    <item>
+      <title>连合规卡也停了？英伟达暂停对华交付四款 AI 显卡</title>
+      <link>https://juejin.cn/post/7719335441975410728</link>
+      <description>今天（12 月 15 日）科技圈都在传：英伟达要对中国断供 RTX 显卡了。 先说结论，免得大家白紧张：不是你买来打游戏的 GeForce RTX 消费级显卡，而是企业拿来跑 AI 的专业卡。 但这件</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719335441975410728</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/dbe9ba91fca94d0096730e76c2ad344f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=3t3aWzC7%2B1Wyv02wkgJYJW08VJw%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 09:01:58 +0000</pubDate>
+      <dc:creator>蝎子莱莱爱打怪</dc:creator>
+    </item>
+    <item>
+      <title>后端说前端不用重试，我把 6 种重试写法全跑了一遍</title>
+      <link>https://juejin.cn/post/7719161776451338240</link>
+      <description>接口一抖就失败，前端该不该重试？用 9 组真实运行数据实测 6 种重试写法：零间隔风暴 9ms 就通但火上浇油，最后给一个 18 行封装直接抄走。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719161776451338240</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>JavaScript</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a5cd59e787ac429b8f59e8e2de93eb49~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAga3lyaWV3ZW4=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=SQTTF43M%2FIOYvOnIyGy4PZ%2F0lK4%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 09:18:51 +0000</pubDate>
+      <dc:creator>kyriewen</dc:creator>
+    </item>
+    <item>
+      <title>RAG 效果差，多半是文档没解析好：拆解 MaxKB4j 的 PDF/Word 解析、分段与混合检索全链路</title>
+      <link>https://juejin.cn/post/7719329245604495400</link>
+      <description>前言 做 RAG 的人几乎都经历过同一个循环：模型换了一轮又一轮，Prompt 调了十几版，答案还是答不准。然后开始怀疑向量模型不够强。 但很多时候，问题根本不在模型，而在喂进去的东西。你回忆一下这几</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719329245604495400</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e486cd9ae9e040fb847780042af01f29~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rSb6Ziz5rOw5bGx:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=i9QNfC0xZJmaQtpb0DjCEiD69hQ%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 09:24:33 +0000</pubDate>
+      <dc:creator>洛阳泰山</dc:creator>
+    </item>
+    <item>
+      <title>为啥老刘最近不怎么聊Flutter和Dart的变化了？</title>
+      <link>https://juejin.cn/post/7719334006857629734</link>
+      <description>有朋友问老刘为啥最近不怎么聊Flutter和Dart的变化了。其实大版本还在看，只是不再在意语法糖了。AI写基础代码比人快也比人好，语法糖对AI几乎没帮助，明确写出来的类型才是它最可靠的锚点。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719334006857629734</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Flutter</category>
+      <category>客户端</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0c5f75ab417c423d968539e780d7b26d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGY6ICB5YiY:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=GuubWUojSjhqs8XYrvz7m57SI6c%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 09:27:56 +0000</pubDate>
+      <dc:creator>程序员老刘</dc:creator>
+    </item>
+    <item>
+      <title>AI 测试工程实战 03｜Playwright 页面与接口对不上，先别提缺陷</title>
+      <link>https://juejin.cn/post/7719012921184206888</link>
+      <description>页面显示和接口返回不一致，不是缺陷结论，只是一条调查线索。先把这句话当成硬约束，再谈自动化断言怎么写：一个显示差异要变成缺陷，必须同时拿到三样东西——这个值从哪来、来源的实际值是什么、比对的确实是同一</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719012921184206888</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>测试</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 02:08:05 +0000</pubDate>
+      <dc:creator>测试老菜鸡</dc:creator>
+    </item>
+    <item>
+      <title>六级台阶写一个 JSON 比对器：排序、丢字段、数差异块</title>
+      <link>https://juejin.cn/post/7719180554167582746</link>
+      <description>上一批写过一个三十行的 JSON 比对器。今天这一批一进一出，同样的代码跑下来多出了两个需求：新进了一条记录、删掉了一个字段。两个开关，十个行。 上一批的四个开关是：重新序列化、排模型、排厂商、丢新字</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719180554167582746</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 06:18:47 +0000</pubDate>
+      <dc:creator>Tokenfree</dc:creator>
+    </item>
+    <item>
+      <title>Android系统服务 09：SystemServer从哪里启动</title>
+      <link>https://juejin.cn/post/7719012921184141352</link>
+      <description>从 init、Zygote 到 SystemServer，读懂 Java 系统服务的启动主线、线程分工和就绪状态，结合只读日志验证。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719012921184141352</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Android</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/29c74ad09c624d5b8c3961472c5c6038~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rip5p2wSmF5:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=AK0FOUI9wF%2FFrfpumPPo4CZbutk%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 02:04:04 +0000</pubDate>
+      <dc:creator>温杰Jay</dc:creator>
+    </item>
+    <item>
+      <title>为什么 Durable Runtime 正在成为 Agent 运行基础设施？</title>
+      <link>https://juejin.cn/post/7719352198983434255</link>
+      <description>本文将以开源 AgentScope Durable 为基础，深入讲解 Durable 核心架构、基本工作流程、为 Harness 提供的核心能力及应用场景。本文所讲内容适用于企业业务垂直 Agent、</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719352198983434255</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 09:52:07 +0000</pubDate>
+      <dc:creator>阿里云云原生</dc:creator>
+    </item>
+    <item>
+      <title>两个管理员同时删角色，RyFrame 怎么保住最后一个超级角色？（Rust + MySQL）</title>
+      <link>https://juejin.cn/post/7719096030382112810</link>
+      <description>只锁住准备删除的那一行，保不住最后一个超级角色。甲删 41，乙删 42，两人锁的是不同记录，却都要根据同一份名单判断能不能删。RyFrame 让他们先在同一条租户记录上排队，轮到谁，谁再用锁定读核对当</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719096030382112810</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Rust</category>
+      <category>Vue.js</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7f777e2b2f1a47f68255049cf8520ad5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRWRnYXJ5ZQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=ksT6PAAIS%2FSITcHSw9nOkhFhQ9w%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 03:20:59 +0000</pubDate>
+      <dc:creator>Edgarye</dc:creator>
+    </item>
+    <item>
+      <title>Vite的静态资源处理把我整不会了</title>
+      <link>https://juejin.cn/post/7719329245604806696</link>
+      <description>上周三凌晨两点，我盯着控制台里诡异的 报错，第17次刷新浏览器后终于意识到：Vite的静态资源处理逻辑和Webpack根本不是一个次元的东西。场景很简单——一个SSR改造中的电商后台，需要动态加载数</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719329245604806696</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>前端</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 10:30:42 +0000</pubDate>
+      <dc:creator>阿橙的百宝箱</dc:creator>
+    </item>
+    <item>
+      <title>设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万</title>
+      <link>https://juejin.cn/post/7719329293152026660</link>
+      <description>对比 OBRA.art、ParrotNotes、Brisk Audio 等几个海外 AI 音乐工具站，聊设计好看却不顶用、内页和外链缺失、定价选项过多这三个坑，以及我自己总结的 3 条改进清单。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719329293152026660</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>AIGC</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/425a4cefb0f146df99c9d8d1dcef4cf6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5a2f5YGlQUnnvJbnqIs=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=kAKbbxv7YgiYR2WBxuWVPjV6PZs%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 11:01:06 +0000</pubDate>
+      <dc:creator>孟健AI编程</dc:creator>
+    </item>
+    <item>
+      <title>不 Root、不插 USB 线，我们怎么控制 Android 手机并让它一直在线？</title>
+      <link>https://juejin.cn/post/7719048320681934858</link>
+      <description>从拍照取原图、瑞幸小程序下单、京东任务、抖音商城比价到视频下载，拆解免 Root 控机三层感知与安全护栏，以及在国产 ROM 和 Doze 休眠下保持稳定在线的 6 层做法。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719048320681934858</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Android</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/92246984c22249728a4b1ae1bacebf2f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZ3cxMjM=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=H2RcDKfkvfLQYAgYtFFCBJzhbhU%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 01:28:57 +0000</pubDate>
+      <dc:creator>gw123</dc:creator>
+    </item>
+    <item>
+      <title>别再写 CRUD 了！我放弃拖拽低代码，把 Excel 当表单设计器，2000 行代码搞定动态表单</title>
+      <link>https://juejin.cn/post/7719049794891792410</link>
+      <description>```` ## 一、先说说那些让人崩溃的表单痛点 只要做过内部管理系统，大概率都经历过下面这些场景： - **表单多且碎**：入职登记、求职信息、客户回访、设备巡检……随便一个部门就能提十几张表。 -</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719049794891792410</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>低代码</category>
+      <category>juejin</category>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3774c49c6e1040f19e4d6292bbbf90f5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA6KGM5Yik5a6a:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987773&amp;x-signature=ugWlV1mT9N%2BZ6mH7cQVDuKCks98%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 01:49:42 +0000</pubDate>
+      <dc:creator>一行判定</dc:creator>
+    </item>
+    <item>
+      <title>用 `mattpocock/skills` 跑了一段时间后，我 fork 改了一套更顺手的中文工程技能集</title>
+      <link>https://juejin.cn/post/7719187592906260490</link>
+      <description>用 mattpocock/skills 在中文项目里跑了一阵子，我围绕日常研发主链路长期维护了一个增强版 fork。本文不重复科普上游概念，直奔四处实战改造</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719187592906260490</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>VibeCoding</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 07:26:26 +0000</pubDate>
+      <dc:creator>BanShan_Alec</dc:creator>
+    </item>
+    <item>
+      <title>langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制</title>
+      <link>https://juejin.cn/post/7719180554168877082</link>
+      <description>项目地址：https://github.com/atliliw/langchainrust 一个父 Agent 收到任务：“查订单、锁库存，然后生成报告。” 它把工作交给三个子 Agent</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719180554168877082</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>LLM</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b016e71e6efa40869f68fc4190e20cf2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MDUzNDM2OTM4MDcz:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=xUF4A8p8zagkVVMtO2SVadb86zM%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 08:24:28 +0000</pubDate>
+      <dc:creator>用户053436938073</dc:creator>
+    </item>
+    <item>
+      <title>商品图局部改字的工程拆解：字体匹配、透视估计与羽化贴回</title>
+      <link>https://juejin.cn/post/7716428168567930890</link>
+      <description>商品图局部改字的工程拆解：字体匹配、透视估计与羽化贴回 一、为什么"覆盖重打"在生产环境里活不下来 电商运营最常遇到的一类需求，是把主图上的价格从 199 改成 169，或者把"限时特惠"改成"会员专</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7716428168567930890</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>图像识别</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e399e07b8ac447998ebe1f3511b71b90~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgT21uaVN1aXRl:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=AHwsEBGMEqjvr%2BNR8z2oXcucgL0%3D" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 07 Dec 2026 07:06:55 +0000</pubDate>
+      <dc:creator>OmniSuite</dc:creator>
+    </item>
+    <item>
+      <title>2026 年 12 月 GitHub 热门 AI 项目盘点：8 个值得关注的开源新星</title>
+      <link>https://juejin.cn/post/7719378244328341513</link>
+      <description>年底是开源项目扎堆发布的窗口期。这篇文章盘一盘 2026 年 12 月（截至 12 月 15 日）在 GitHub 上新建、且涨势最快的一批 AI 项目，挑出 8 个覆盖不同方向的代表，配上它们官方功</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719378244328341513</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>面试</category>
+      <category>GitHub</category>
+      <category>算法</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/63bfe096c99c47e98c3a54bc7cea77d2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5oCV5rWq54yr:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=0jGxSCgKPH23Q754s6ZBRX6blk8%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 12:05:00 +0000</pubDate>
+      <dc:creator>怕浪猫</dc:creator>
+    </item>
+    <item>
+      <title>一文讲清图像处理中常用坐标系及使用</title>
+      <link>https://juejin.cn/post/7719335441979457576</link>
+      <description>理解坐标系是视觉系统稳定性的核心。数据在世界、传感器、图像、像素到张量间的多层映射中，任何坐标语义混淆都会导致检测漂移、融合失败或部署精度下降。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719335441979457576</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>图像识别</category>
+      <category>自动驾驶</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/312e61e6864341949d12d7a84e31a3b8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Zyw5bmz57q_5byA5Y-R6ICF:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=JIOrMjUn%2B3tm9nAsl1YFAUJT7WE%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 12:12:38 +0000</pubDate>
+      <dc:creator>地平线开发者</dc:creator>
+    </item>
+    <item>
+      <title>Flutter——go_router详解</title>
+      <link>https://juejin.cn/post/7719352198983991311</link>
+      <description>一、安装依赖 pubspec.yaml 拉取： 二、基础概念 GoRouter：路由总实例，交给 MaterialApp.router GoRoute：单条路由，path 路径，builder / p</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719352198983991311</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Flutter</category>
+      <category>APP</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 12:31:11 +0000</pubDate>
+      <dc:creator>Haha_bj</dc:creator>
+    </item>
+    <item>
+      <title>从没有明确的数据层，到今天的 Repository</title>
+      <link>https://juejin.cn/post/7719374224221569043</link>
+      <description>### 什么时候应该用 Repository？ ### 从没有数据层，到今天的 Repositor</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719374224221569043</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>Android</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/671d9680885d43b0a0d0ed4c440c41a3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5r2c6b6Z5Yu_55So5LmL5YyW6aqo6b6Z:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=71OZg26V9ui7emNbaTeyqhmPPWQ%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 12:46:52 +0000</pubDate>
+      <dc:creator>潜龙勿用之化骨龙</dc:creator>
+    </item>
+    <item>
+      <title>字节码入门：帧、指令集与怎么读 javap 命令的输出</title>
+      <link>https://juejin.cn/post/7719405029431771163</link>
+      <description>入门篇：一次讲清读字节码的公共约定——javap 清单里的三种数字、帧的五件事、类型前缀与 category、指令十组地图，以及 stack/locals/args_size 的读法。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719405029431771163</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Java</category>
+      <category>JVM</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f75287ff8df84471a3104c6add614cc1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6YeR6YqA6YqF6ZC1:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=XF%2Bt%2FOWy2UIBZRmmah%2B1nQ8tPy4%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 14:12:37 +0000</pubDate>
+      <dc:creator>金銀銅鐵</dc:creator>
+    </item>
+    <item>
+      <title>FDE的使命：将AI战力转为公司业绩</title>
+      <link>https://juejin.cn/post/7719335441979850792</link>
+      <description>2025年7月，麻省理工学院发布了一份报告。 结论是：虽然企业在生成式AI上投入了300亿至400亿美元，但**95%的组织颗粒无收**。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719335441979850792</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>OpenAI</category>
+      <category>AIGC</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e4e924a3323b4f76b102bc0964f116ff~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg54G15oSfX19pZGVh:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=9OEekLeZsb0xkvNZBjOh4kYDM0M%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 14:17:25 +0000</pubDate>
+      <dc:creator>灵感__idea</dc:creator>
+    </item>
+    <item>
+      <title>Flutter 之开发环境配置</title>
+      <link>https://juejin.cn/post/7719378244328898569</link>
+      <description>分别说明 Windows 和 Mac 的 Flutter 安装步骤，逐项讲清 Android SDK、环境变量和设备调试，再用最小项目验证 Android 与 iOS 的模拟器和真机配置。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719378244328898569</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Flutter</category>
+      <category>Dart</category>
+      <category>Android</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 14:17:36 +0000</pubDate>
+      <dc:creator>好的佩奇</dc:creator>
+    </item>
+    <item>
+      <title>Java jar 如何防止被反编译？代码写的太烂，害怕被人发现</title>
+      <link>https://juejin.cn/post/7719360294459834383</link>
+      <description>目录 隔离Java程序 对Class文件进行加密 转换成本地代码 代码混淆 符号混淆 数据混淆 控制混淆 预防性混淆 案例分析 初始化接口 数据访问接口 java 作为解释型的语言，其高度抽象的特性意</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719360294459834383</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 15:33:35 +0000</pubDate>
+      <dc:creator>皮皮林551</dc:creator>
+    </item>
+    <item>
+      <title>封装通用骨架屏：从占位布局到两种切换写法</title>
+      <link>https://juejin.cn/post/7719353213670031401</link>
+      <description>骨架屏看起来只是几块灰色占位，但写起来会发现：占位尺寸不对，内容加载后页面会跳；骨架和真实内容各写一套，修改布局又得改两遍。 这篇文章用 Vue 3 封装一个通用骨架屏，从占位布局、扫光动画到两种切换</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719353213670031401</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>JavaScript</category>
+      <category>设计模式</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4b6042bf542b418b8da592c4d3ec8406~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgTWg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=Zd2sLbfB2%2FZFbymrKa%2F1Fx%2BpyNU%3D" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 15:49:37 +0000</pubDate>
+      <dc:creator>Mh</dc:creator>
+    </item>
+    <item>
+      <title>ffmpeg使用</title>
+      <link>https://juejin.cn/post/7719374224221896723</link>
+      <description>前言 ffmpeg是一款开源、免费、跨平台的音视频处理工具 ffmpeg安装 ffmpeg下载地址为: window安装ffmpeg 下载了ffmpeg之后，解压到 目录下，在window环境变量下配</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719374224221896723</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>运维</category>
+      <category>自动化运维</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 15:56:51 +0000</pubDate>
+      <dc:creator>考虑考虑</dc:creator>
+    </item>
+    <item>
+      <title>AI Agent 画图工具实测横评：Archify、diagram-design、drawio-skill 与 Mermaid 怎么选</title>
+      <link>https://juejin.cn/post/7719378925462634532</link>
+      <description>让 Claude Code、Codex CLI 或 Cursor 帮你画架构图、流程图时，最容易踩的坑不是“画不出来”，而是节点一超过 12 个、带上回退环和重试路径后，Mermaid 连线就开始交叉</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719378925462634532</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>架构</category>
+      <category>开源</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 16:55:44 +0000</pubDate>
+      <dc:creator>也无风雨也雾晴</dc:creator>
+    </item>
+    <item>
+      <title>jquick-pdf 词云图实战：三个先决问题定完，再动手画用户评价关键词</title>
+      <link>https://juejin.cn/post/7719433609870147622</link>
+      <description>jquick-pdf 词云图实战：三个先决问题定完，再动手画用户评价关键词 官网示例： 真实渲染效果预览 一、三个问题，先给答案 问一：词云能替代定量结论吗 不能。词云编码的是"词频的相对大小"，不是</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719433609870147622</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 23:00:04 +0000</pubDate>
+      <dc:creator>泡海椒</dc:creator>
+    </item>
+    <item>
+      <title>JavaScript 中常见的数据存储类型详解：Object、Array、Map、WeakMap、Set 与 WeakSet</title>
+      <link>https://juejin.cn/post/7719415020186828827</link>
+      <description>在 JavaScript 中，我们经常需要保存、查找、遍历和管理数据。最常见的数据结构包括： Object Array Map WeakMap Set WeakSet 除此之外，JavaScript</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719415020186828827</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 23:25:10 +0000</pubDate>
+      <dc:creator>excel</dc:creator>
+    </item>
+    <item>
+      <title>🙉万字血书教大家在招聘中介绍自己</title>
+      <link>https://juejin.cn/post/7719405653011300386</link>
+      <description>写给每一个在招聘软件上发了 100 条“您好”，收获 0 条回复的人。前段时间有个学弟找我改简历，改完他问我：为什么还是没人理我？我让他把发出去的招呼截图给我看。三十几条，几乎一模一样……</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719405653011300386</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>面试</category>
+      <category>程序员</category>
+      <category>全栈</category>
+      <category>juejin</category>
+      <pubDate>Tue, 15 Dec 2026 17:07:47 +0000</pubDate>
+      <dc:creator>UAENA</dc:creator>
+    </item>
+    <item>
+      <title>🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出</title>
+      <link>https://juejin.cn/post/7719415435871109156</link>
+      <description>一个 Agent 工作流终于按下面几步跑通了，但只要服务重启、审批介入或连接断开，它就可能从“可演示” 瞬间退回 “不可用”。 查询商品库存。 找到符合优先级的仓库。 预留库存。 返回执行结果。 真正</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719415435871109156</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>LangChain</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b07c93e5706d4a0082884a58fa9dcf2f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU2FpbGluZw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=v1F3tmGfAek%2FA1QX2an5Lkp6oig%3D" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:51:30 +0000</pubDate>
+      <dc:creator>Sailing</dc:creator>
+    </item>
+    <item>
+      <title>Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化</title>
+      <link>https://juejin.cn/post/7719401527127916598</link>
+      <description>Agent 选错 Skill，是每个做过多 Skill 系统的团队都遇到过的尴尬。 用户问"帮我查一下上周的订单汇总"，Agent 却调了一个"发送通知"的 Skill。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719401527127916598</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>后端</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/636aa5179fd0430db7a1bde20ae81d00~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQ29zb2xhcg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=swFIN3ALgcFISNGMslIVrfrDyFg%3D" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:55:26 +0000</pubDate>
+      <dc:creator>Cosolar</dc:creator>
+    </item>
+    <item>
+      <title>Rust 写业务代码，到底有多舒服？</title>
+      <link>https://juejin.cn/post/7719433322375987238</link>
+      <description>说到 Rust 里的错误处理，估计大家对 anyhow 和 thiserror 这两个库都不陌生。有了它们，处理错误确实方便了不少。 不过，如果你想写个靠谱的项目，光会处理错误还不够。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7719433322375987238</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/41d03d77e6114126a15c33a24362bca5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgUm9ja0J5dGU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1797987766&amp;x-signature=170bpq7GH%2FgNzcGXuU37ZrCFC1w%3D" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:57:54 +0000</pubDate>
+      <dc:creator>RockByte</dc:creator>
     </item>
   </channel>
 </rss>
