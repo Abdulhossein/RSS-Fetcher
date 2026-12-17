@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:46:57 +0000</lastBuildDate>
-    <item>
-      <title>AI Daily: DouBao Launches Task Mode; Yuanbao Fully Integrates IMA Public Knowledge Base; ZhiPu GLM-5.2 Fully Open-Source</title>
-      <link>https://news.aibase.com/daily/28924</link>
-      <description>Welcome to the "AI Daily" section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers to help you understand technical trends and innovative AI product applications. Discover new AI products Click to learn more : https://app.aibase.com/zh 1. Douba launched "Task Mode": supports multi-turn search and PPT automation generation Douba's launch of "Task Mode" marks its evolution from a single-text interaction tool to an AI Agent capable of handling complex workflows. It supports multi-turn search, deep reasoning, browser automation operations, and multimodal content generation, enabling the automated generation of various types of complex content such as web pages, document reports, PPTs, and data tables, promoting the transformation of domestic large model applications toward "high-value productivity tools" and enhancing user engagement. AiBase Summary: 🧠 Douba launched "Task Mode", supporting multi-turn search and PPT automation generation. 🔄 Achieves automated generation of various types of complex content, including web pages, document reports, PPTs, and data tables. 💼 Promotes the transformation of domestic large model applications toward "high-value productivity tools" and enhances user engagement. AiBase Summary: 🧠 Douba launched "Task Mode", supporting multi-turn search and PPT automation generation. 🔄 Achieves automated generation of various types of complex content, including web pages, document reports, PPTs, and data tables. 💼 Promotes the transformation of domestic large model applications toward "high-value productivity tools" and enhances user engagement. 2. Yuanbao officially connected to ima public knowledge base, adding professional information sources to search results Tencent's AI assistant Yuanbao announced full integration with the ima public knowledge base. When users ask questions, answers not only come from online searches but also directly reference professional content from the ima knowledge base. This upgrade enhances Yuanbao's search capabilities in professional fields and further enriches the knowledge acquisition paths for AI tools within the Tencent ecosystem. AiBase Summary: Yuanbao has fully integrated with the ima knowledge base, enhancing search capabilities in professional fields. ima knowledge base covers over 20 industries and has been used over 140 million times. Each answer includes a source card...</description>
-      <guid isPermaLink="true">https://news.aibase.com/daily/28924</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_daily</category>
-      <enclosure url="https://upload.chinaz.com/2026/0615/6391713394595557717209087.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 15 Jun 2026 08:46:20 +0000</pubDate>
-      <dc:creator>站长之家</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 11:25:22 +0000</lastBuildDate>
     <item>
       <title>AI Daily: ByteDance Launches Seedance 2.0 Mini; Kimi 2.7 Code High-Speed Version Large Model Officially Launched; DeepSeek Completes Over $7 Billion First Round of Funding</title>
       <link>https://news.aibase.com/daily/28958</link>
@@ -1206,6 +1194,18 @@
       <category>aibase_daily</category>
       <enclosure url="https://upload.chinaz.com/2026/1214/6393284290241957311583240.png" length="0" type="image/png"/>
       <pubDate>Mon, 14 Dec 2026 08:11:34 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
+    <item>
+      <title>AI Daily: Tencent Hunyuan releases Hy Image3.5; HappyWan launches 4K mode; Meta releases Muse Video 2</title>
+      <link>https://news.aibase.com/daily/32965</link>
+      <description>Welcome to the [AI Daily] column! This is your daily guide to exploring the world of artificial intelligence. Every day, we bring you hot topics in the AI field, focusing on developers and helping you understand technology trends and innovative AI product applications. Fresh AI products click to learn more : https://app.aibase.com/zh 1. Tencent Hunyuan releases Hy Image3.5: overall capability improved by over 30% compared with preview, 2K image at 0.20 yuan/image Tencent Hunyuan Hy Image3.5 focuses on controllable editing and multi-turn consistency, adding transparent generation, group image generation, visual reference, and other capabilities. Blind test overall improvement exceeds 30%, and multi-turn consistency improves by nearly 50%; API pricing is 0.20 yuan/image, the lowest in its tier, and it has already launched across multiple applications. The overall professional workflow is highly practical, but there is still a gap compared with GPT-Image-2.6. [AiBase Summary:] 🎯 Positioned for professional-grade image generation, supporting text-to-image/image-to-image, 2K, and multi-reference image editing 🧩 Adds transparent generation, group image generation, and visual reference, strengthening controllable editing workflows 💰 2K image API pricing is 0.20 yuan/image, the lowest in its tier, and it has already launched in multiple applications [AiBase Summary:] 🎯 Positioned for professional-grade image generation, supporting text-to-image/image-to-image, 2K, and multi-reference image editing 🧩 Adds transparent generation, group image generation, and visual reference, strengthening controllable editing workflows 💰 2K image API pricing is 0.20 yuan/image, the lowest in its tier, and it has already launched in multiple applications 2. HappyWan launches 4K and 4K HDR modes: supports 4:4:4 sampling and 10-bit color depth HappyWan brings film and television post-production specifications such as UHD/DCI 4K, 4:4:4 chroma sampling, 10-bit color depth, and HDR into generated video, significantly improving resolution, color precision, and lighting texture. It provides more professional ready-to-use assets for film and television, e-commerce, and brand advertising, pushing generated video from "can generate" toward "can enter professional production workflows." [AiBase Summary:] 🖥️ True 4K native UHD/DCI 4K direct output, with clearer fine textures and distant details 🎨 True color supports 4:4:4 sampling, 10-bit color depth, and HDR, making colors smooth and delicate...</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/32965</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <enclosure url="https://upload.chinaz.com/2026/1217/6393310248714346046003627.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 08:35:28 +0000</pubDate>
       <dc:creator>站长之家</dc:creator>
     </item>
   </channel>

@@ -7,58 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>auto</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:56:26 +0000</lastBuildDate>
-    <item>
-      <title>از پیشگویی تا پیش بینی؛از رمالی تا علم…</title>
-      <link>https://www.youtube.com/watch?v=1kQeySVd8Fw</link>
-      <description>#سیمرغ_طلایی #دکتر_مطهرنیا #مهدی_مطهرنیا</description>
-      <content:encoded><![CDATA[#سیمرغ_طلایی #دکتر_مطهرنیا #مهدی_مطهرنیا]]></content:encoded>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=1kQeySVd8Fw</guid>
-      <category>youtube</category>
-      <category>war</category>
-      <category>video</category>
-      <enclosure url="https://i2.ytimg.com/vi/1kQeySVd8Fw/hqdefault.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
-    </item>
-    <item>
-      <title>سیاه نمایی حرفهای من نیست؛بلکه فساد سیستماتیک،و یا عدم اجرای شعارهایی چون آب و برق مجانی است…</title>
-      <link>https://www.youtube.com/watch?v=ssodwAZNNT8</link>
-      <description>#سیمرغ_طلایی #دکتر_مطهرنیا #مهدی_مطهرنیا</description>
-      <content:encoded><![CDATA[#سیمرغ_طلایی #دکتر_مطهرنیا #مهدی_مطهرنیا]]></content:encoded>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ssodwAZNNT8</guid>
-      <category>youtube</category>
-      <category>war</category>
-      <category>video</category>
-      <enclosure url="https://i4.ytimg.com/vi/ssodwAZNNT8/hqdefault.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
-    </item>
-    <item>
-      <title>مردم چاره ای جز سکوت و‌ صبر استراتژیک ندارند؛چون تاوان اعتراض به حکومت؛گلو.له است…</title>
-      <link>https://www.youtube.com/watch?v=N1rtkNDTrLM</link>
-      <description>#سیمرغ_طلایی #مهدی_مطهرنیا #دونالد_ترامپ #دکتر_مطهرنیا #ایران #تحلیل_سیاسی</description>
-      <content:encoded><![CDATA[#سیمرغ_طلایی #مهدی_مطهرنیا #دونالد_ترامپ #دکتر_مطهرنیا #ایران #تحلیل_سیاسی]]></content:encoded>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=N1rtkNDTrLM</guid>
-      <category>youtube</category>
-      <category>war</category>
-      <category>video</category>
-      <enclosure url="https://i3.ytimg.com/vi/N1rtkNDTrLM/hqdefault.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
-    </item>
-    <item>
-      <title>صبر مردم همیشگی نخواهد بود…</title>
-      <link>https://www.youtube.com/watch?v=ZT1mffCCA0s</link>
-      <description>(no transcript available)</description>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ZT1mffCCA0s</guid>
-      <category>youtube</category>
-      <category>war</category>
-      <category>video</category>
-      <enclosure url="https://i3.ytimg.com/vi/ZT1mffCCA0s/hqdefault.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 11:37:11 +0000</lastBuildDate>
     <item>
       <title>پله پله تا فروپاشی ساختاری؛از هرمز تا محاصره و طرح براندازی ترامپ در تحلیلی جنجالی از مهدی مطهرنیا</title>
       <link>https://www.youtube.com/watch?v=S19pftTv3Ao</link>
@@ -382,48 +331,118 @@ https://youtube.com/@goldensimorgh3?si=cnD7UaJmdl0LxJKR
       <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
     </item>
     <item>
-      <title>توضیح کامل با مثال واقعی</title>
-      <link>https://www.youtube.com/watch?v=nnP9ki0Z_n4</link>
-      <description>MCP یا API؟ توی جلسه‌های مشاوره‌ی AI خیلی از کسایی که می‌خوان Agent بسازن این سوال رو می‌پرسن: MCP چیه، API چیه، و حالا که MCP اومده آیا دیگه به API نیازی هست؟ 00:42 API چیه؟ 11:43 کی از API استفاده کنیم؟ 12:18 کی از MCP استفاده کنیم؟ #MCP #API #AIAgent #هوش_مصنوعی #ModelContextProtocol #برنامه_نویسی</description>
-      <content:encoded><![CDATA[MCP یا API؟ کدوم برای وصل کردن Agent هوش مصنوعی به ابزارهای بیرونی مناسب‌تره؟
-
-توی جلسه‌های مشاوره‌ی AI خیلی از کسایی که می‌خوان Agent بسازن این سوال رو می‌پرسن: MCP چیه، API چیه، و حالا که MCP اومده آیا دیگه به API نیازی هست؟
-
-توی این ویدیو با مثال‌های واقعی (Slack، یک سایت هاستینگ و یک Agent که صورت‌حساب‌ها رو برمی‌گردونه) قدم‌به‌قدم توضیح می‌دم:
-
-00:00 مقدمه: MCP یا API؟
-00:42 API چیه؟
-01:01 مثال Slack و Endpoint
-01:50 REST API و متدهای GET، POST، PUT، DELETE
-02:08 مزیت بزرگ API
-03:05 MCP چیه؟
-03:24 MCP مثل USB-C برای هوش مصنوعی
-03:46 MCP Client و MCP Server
-04:08 Tools و Resources
-05:25 نکته‌ی کلیدی: Model انتخاب می‌کنه، نرم‌افزار اجرا
-05:51 مثال کاربردی: سایت هاستینگ
-07:12 ساخت MCP Server برای پلتفرم
-07:41 Agent چطور ابزار رو انتخاب و اجرا می‌کنه
-08:55 اتصال Agent به چند MCP
-09:25 مقایسه از زاویه‌ی Slack: روش دستی API در برابر MCP
-11:29 آیا MCP جای API رو می‌گیره؟
-11:43 کی از API استفاده کنیم؟
-12:18 کی از MCP استفاده کنیم؟
-12:52 جمع‌بندی
-
-اگه داری Agent می‌سازی یا می‌خوای بفهمی AI چطور به ابزارهای بیرونی وصل می‌شه، این ویدیو برای توئه.
-
-👍 اگه مفید بود لایک کن و سابسکرایب کن تا ویدیوهای بعدی رو از دست ندی.
-💬 سوالت رو توی کامنت‌ها بپرس.
-
-#MCP #API #AIAgent #هوش_مصنوعی #ModelContextProtocol #برنامه_نویسی]]></content:encoded>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=nnP9ki0Z_n4</guid>
+      <title>تحلیل مهدی مطهرنیا از دلایل عدم شروع نبرد دوباره با رژیم تهرا.ن. و تعلل هشت ماهه…</title>
+      <link>https://www.youtube.com/watch?v=tNlW0D1Ihlo</link>
+      <description>#مهدی_مطهرنیا #سیمرغ_طلایی #دونالد_ترامپ</description>
+      <content:encoded><![CDATA[#مهدی_مطهرنیا #سیمرغ_طلایی #دونالد_ترامپ]]></content:encoded>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=tNlW0D1Ihlo</guid>
       <category>youtube</category>
-      <category>ai</category>
+      <category>war</category>
       <category>video</category>
-      <enclosure url="https://i3.ytimg.com/vi/nnP9ki0Z_n4/hqdefault.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Maryam Sadeghi</dc:creator>
+      <enclosure url="https://i1.ytimg.com/vi/tNlW0D1Ihlo/hqdefault.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
+    </item>
+    <item>
+      <title>روایت دکتر مطهرنیا از فروپاشی در راس حاکمیت؛به بهانه درخواست سید محمدخاتمی برای اصلاح اصل ولایت فقیه</title>
+      <link>https://www.youtube.com/watch?v=LPoW_B0lkrg</link>
+      <description>📰 Mohammad Khatami’s recent remarks concerning the doctrine of the Guardianship of the Islamic Jurist and the strong reactions from Kayhan and other political factions provided a starting point for examining divisions within the Islamic Republic’s power structure. 🏛️ The discussion explored the differences between Iran’s second and third supreme leaders, the challenges facing Mojtaba Khamenei in consolidating his authority, and the growing competition among political factions for power and influence. 📊 Economic and maritime pressure, disagreements over negotiations with the United States, and the gap between political declarations and practical capabilities were also examined. Motaharnia emphasized that the most fundamental and dangerous division facing the ruling establishment is the widening gap between the Iranian people and their government. Your support helps preserve our independence and ensures the continuation of our programs. 📧 Contact and support:
+Goldensimorgh2025@gmail.com</description>
+      <content:encoded><![CDATA[🎬 کانال جدید یوتیوب «سیمرغ فیلم؛ هنر و تاریخ» را سابسکرایب کنید:
+https://youtube.com/@goldensimorgh3?si=cnD7UaJmdl0LxJKR
+
+🎭 از ابتدای سال ۲۰۲۷ میلادی، با برنامه‌هایی متفاوت در حوزه سینما، هنر، تاریخ، ادبیات، شعر و تحلیل آثار سینمایی، با حضور دکتر مهدی مطهرنیا و دیگر هنرمندان و صاحب‌نظران همراه شما خواهیم بود.
+
+#جمهوری_اسلامی #مهدی_مطهرنیا #محمد_خاتمی #مجتبی_خامنه_ای #ولایت_فقیه #شکاف_حاکمیت #اصلاح_طلبان #اصولگرایان #کودتای_خزنده #جنگ_ایران #ترامپ #فروپاشی #محاصره_اقتصادی #اعتراضات_ایران #سیمرغ_طلایی
+
+شرح برنامه | قسمت دوم
+
+🔴 در دومین قسمت از گفت‌وگو با دکتر مهدی مطهرنیا، به بررسی دومین محور از چارچوب تحلیلی چهارگانه ایشان، یعنی «ایجاد شکاف در داخل حاکمیت» پرداختیم.
+
+🔍 سخنان اخیر سیدمحمد خاتمی درباره ولایت فقیه و واکنش تند کیهان و دیگر جریان‌های سیاسی، بهانه‌ای برای بررسی عمیق‌تر اختلافات در رأس ساختار قدرت جمهوری اسلامی بود.
+
+⚖️ تفاوت جایگاه سیاسی و اقتدار رهبر دوم و سوم، شرایط دشوار تثبیت قدرت مجتبی خامنه‌ای و رقابت جناح‌های حکومتی برای کسب امتیازات بیشتر، از محورهای اصلی این گفت‌وگو بود.
+
+⚔️ چرا برخلاف بسیاری از تجربه‌های تاریخی، شرایط جنگی نتوانسته اختلافات درونی جمهوری اسلامی را پنهان کند و این اختلافات تا چه اندازه می‌توانند با ادامه فشارهای خارجی عمیق‌تر شوند؟
+
+🧩 دکتر مطهرنیا با تشریح چهار شاخص اختلاف گفتمانی، نهادی، نخبگانی و عملیاتی، زمینه‌های احتمالی جابه‌جایی قدرت و مفهوم کودتای خزنده در ساختار حاکمیت را بررسی کردند.
+
+🏛️ تغییر جهت‌گیری اصلاح‌طلبان از اسلامیت به جمهوریت، گسترش پادشاهی‌خواهی و تلاش جریان‌های سیاسی برای بازسازی سرمایه اجتماعی نیز از دیگر موضوعات مطرح‌شده در این برنامه بود.
+
+📉 تأثیر محاصره اقتصادی و دریایی، اختلاف بر سر مذاکره با آمریکا و فاصله میان اعلام مواضع سیاسی و توانایی اجرای آنها، بخش دیگری از این گفت‌وگو را تشکیل داد.
+
+👥 در این میان، دکتر مطهرنیا تأکید کردند که بنیادی‌ترین و خطرناک‌ترین شکاف برای حاکمیت، شکاف میان مردم و هیئت حاکمه و ناتوانی در بازسازی اعتماد عمومی است.
+
+❓ آیا جمهوری اسلامی همچنان توان ترمیم شکاف‌های داخلی خود را دارد یا تشدید بحران‌های خارجی و داخلی می‌تواند زمینه‌ساز جابه‌جایی قدرت و فروپاشی ساختاری از درون شود؟
+
+💛 با لایک کردن برنامه‌ها، سابسکرایب کردن کانال و تهیه اشتراک ماهیانه، به حفظ استقلال، پایداری و روشن ماندن چراغ رسانه‌های مستقلی همچون سیمرغ طلایی کمک کنید.
+
+📩 ارتباط و حمایت از سیمرغ طلایی:
+Goldensimorgh2025@gmail.com
+
+━━━━━━━━━━━━━━━━━━
+
+#Iran #IranPolitics #MahdiMotaharnia #MohammadKhatami #MojtabaKhamenei #IslamicRepublic #PoliticalDivision #PowerStruggle #IranWar #Trump #PoliticalCrisis #RegimeChange #EconomicBlockade #IranProtests #GoldenSimorgh
+
+Program Description | Part Two
+
+🌐 In the second part of our conversation with Dr. Mahdi Motaharnia, we examined the second dimension of his four-part analytical framework: the emergence and deepening of divisions within Iran’s ruling establishment.
+
+📰 Mohammad Khatami’s recent remarks concerning the doctrine of the Guardianship of the Islamic Jurist and the strong reactions from Kayhan and other political factions provided a starting point for examining divisions within the Islamic Republic’s power structure.
+
+🏛️ The discussion explored the differences between Iran’s second and third supreme leaders, the challenges facing Mojtaba Khamenei in consolidating his authority, and the growing competition among political factions for power and influence.
+
+⚔️ Why have wartime conditions failed to conceal internal political divisions, and could continued external pressure deepen these divisions?
+
+🔎 Dr. Motaharnia identified four indicators of internal division: discursive, institutional, elite-level, and operational disagreements, examining their potential implications for internal power shifts and gradual political takeovers.
+
+⚖️ The conversation also addressed the reformists’ increasing emphasis on republicanism, the growing prominence of monarchism, and competing efforts to rebuild social and political legitimacy.
+
+📊 Economic and maritime pressure, disagreements over negotiations with the United States, and the gap between political declarations and practical capabilities were also examined.
+
+👥 Dr. Motaharnia emphasized that the most fundamental and dangerous division facing the ruling establishment is the widening gap between the Iranian people and their government.
+
+❓ Can the Islamic Republic repair its internal divisions, or could mounting domestic and external pressures eventually lead to structural fragmentation and collapse from within?
+
+🎥 Subscribe to our new YouTube channel, Simorgh Film — Art and History, for upcoming programs on cinema, art, history, literature, and poetry, launching in early 2027.
+
+🤝 Support independent media by liking our videos, subscribing to Golden Simorgh, and becoming a monthly channel member. Your support helps preserve our independence and ensures the continuation of our programs.
+
+📧 Contact and support:
+Goldensimorgh2025@gmail.com]]></content:encoded>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LPoW_B0lkrg</guid>
+      <category>youtube</category>
+      <category>war</category>
+      <category>video</category>
+      <enclosure url="https://i1.ytimg.com/vi/LPoW_B0lkrg/hqdefault.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
+    </item>
+    <item>
+      <title>زمان انفجا.ر خشم ملت…</title>
+      <link>https://www.youtube.com/watch?v=6-dhvdT7BG0</link>
+      <description>#سیمرغ_طلایی #مهدی_مطهرنیا #دکتر_مطهرنیا</description>
+      <content:encoded><![CDATA[#سیمرغ_طلایی #مهدی_مطهرنیا #دکتر_مطهرنیا]]></content:encoded>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=6-dhvdT7BG0</guid>
+      <category>youtube</category>
+      <category>war</category>
+      <category>video</category>
+      <enclosure url="https://i3.ytimg.com/vi/6-dhvdT7BG0/hqdefault.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
+    </item>
+    <item>
+      <title>چگونه ترامپ ترمز تنگه هرمز را از دست تهرا.ن گرفت و به تنهایی کشید…</title>
+      <link>https://www.youtube.com/watch?v=NQBmewvn2Lo</link>
+      <description>#تنگه_هرمز #دونالد_ترامپ #سیمرغ_طلایی</description>
+      <content:encoded><![CDATA[#تنگه_هرمز #دونالد_ترامپ #سیمرغ_طلایی]]></content:encoded>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NQBmewvn2Lo</guid>
+      <category>youtube</category>
+      <category>war</category>
+      <category>video</category>
+      <enclosure url="https://i3.ytimg.com/vi/NQBmewvn2Lo/hqdefault.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>سیمرغ طلایی Golden Simorgh</dc:creator>
     </item>
     <item>
       <title>فیلمسازی با هوش مصنوعی Kling 4.0</title>
@@ -1385,6 +1404,111 @@ https://t.me/codingforai
       <category>video</category>
       <enclosure url="https://i3.ytimg.com/vi/2m4sVHU4R3U/hqdefault.jpg" length="0" type="image/jpeg"/>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Maryam Sadeghi</dc:creator>
+    </item>
+    <item>
+      <title>جدیدترین اخبار هوش مصنوعی که نباید از دست بدید!</title>
+      <link>https://www.youtube.com/watch?v=7ibK6amR3hc</link>
+      <description>شرکت OpenAI مدل GPT-6.3 Astra رو منتشر کرد؛ مدلی که حالا ویدیو رو واقعاً می‌بینه و صدا رو می‌شنوه، و خیلی‌ها میگن جهشی در حد GPT-7 هست. چند روز بعد هم Skydive رو معرفی کرد که با دستور صوتی، کامپیوترتون رو تقریباً لحظه‌ای کنترل می‌کنه. توی این ویدیو بهترین تست‌های یوتیوبرها از Astra (و جاهایی که جا موند)، Skydive، مدل‌های جدید مثل MiniMax M4 و Qwen4، Nano Banana 3، Gemini 4 Live و چند خبر جالب از رباتیک و خودروهای خودران رو مرور می‌کنیم. ⏱️ فصل‌های ویدیو:
+00:00 مقدمه
+00:41 GPT-6.3 Astra: مدلی که ویدیو می‌بینه
+01:27 Persistent Mode، پلن‌ها و قیمت
+02:03 بنچمارک‌ها و نقطه‌ضعف hallucination
+02:56 تست‌های مهندسی: FreeCAD و KiCad
+03:27 درک صدا و ویدیو
+04:42 بازی‌سازی با Astra
+05:03 جاهایی که Astra جا موند
+05:52 OpenAI Skydive: کنترل کامپیوتر با صدا
+07:30 MiniMax M4
+08:02 Qwen4 35B
+08:35 مدل‌های کوچک open-source
+09:15 Nano Banana 3 گوگل
+10:28 HappyWan علی‌بابا
+11:34 Unlimited SVG از Baidu
+11:57 SenseNova Realita
+12:34 Gemini 4 Live و Live Translate
+14:26 مدل‌های صوتی: Magenta RealTime 3 و Seed Audio
+16:18 Rivian: رانندگی خودکار و Claude
+16:56 رباتیک: Unitree
+17:54 Cursor حالا Grok Build شد
+18:40 جمع‌بندی
+
+📺 منابع تست‌ها و بررسی‌ها:
+AI Search – GPT 6.3 Astra just mogged everyone: https://www.youtube.com/watch?v=26Tp2ACyhsw
+AI Search – AI News (Astra, HappyWan, Nano Banana 3): https://www.youtube.com/watch?v=8lfNEwiC9z0
+AI Search – AI News (MiniMax M4, Qwen4, Gemini 4 Live): https://www.youtube.com/watch?v=QuMcMALeG8I
+Matt Wolfe – GPT-6.3 Astra is WAY Better Than I Expected: https://www.youtube.com/watch?v=SNiOGPa752Q
+Matt Wolfe – 5 Things That Blew My Mind This Week: https://www.youtube.com/watch?v=4jnAd8OTUCg
+Matt Wolfe – Did AI Just Break The Entire Internet?: https://www.youtube.com/watch?v=vWbrjkqwXkQ
+
+🔗 لینک ابزارها:
+GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/
+Skydive: https://openai.com/index/meet-skydive/
+MiniMax M4: https://www.minimax.io/blog/m4
+Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+Nano Banana 3: https://deepmind.google/models/nano-banana/nano-banana-3/
+HappyWan: https://www.happywan.com/
+Gemini 4 Live: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+Magenta RealTime 3: https://magenta.withgoogle.com/mrt3
+Unitree Robot Skills: https://github.com/unitreerobotics/unitree_robotskills
+
+
+#هوش_مصنوعی #اخبار_هوش_مصنوعی #GPT63 #OpenAI #Skydive #AINews #ChatGPT</description>
+      <content:encoded><![CDATA[شرکت OpenAI مدل GPT-6.3 Astra رو منتشر کرد؛ مدلی که حالا ویدیو رو واقعاً می‌بینه و صدا رو می‌شنوه، و خیلی‌ها میگن جهشی در حد GPT-7 هست. چند روز بعد هم Skydive رو معرفی کرد که با دستور صوتی، کامپیوترتون رو تقریباً لحظه‌ای کنترل می‌کنه.
+
+توی این ویدیو بهترین تست‌های یوتیوبرها از Astra (و جاهایی که جا موند)، Skydive، مدل‌های جدید مثل MiniMax M4 و Qwen4، Nano Banana 3، Gemini 4 Live و چند خبر جالب از رباتیک و خودروهای خودران رو مرور می‌کنیم.
+
+⏱️ فصل‌های ویدیو:
+00:00 مقدمه
+00:41 GPT-6.3 Astra: مدلی که ویدیو می‌بینه
+01:27 Persistent Mode، پلن‌ها و قیمت
+02:03 بنچمارک‌ها و نقطه‌ضعف hallucination
+02:56 تست‌های مهندسی: FreeCAD و KiCad
+03:27 درک صدا و ویدیو
+04:42 بازی‌سازی با Astra
+05:03 جاهایی که Astra جا موند
+05:52 OpenAI Skydive: کنترل کامپیوتر با صدا
+07:30 MiniMax M4
+08:02 Qwen4 35B
+08:35 مدل‌های کوچک open-source
+09:15 Nano Banana 3 گوگل
+10:28 HappyWan علی‌بابا
+11:34 Unlimited SVG از Baidu
+11:57 SenseNova Realita
+12:34 Gemini 4 Live و Live Translate
+14:26 مدل‌های صوتی: Magenta RealTime 3 و Seed Audio
+16:18 Rivian: رانندگی خودکار و Claude
+16:56 رباتیک: Unitree
+17:54 Cursor حالا Grok Build شد
+18:40 جمع‌بندی
+
+📺 منابع تست‌ها و بررسی‌ها:
+AI Search – GPT 6.3 Astra just mogged everyone: https://www.youtube.com/watch?v=26Tp2ACyhsw
+AI Search – AI News (Astra, HappyWan, Nano Banana 3): https://www.youtube.com/watch?v=8lfNEwiC9z0
+AI Search – AI News (MiniMax M4, Qwen4, Gemini 4 Live): https://www.youtube.com/watch?v=QuMcMALeG8I
+Matt Wolfe – GPT-6.3 Astra is WAY Better Than I Expected: https://www.youtube.com/watch?v=SNiOGPa752Q
+Matt Wolfe – 5 Things That Blew My Mind This Week: https://www.youtube.com/watch?v=4jnAd8OTUCg
+Matt Wolfe – Did AI Just Break The Entire Internet?: https://www.youtube.com/watch?v=vWbrjkqwXkQ
+
+🔗 لینک ابزارها:
+GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/
+Skydive: https://openai.com/index/meet-skydive/
+MiniMax M4: https://www.minimax.io/blog/m4
+Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+Nano Banana 3: https://deepmind.google/models/nano-banana/nano-banana-3/
+HappyWan: https://www.happywan.com/
+Gemini 4 Live: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+Magenta RealTime 3: https://magenta.withgoogle.com/mrt3
+Unitree Robot Skills: https://github.com/unitreerobotics/unitree_robotskills
+
+
+#هوش_مصنوعی #اخبار_هوش_مصنوعی #GPT63 #OpenAI #Skydive #AINews #ChatGPT]]></content:encoded>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7ibK6amR3hc</guid>
+      <category>youtube</category>
+      <category>ai</category>
+      <category>video</category>
+      <enclosure url="https://i4.ytimg.com/vi/7ibK6amR3hc/hqdefault.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>Maryam Sadeghi</dc:creator>
     </item>
   </channel>

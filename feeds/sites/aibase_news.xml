@@ -7,198 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:48:52 +0000</lastBuildDate>
-    <item>
-      <title>​Google Releases Nano Banana 3 Image Model: Slightly Weaker Single-Image Quality but Entering the Layer Era, Focused on Point-and-Edit</title>
-      <link>https://news.aibase.com/news/32800</link>
-      <description>Google has released the Nano Banana 3 image model, built on Gemini 3.6 Flash. It supports resolutions from 1K to 8K, transparent backgrounds, and layered export. In hands-on tests, its single-image polish and aesthetics still fall short of ChatGPT Images 2.6, but its fine-grained image editing and controllability stand out—it feels more like a simplified, natural-language version of Photoshop. The model supports object-level editing, transparent-channel PNGs, and 3- to 6-layer segmentation with editable layered SVG export. Chinese text rendering has also improved noticeably, and it offers a custom “@ style name” mechanism, making it easier to reuse visual guidelines across different assets. Local Editing and Lighting Recalculation In the revision editing interface, users can directly select individual elements in an image to replace, adjust, or delete them, keeping the scope of changes relatively controllable. When moving an object, the model can also automatically recalculate the lighting, shadows, and reflections in the surrounding environment, reducing the hassle of repeated trial-and-error generations. Viewpoint adjustments such as changing the camera position can infer unseen areas and maintain spatial relationships, but text and fine details may still contain errors and require manual review. After exporting layered SVGs through the API or Google Flow, designers can directly edit text and elements, reducing the cost of later rework. Pricing and Usage Recommendations Nano Banana 3 is priced at $1.50 per million tokens for input and $30 per million tokens for image output. Standard users can generate up to 4 images per batch, while Pro and Ultra subscribers can generate up to 10. Generated or edited content includes an invisible SynthID watermark and C2PA credentials. Based on hands-on testing, if you prioritize final-image quality, ChatGPT Images 2.6 may be the better first choice, or you can generate a base image first and then refine it. If you focus on multi-round revisions, transparent assets, or reusing fixed brand guidelines, Nano Banana 3 has already shown strong practical value.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32800</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1209/6393242592595874161997042.png" length="0" type="image/png"/>
-      <pubDate>Wed, 09 Dec 2026 07:12:24 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Tencent Hunyuan 3D Releases Hy3D PolyGen3.0: Generates Native Quad Low-Poly Models in as Fast as 15 Seconds</title>
-      <link>https://news.aibase.com/news/32801</link>
-      <description>Tencent Hunyuan 3D released the intelligent topology model Hy3D PolyGen3.0 on December 9. The flagship version and the fast flash version launched simultaneously, capable of generating high-quality native quad mid-to-low-poly models in as little as 15 seconds. The new version supports multimodal input, enabling one-click model generation from a single concept image or an existing high-poly model. It is now available on Tencent Games Asset Generation Platform LAP, AI creative agent Miora, film and TV creation platform WorkRally, Tencent Cloud TokenHub, and agent development platform ADP. Users can call the API through TokenHub or use it directly in Hunyuan 3D Studio. High-poly models often have millions of faces, and irregular topology makes them difficult to bring into engines. Traditional manual retopology of a single model often takes hours or even days. PolyGen3.0 provides two pipelines: image-to-low-poly and high-poly retopology. The former faithfully restores the proportions and structural transitions of the concept image, while the latter rebuilds the high-poly mesh according to a target face count, with form and details strictly aligned, outputting assets that can go directly into engines. Geometric spatial precision is increased to 4K, meaning 4096 levels per axis. Compared with 1024 levels in the previous generation, this is 4x finer in each direction and increases usable vertex positions by 64x, preserving thin edges, narrow gaps, and small chamfers. The face count limit is raised from 20,000 faces in the old version to 60,000 faces. Users can freely set tiers before generation to fit multiple LOD levels, and low-poly models also automatically complete component splitting. On the art specification side, the model incorporates 3D art standards into its algorithm. In five comparison cases, the quad face ratios all exceeded 80%, averaging 88.6%, while the old version averaged only 58.7% and fell as low as 19.8% in creature cases. Edge flow and face distribution are optimized simultaneously. In terms of version roles, flash completes topology in as little as 15 seconds, making it suitable for rapid concept testing; the flagship version unlocks full 4K precision and the 60,000-face limit, delivering final assets in 30 seconds. This upgrade continues the trend of 3D generation shifting from displayable models to engine-ready production assets.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32801</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1209/6393242698496493918564483.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 07:49:21 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google Antigravity Integrates Nano Banana 3, Transparent Assets and Precise Image Control Now Live</title>
-      <link>https://news.aibase.com/news/32802</link>
-      <description>Google announced the launch of the Nano Banana 3 image model in Antigravity, available to users with a personal Google account and usable without additional configuration. The model is invoked by a built-in image generation sub-agent, providing richer image quality, faster generation speeds, and clearer text rendering during the build process. Nano Banana 3 performs more reliably in multi-round iteration and subject consistency, making it easier for developers to gradually refine interface prototypes without disrupting the overall layout. Users only need to describe their requirements or reference existing images in the workspace, and the agent will automatically generate and place the assets into the project directory. One-Click Generation of Transparent Background Assets With Nano Banana 3 in Antigravity, users can directly generate app icons, empty-state illustrations, badges, or 2D game sprites with transparent backgrounds. This eliminates the tedious manual background removal process and greatly speeds up the preparation of front-end and game visual assets. In addition, users can extract subjects from existing images and save the resulting PNG files directly into project folders and components. This capability makes the connection between visual assets and engineering code smoother. Brand Guidelines and Precise Visual Control To keep visuals aligned with corporate design guidelines, users can pass existing app screenshots or brand visual reference images into prompts. Combined with specific color codes and designated font names, this helps banners, onboarding cards, and product illustrations fit the overall design system more closely. Whether creating new visual elements or extending an existing style, this workflow reduces the cost of repeated adjustments. For creators who want to quickly implement solutions during the build phase, both practicality and consistency are further enhanced.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32802</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1209/6393242887745393129645317.png" length="0" type="image/png"/>
-      <pubDate>Wed, 09 Dec 2026 08:01:40 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Developers Turn to Chinese Open Models, Coding Spending Share Soars from 4% to 34%</title>
-      <link>https://news.aibase.com/news/32803</link>
-      <description>According to The Wall Street Journal, as enterprises and developers expand their use of Chinese open models, OpenAI and Anthropic are facing pressure from diverted user demand. Although both companies’ own businesses are still growing, their models’ token usage share on the model aggregation platform OpenRouter has already declined. OpenRouter currently serves more than 15 million developers and enterprise users worldwide, and lets users compare and switch between models from multiple providers in a single interface. Its usage data has become an important barometer for tracking how developers are migrating in their model choices. Platform data shows that in early 2025, about 80% of tokens went to closed-source models such as Claude, ChatGPT, and Grok, while open models accounted for only about 20%. In 2026, this pattern reversed. OpenRouter’s annual report shows that in February this year, the token share of open models exceeded 50% for the first time, and among the top ten open-model vendors by token usage, Chinese vendors took seven spots. Coding workflows have become the core engine behind the surge in Chinese models. In the week of November 9 this year, Moonshot AI, Z.ai under Zhipu, and DeepSeek together captured 34% of OpenRouter’s coding-model spending, up sharply from about 4% in early December 2025. This shift reflects developers’ growing preference for strong cost-effectiveness and open weights in code generation and engineering deployment, putting leading closed-source vendors under more direct competitive pressure on model pricing, openness strategy, and developer ecosystem.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32803</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202405231159157322_2.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 08:08:23 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>New York State Makes a Big Move! Hochul Plans to Use AI to Advance Over 500 Reforms, Cutting Odd Rules Such as Telegraph Notifications</title>
-      <link>https://news.aibase.com/news/32805</link>
-      <description>New York Governor Kathy Hochul recently announced a plan to use artificial intelligence to advance large-scale regulatory reform across dozens of state government agencies as a way to streamline cumbersome procedures. According to draft documents disclosed to the media, New York State plans to implement 516 regulatory changes across 42 agencies, covering departments such as health, labor, transportation, financial services, and cannabis management, with a focus on clearing out outdated rules and unreasonable fees. Farewell to bizarre old rules and burdensome fees The outdated regulations slated for adjustment are quite a mixed bag. They include requiring paper photographs for check-cashing business license applications, appearance and grooming requirements for certain public officials, a requirement that people appear in person to appeal parking tickets at state universities, and even provisions that still allow notices to government agencies to be sent by telegram. At the same time, dozens of outdated fees are also being cleaned up, involving fees for the production and sale of frozen desserts, license applications, photocopying telephone directories, and cannabis cultivation permits. AI screens 18 million words of regulations to improve efficiency According to disclosures, New York State officials used AI to screen the state's 18-million-word body of laws and regulations, initially flagging items that need revision and then having experts from each department review them and add suggestions. This action, described as the largest state-level review of its kind in the United States, aims to promote government modernization. Hochul said she hopes to use cutting-edge AI tools to empower professionals, effectively improve administrative efficiency, and make it easier for businesses and ordinary residents to get things done.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32805</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201812181034240853_3.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:00:16 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Topping the List for Two Consecutive Years! ChatGPT Leads Apple's 2026 Annual Rankings as the Battle for AI Entry Points Heats Up</title>
-      <link>https://news.aibase.com/news/32806</link>
-      <description>On December 9, Apple officially released its 2026 U.S. App Store annual list of the most-downloaded apps and games, with OpenAI's ChatGPT topping the free iPhone apps chart for the second consecutive year, while Google 's Gemini jumped sharply from 10th last year to second. The two generative AI assistants took the top two spots, marking a key breakthrough for AI apps in the mainstream consumer market. In this year's top 10 free iPhone apps chart, the displacement effect of AI tools on traditional social and entertainment apps was especially pronounced. After ChatGPT and Google Gemini came TikTok (up one spot to third), WhatsApp, Google, Threads (down from second to sixth), YouTube (holding steady at seventh), Instagram, Gmail, and ByteDance's video editing app CapCut (10th), which entered the top 10 for the first time, while Google Maps, which ranked eighth last year, fell out of the top 10 this year. On the iPad free apps chart, ChatGPT also held steady at second, behind only YouTube. In addition, other category charts were also revealed: proxy tool Shadowrocket and drawing app Procreate topped the paid iPhone and iPad app charts, respectively; the top free games were Block Blast! and Roblox, respectively, while Minecraft took the top spot on both paid game charts. From an industry evolution perspective, leading AI chatbots surpassed household-name social platforms such as TikTok, WhatsApp, and Instagram in annual downloads for the first time, reflecting that generative AI has accelerated from an early technology novelty into a high-frequency, must-have daily infrastructure. In particular, Google Gemini's eight-place jump in one year reflects that competition for mobile large-model entry points is entering a white-hot stage.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32806</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202412271704350132_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:03:44 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>How much electricity does one AI query use? OpenAI real-world test: a typical request is only equivalent to watching TV for 15 seconds</title>
-      <link>https://news.aibase.com/news/32807</link>
-      <description>OpenAI released a new research report that, based on real user requests and data center operating data from July of this year, reveals the actual electricity and water consumption of ChatGPT and Codex. The report shows that the median electricity consumption for a typical AI request is 0.33 watt-hours, roughly equivalent to 15 seconds of TV playing, while the average is 2.9 watt-hours, about a little over two minutes of TV running. Big Differences in Power Use and the Truth About Water Use The average electricity consumption is much higher than the median, mainly because a small number of complex tasks take longer to process, pulling up the overall average. For example, the electricity used by a microwave running for 1 minute is enough for AI to handle about 51 typical requests. In terms of water use, a typical request directly consumes only 0.002 milliliters of water at the data center, with an average of 0.97 milliliters. If water used in power generation is included, the median water consumption per request at U.S. data centers is 0.91 milliliters, and the average is 11 milliliters. Software Optimization Reduces Consumption, but Overall Concerns Remain Thanks to software optimization, from March to July this year, the average electricity consumption per AI request dropped by 27%, and the average direct water consumption at data centers fell by 49%. However, this analysis covers only slightly more than a quarter of inference compute and does not include model training, API calls, chip manufacturing, or infrastructure. As the number of users and frequency of use continue to grow, AI's overall resource consumption could still rise further.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32807</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502061719384092_4.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:04:21 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>After Returning to the Helm with Only a $1 Annual Salary, What Signal Does Nvidia's Restructuring of Its Executive Compensation System Send?</title>
-      <link>https://news.aibase.com/news/32808</link>
-      <description>On December 9, Nvidia disclosed in its latest 8-K regulatory filing submitted after market close that it has cut the annual base salary of Jensen Huang, who has returned as president and CEO, to $1. The compensation arrangement will continue through the end of the company's fiscal 2028, drawing market attention at a sensitive moment when the industry is closely watching its delayed earnings release. According to details in the regulatory filing, following a decision by the board's compensation committee and with Huang's consent, his annual salary was formally reduced to $1 after deducting the amount required for employee benefit contributions. At the same time, through the end of fiscal 2028, Huang will no longer participate in any cash incentive plans, nor will he receive any new equity awards in the fiscal 2028 annual executive compensation review expected to take place in March 2027. This adjustment follows his brief departure from and return to the helm of the company, underscoring a governance posture in which the key founder is deeply aligned with the company's long-term value. While sharply reducing the CEO's personal cash compensation and new equity incentives, Nvidia also strengthened incentives for its core management team. The filing shows that the company granted a total of $15 million in stock awards to four executives, including General Counsel Tim Teter and CFO Colette Kress. In addition, because she served as interim CEO during Huang's brief departure, Kress received an additional $250,000 cash stipend and a special stock award worth $20 million. As a leading player in global AI computing infrastructure, Nvidia rolled out this executive compensation restructuring plan during the window of its delayed earnings release, sending a clear signal to capital markets that management is steadying the ranks and working together to overcome cyclical fluctuations, while further strengthening the execution and stability of its core executive team in the deep waters of AI computing competition.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32808</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202010261720420670_6.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:05:25 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>ChatGPT Tops US Free iPhone App Chart for Two Consecutive Years; Gemini Jumps to No. 2</title>
-      <link>https://news.aibase.com/news/32810</link>
-      <description>Apple has officially released the 2026 U.S. App Store annual download rankings. OpenAI's ChatGPT has once again topped the free iPhone apps chart, showing strong user loyalty. Google's Gemini followed closely, jumping sharply from No. 10 last year to No. 2, while TikTok moved up one spot to No. 3. AI Assistants Reshape the Rankings ChatGPT and Gemini taking the top two spots among free iPhone apps means AI chatbots have surpassed traditional social apps such as TikTok, WhatsApp, Instagram, and Threads in download popularity. The ranking changes also show that Threads fell from No. 2 to No. 6, YouTube held steady at No. 7, Google Maps, which ranked No. 8 last year, dropped out of the top 10, and ByteDance's CapCut entered the top 10 for the first time at No. 10. Highlights Across Multiple Platform Charts In the other charts, Shadowrocket took first place on the paid iPhone apps chart, while Minecraft swept the top spots for both paid iPhone and paid iPad games. Block Blast! topped the free iPhone games chart. On iPad, YouTube became the most popular free app, Procreate won the title of best-selling paid app, and Roblox ranked first among free iPad games.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32810</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202412271704353969_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:06:53 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google Opens Up Multi-Model Ecosystem for Enterprise AI Agents, Integrates Claude and OpenAI to Reshape Competition for Office Entry Points</title>
-      <link>https://news.aibase.com/news/32811</link>
-      <description>On Wednesday, December 9, Google officially launched its Gemini intelligent agents for enterprises globally. While the product supports access to Google's own Gemini models, it also breaks down ecosystem barriers by allowing enterprise users to connect directly to Anthropic's Claude models and OpenAI's models. The goal is to use an open architecture to capture the core gateway for enterprise AI applications. First announced in October this year, this Gemini intelligent agent focuses on cloud-based asynchronous processing and complex multi-step task handling—even if employees turn off their local computers, cloud tasks can continue to run. At the model orchestration level, Google has adopted a pragmatic multi-model parallel strategy. Anthropic's Claude models are already available simultaneously, and OpenAI models will be integrated in preview form starting next week. The agent can automatically match and select the optimal underlying model based on specific business needs. In terms of ecosystem integration, the intelligent agent is not only deeply embedded in Google's own Workspace productivity suite, but also broadly connects with mainstream enterprise software such as Microsoft 365, Salesforce, and Slack, enabling cross-platform workflow collaboration. As enterprise AI accelerates its evolution toward “agent execution,” Google is supporting competitors' underlying models, downplaying the battle over any single model, and instead strengthening its platform value as a central hub for enterprise workflow orchestration. This move shows that even if the underlying compute and model capabilities do not all come from Google, the company is still trying to solidify its leading position in the enterprise AI market through application-layer integration.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32811</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202312070835429226_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:10:30 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>HappyWan Enters the Fray, Igniting the Video Generation Race; Volcano Engine Denies Pressuring Customers with Seedance 3.0 First-Release Rights</title>
-      <link>https://news.aibase.com/news/32814</link>
-      <description>On December 8, Alibaba officially released its large video generation model HappyWan. Several creation platforms, including LibTV, TapNow, OiiOii, and Dreamina, were among the first to integrate it, further intensifying competition in the multimodal video generation race. As the new model is deployed, the contest over large-model ecosystem distribution and customer channels has also emerged. Some reports noted that around December 6, Volcano Engine was reported to have sent notices to more than 20 platform customers in China and abroad, requiring them to make an “either-or” choice regarding model integration: if they participated in the first release or actively promoted HappyWan, they might lose first-release rights and preferential discounts for subsequent new versions such as Seedance 3.0. Subsequently, the overseas leak post was deleted by its author. Some Alibaba Cloud sales staff and industry insiders said that downstream application platforms generally prefer to integrate multiple models in parallel and do not want to be forced into an either-or, exclusive choice among underlying model vendors. In response to market rumors, the Volcano Engine sales manager responsible for the Seedance series gave a clear response on December 9, saying that customer-facing API services for Seedance series models follow a unified open strategy and that there is no so-called “first-release right” for specific customers. Therefore, there are also no exclusive requirements based on Seedance 3.0 first-release rights. Currently, AI video generation technology is accelerating its penetration into commercial application platforms, and competition among leading cloud vendors and model developers to seize entry points to high-quality creation platforms and build multimodal ecosystem barriers is becoming increasingly fierce.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32814</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202308251725213793_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:44:49 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Qwen and Alibaba Health Reach Strategic Partnership, Will Be First to Integrate Self-Operated Supply Chains for Medicines, Medical Devices, and More</title>
-      <link>https://news.aibase.com/news/32815</link>
-      <description>On December 10, Qwen announced a strategic partnership with Alibaba Health to deepen collaboration in areas such as pharmaceutical supply, AI health assistants, and the health device ecosystem. According to the announcement, Alibaba Health's self-operated supply chain and fulfillment capabilities will be the first to be integrated into Qwen, supporting medicine and medical device purchasing services, so that users can purchase medicines, health supplements, and medical devices from Alibaba Health Pharmacy directly through conversation. Currently, more than 40 million users ask health-related questions on Qwen every month. Since the beginning of this year, Qwen has successively integrated five authoritative medical knowledge bases, including the People's Medical Publishing House professional medical knowledge base, and launched "Health Records," which supports recording medical history, allergy history, and connecting health data from smart devices to form users' personalized health memory and provide personalized health analysis. Alibaba Health has long-standing and deep experience in healthcare services and is deeply engaged in pharmaceutical supply and service fulfillment. It has built an integrated fulfillment system covering both local, on-demand delivery and nationwide delivery, which can meet chronic disease users' recurring medication needs as well as families' urgent medication needs. At a previous earnings briefing, Alibaba Health disclosed that it had already entered into in-depth cooperation with Qwen to provide Qwen users with more professional medical Q&amp;A services. After the two sides deepen their cooperation, Alibaba Health's self-operated medicine and medical device purchasing service will be the first to launch on Qwen. Combined with Qwen's user segmentation and memory mechanism, it will provide users with targeted medicine recommendations and purchasing services. In the future, Qwen and Alibaba Health will also jointly build an AI health assistant that, based on family and personal health records, provides users with proactive health services such as vaccination reminders and interpretation of abnormal health checkup indicators. At the same time, the two sides will also explore directions such as first launches of new drugs and the health device ecosystem, continuously creating more personalized AI health services.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32815</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202608141616493935_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 02:19:09 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google launches Gemini Minis: Colorful mini assistants coming to Workspace</title>
-      <link>https://news.aibase.com/news/32816</link>
-      <description>Google announced on Wednesday a major upgrade to its enterprise Gemini products and introduced a new set of AI sub-agents called “Minis.” These assistants have cute, colorful, rounded-block-like characters and can collaborate with users across various apps in Google Workspace to help them complete everyday tasks. Users can delegate work to these Minis with a simple prompt. Google says personal Minis will operate as dedicated extensions of a user’s Gemini agent. They use the user’s existing account credentials, access only the systems and data the user authorizes, and interact only with that user. This design lets users split complex projects into multiple parallel workflows and assign long-running tasks to various connected tools. Unlike many AI assistants, Minis will also have their own email addresses and Google Drive accounts. Jamie de Guerre, senior director of product management for Google Cloud AI, told reporters that this means users can work alongside these AI assistants much as they would with human colleagues. Minis will be available in personal and team versions. The personal version can serve as a dedicated assistant for a single user; the team version is positioned as a “collaborative colleague” that can hand off tasks between different systems and ostensibly handle cross-system workflows for multiple users. Minis is undoubtedly the most visually appealing feature in Google’s announcement, but it is only part of the company’s broader plan to integrate Gemini agents more deeply into Workspace. Google first introduced Gemini agents in October this year, and their capabilities have now been significantly enhanced. The agent can work not only across Google platforms and third-party apps such as Slack, but also reason over internal company data, learn from past work, and follow the policies and data restrictions in each app. One of the more notable features in this update is multi-model orchestration. Users can choose different AI models for different tasks. Google says that by matching the right model to each step of the work, users’ context, skills, and governance controls can remain intact as models continue to evolve. If users do not want to manually select a model each time, they can enable automatic mode, and Gemini will determine which model is most efficient for a given task. Google’s launch of Minis also continues a trend among Big Tech companies of giving AI agents cute personas. Earlier, Meta launched Muse avatars this summer, and...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32816</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1210/6393249502103057417900692.png" length="0" type="image/png"/>
-      <pubDate>Thu, 10 Dec 2026 02:23:53 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>No Cloud Upload Needed: WhatsApp Introduces an On-Device Small AI Model to Tackle Chat Screenshot Storage Anxiety</title>
-      <link>https://news.aibase.com/news/32818</link>
-      <description>According to tech media outlets Neowin and WABetaInfo on December 9, 2026, WhatsApp is developing a new on-device AI-based storage management feature in its Android beta (version 2.26.49.1). It is designed to help users automatically identify and bulk clean up redundant screenshots accumulated during chats, thereby efficiently freeing up phone storage. The core technical highlight of this feature lies in its lightweight and localized deployment. WhatsApp will add a “View Screenshots” entry to the app’s “Storage Management” section. Using a built-in small on-device AI model, it will scan the local media library and accurately distinguish screenshots from regular photos and videos. After the scan is complete, the system will send users a notification, support sorting screenshots by date or file size, and provide options to keep selected items or delete them all in one tap, eliminating the cumbersome process of searching through different chat windows one by one. On the privacy and security front, because AI inference runs entirely locally on the user’s phone, no image data needs to be uploaded to cloud servers, effectively balancing automation efficiency with personal data privacy protection. Prior to this, WhatsApp had already rolled out intelligent features such as scam message alerts. Currently, this on-device AI screenshot cleanup tool is still in an early internal development stage and has not yet been made available to regular beta users. Its official launch date and plans for iOS adaptation have also not been announced. As on-device small-model inference capabilities mature, seamlessly embedding lightweight AI into high-frequency apps to address basic experience pain points such as storage redundancy is becoming an important technological evolution direction for mainstream social platforms seeking to improve product utility.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32818</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1210/6393249609411744367345270.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 02:41:40 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Anthropic Launches Explore Page: One-Click Remix of Ready-Made AI Tools, No More Reinventing the Wheel</title>
-      <link>https://news.aibase.com/news/32819</link>
-      <description>On December 10, Anthropic announced the launch of the Explore beta page, where users can browse AI tools built by others with Claude and remix them to quickly create versions tailored to their own needs. The feature centers on a "Make your own" experience: after finding a suitable project, users can click a button to create a private copy, then have Claude adjust it as needed, eliminating the repetitive work of building from scratch. Dedicated Enterprise Access and Public Gallery In enterprise settings, Team and Enterprise customers have a dedicated Explore page, where admins can pin frequently used, practical tools to the top so everyone can access them at any time. In addition, Explore has a public page featuring a curated collection of works from Anthropic employees and invited creators. It can be browsed without signing in, but remixing a project into your own version requires signing in to a Claude account. Internal Collaboration Origins and Launch Scope This mechanism comes from an internal Anthropic habit. For example, Claude Code began as a short demo that an engineer sent to colleagues to try, and only later evolved into an official product. Explore is currently in beta and is available on the web and on desktop, including the Mac app. It is enabled by default for Team plans, while Enterprise plans require an owner to enable it manually. The public page is not yet available in the EU and the UK.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32819</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1210/6393249643595819223127469.png" length="0" type="image/png"/>
-      <pubDate>Thu, 10 Dec 2026 02:47:27 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Ant Digital Technologies launches Xinglan Plan 2.0: Opens Agent Factory, Further Expands AI Ecosystem</title>
-      <link>https://news.aibase.com/news/32820</link>
-      <description>As AI accelerates its move into the industrial frontline, Ant Digital Technologies' AI ecosystem continues to expand. At the second Ant Digital Technologies Ecosystem Partner Conference today, reporters learned that in the year since the launch of the Xinglan Plan, more than 100 partners have joined Ant Digital Technologies' AI ecosystem, jointly implementing nearly 1,000 AI projects across 38 industries, including banking, insurance, power, automotive, retail, and new energy. How to bring AI truly into core business scenarios and continuously deliver results has become a central challenge in the intelligent upgrade of industrial AI. Based on real-world practice, Ant Digital Technologies' answer is the Agent Super Factory. It is understood that Ant Digital Technologies' Agent Super Factory is an Agent Infra platform that supports enterprises in producing and managing agents at scale. Like an industrialized production line, it can compress the launch cycle of agent projects from months to hour-level delivery. For complex scenarios, Ant Digital Technologies' FDEs (Forward Deployed Engineers) also go deep into frontline scenarios, work with enterprises to identify high-value use cases, and drive rapid validation and large-scale deployment of solutions. At present, Ant Digital Technologies' Agent Factory and FDE practices have been implemented and proven in finance, energy, retail, and other industries. In the energy industry, Linyang and Ant Digital Technologies jointly built a digital trading team composed of seven agent clusters, enabling full-chain AI operations with human confirmation for power trading. This has boosted workforce efficiency by more than 5 times and increased revenue at new energy power stations by more than 20%. In banking, Ant Digital Technologies and Bank of Hangzhou built an operations agent expert team covering customer insights, product marketing, and customer operations. With this agent team, the average number of customers served per account manager rose from 200 to as many as 1,000, enabling more ordinary customers to enjoy refined services. “Large models are the raw material; deep industry understanding is what determines how far AI can go in real business,” said Zhao Wenbiao, CEO of Ant Digital Technologies. As AI becomes more deeply integrated with business scenarios, no single company can cover all the deep needs of every industry. Ecosystem partners rooted in industry scenarios will become an important force in driving...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32820</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <pubDate>Thu, 10 Dec 2026 03:43:25 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 11:27:10 +0000</lastBuildDate>
     <item>
       <title>No Need to Wait Another Two or Three Years! Unitree's Wang Xingxing's Latest Prediction: The GPT Moment for Embodied AI Is Approaching</title>
       <link>https://news.aibase.com/news/32821</link>
@@ -1204,6 +1013,198 @@
       <category>tech</category>
       <category>aibase_news</category>
       <pubDate>Wed, 16 Dec 2026 09:08:54 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>ElevenLabs Releases ElevenCreative MCP, Bringing Audio and Image Generation Capabilities to ChatGPT</title>
+      <link>https://news.aibase.com/news/32942</link>
+      <description>On December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT , allowing users to directly generate music, sound effects, character voiceovers, and images within conversations where they write app or game code, with the results appearing instantly in the chat. Apps and games traditionally built by AI chatbots often lack audio and visual assets and need to be supplemented later with external tools, whereas this connector enables code generation and multimodal asset creation to advance in parallel. In actual testing, developers validated this workflow with a browser-based robot parkour game: the robot traverses neon rooftops, leaps over firewalls, and collects data chips. ChatGPT generated the game title screen, robot, and city skyline assets, paired with a synth-style soundtrack, sound effects such as jumping and collisions, and three lines of robot voice, while simultaneously completing the game code writing. All generated content is mapped to ElevenLabs' internal editable canvas “Flow,” where each sound and image appears as an independent module, allowing a single module to be adjusted and regenerated separately without affecting the rest. In testing, this feature was used to speed up the soundtrack tempo. The onboarding process requires only account authentication: users can find ElevenCreative in the ChatGPT app directory, and after connecting, simply log in to their ElevenLabs account to use it, with no need to configure an API key or deploy a server themselves. The connector can call ElevenLabs' speech, music, and sound effect models, as well as more than 50 image and video models. ElevenLabs was founded in 2022 by Mati Staniszewski and Piotr Dąbkowski. Its product line covers text-to-speech, music and sound effect models, as well as ElevenAgents for voice agents and ElevenCreative for media production. As native multimodal connectors are embedded into conversational development interfaces, AI-assisted creation is evolving from single code output to end-to-end interactive prototypes.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32942</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202611131045429800_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 01:07:34 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Meta launches Muse beta for U.S. smart glasses, supports custom wake words and continuous cross-device conversations</title>
+      <link>https://news.aibase.com/news/32944</link>
+      <description>Meta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in September this year and letting wearers interact with the assistant through natural voice. Compared with the multimodal and conversational assistance already available on the glasses, Muse enhances personalization, cross-device conversation continuity, and third-party service connections: users can set a custom wake word for Muse , access conversation history from other devices, and identify available connectors, while using the glasses' camera and microphone to complete tasks in the background for users to review. This covers scenarios such as personalized workout guidance, diet logging, booking services, and browsing products to buy, but accessing sensitive information still requires unlocking a phone. Even as wearable interaction becomes smoother, controversy over secret filming, recording without consent, and harassment involving smart glasses is still brewing; Meta has updated the glasses' mechanism so that if it detects tampering with or obstruction of the LED recording light that indicates the camera is on, the camera is disabled. In addition, according to BBC reports, employees on an outsourced AI training team for Meta have reported having to review sensitive or even explicit videos containing sex, nudity, and bathroom scenes, and the US lawsuits prompted by those disclosures are still moving forward. As agents extend toward autonomous background execution, how wearable devices can improve the experience while upholding privacy and data compliance safeguards remains a real issue the industry continues to face.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32944</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202611060946405299_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 01:10:17 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Anthropic in talks to raise about $17 billion to buy Nvidia chips; supplier investment in customers' circular financing raises concerns</title>
+      <link>https://news.aibase.com/news/32945</link>
+      <description>A "you invest in me, I buy from you" deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was in talks to raise about $17 billion (about RMB 114.1 billion) to buy chips from Nvidia. The lenders involved include Blackstone, Apollo Global Management, and Goldman Sachs; all three are currently in negotiations, and the deal is expected to be finalized early next year. This money is not an isolated move, but part of Nvidia's $500 billion (about RMB 3.36 trillion) financing platform. The platform was launched in August this year by Nvidia together with six financial institutions, including Goldman Sachs, Apollo, and Blackstone, aiming to raise more than $500 billion in external funding for AI infrastructure based on its hardware. Jensen Huang has said the company can provide backstop guarantees for up to 25% of the deals. The hidden concern of "circular financing" When a supplier invests in a customer and the customer then buys its products, this arrangement makes investors worry about "circular financing." A few figures may illustrate this concern: When Anthropic went public last month, Nvidia was one of seven companies participating in its private placement, subscribing about $10 billion; the total size of that private placement was $26 billion. Anthropic has disclosed about $895.4 billion (about RMB 6.01 trillion) in future purchase commitments, with the vast majority directed toward computing and AI infrastructure. This is also not the first time it has raised financing to buy chips. In October this year, Bank of America, Blackstone, Citigroup, and Morgan Stanley agreed to provide it with $63 billion (about RMB 422.8 billion) in financing, specifically for purchasing Broadcom's AI chips and networking equipment.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32945</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202310180948538535_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 01:17:39 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Adobe introduces a global toggle allowing users to disable generative AI, initially covering Photoshop and Lightroom</title>
+      <link>https://news.aibase.com/news/32946</link>
+      <description>Adobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop (requires updating to 28.1), as well as Lightroom Classic (16.1) and desktop and web Lightroom (10.1). Users simply need to uncheck “Enable generative AI features” in the “Generative AI” menu under “Settings” to disable grayed-out options such as “Generative Fill,” “Generative Remove,” and “Generative Expand,” while non-generative AI features such as Select Subject and Masking remain fully usable. Previously, The New York Times called on freelance photographers to stop using the latest version of Photoshop that includes AI features, and photographers and creators also called for an opt-out on Threads. This stems from the fact that current labels and metadata can only indicate that an image was edited with AI, making it hard to distinguish which specific areas were modified. According to the plan, the toggle will expand to Illustrator and InDesign in January and roll out to Premiere and After Effects in the spring; over the coming months, Adobe will also standardize AI feature naming, improve disabled-state indicators, and advance per-feature generative AI disabling as well as enterprise-level centralized controls. Although Generative Fill ranks among the top five most-used features in Photoshop and about one-third of Lightroom users are using generative AI, CEO Anil Chakravarthy recently acknowledged that AI poses friction in some creative niches. As creators become increasingly sensitive about authenticity and copyright traceability, offering more granular control has become a key step for creative software to balance efficiency and trust.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32946</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/201811151639122391_16.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 01:21:07 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI's Computer-Controlling AI Skydive Meets an Open-Source Alternative: Developer Reverse-Engineers Freefall in 30 Minutes</title>
+      <link>https://news.aibase.com/news/32947</link>
+      <description>Less than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall, a free, open-source macOS alternative, in under 30 minutes. Skydive can take over a computer on command. According to official claims, it is up to 17x faster in default mode and up to 26x faster at its fastest, with more than 300 clicks per minute, but it consumes a lot of credits. Freefall is not tied to Skydive's GPT-6.1 Terra model and can connect to any model, including Claude, Gemini, OpenRouter, and others. It also does not require a ChatGPT Pro subscription costing over $100 per month. Technical Details and Safety Switch Freefall uses Python for its backend, and its frontend is a native macOS app built with Swift/SwiftUI. It uses Apple's ScreenCaptureKit to capture screen changes, adds timestamps, and streams them together with voice transcription snippets into an AI planner; the planner generates mouse and keyboard commands one at a time and executes them immediately. A separate decision model determines whether the task is complete and whether there is any risk. Deployment requires macOS 14 or later and Python 3.11 or later. It has a built-in emergency stop switch: pressing Esc twice within one second terminates all operations; API keys are stored in the Keychain, and it claims not to collect telemetry data. Freefall has been open-sourced on GitHub, has gained 18,300 stars, and there are already 6 similar alternatives.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32947</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1217/6393309622651814981089842.png" length="0" type="image/png"/>
+      <pubDate>Thu, 17 Dec 2026 01:24:02 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI says the rate at which top websites block ChatGPT agents has fallen by more than half, and it is promoting trust signals to help them get through</title>
+      <link>https://news.aibase.com/news/32948</link>
+      <description>A bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI's head of applications platform, revealed that over several weeks in November, the rate at which the internet's top 1,000 websites blocked its bots "fell by more than half," and more site owners loosened their stance. The blocking is not without reason. More and more people are authorizing ChatGPT and Meta's Muse to shop, book, and fill out forms for them, but websites worry about bots scraping copyrighted content and customer data leaking out. Amazon, eBay, and United Airlines have outright banned third-party agents, sharply limiting what these tools can do. Coates described this as a delicate moment: agentic browsers are still very new, while blocking infrastructure has already been in service for a decade, which in turn is hampering legitimate activity. Handing bots a "letter of introduction" OpenAI's solution is to convince websites that a visiting AI really has been authorized by a real person. The company is developing a way to send out a signal that "the agent has been authorized by a real ChatGPT user and is being used for legitimate purposes such as shopping." Coates said it needs to find a way to send out "trust signals" so that companies with high exposure to fraud risk can also adopt the technology at low risk. One specific path is to team up with his former employer Shopify to discuss introducing a "human-in-the-loop" approval mechanism to prove the user has explicitly consented, so actions like checkout can be completed. These efforts come as AI shopping bots heat up: McKinsey estimates that by 2030, such bots will generate $1 trillion in U.S. economic activity. OpenAI is also considering a 2027 IPO, and some executives have discussed filing listing documents as early as late February.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32948</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202304261750583758_2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 01:34:27 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Optimus Reportedly to Provide Cleaning Services for Cybercab in 2027; Musk Responds '100 Points'</title>
+      <link>https://news.aibase.com/news/32949</link>
+      <description>Tesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cybercab at private Supercharger stations in 2027, and Musk later replied “100 points.” This interaction shows that Optimus’s application boundary is expanding from factory and home scenarios to the daily operations and maintenance of Robotaxi fleets. In conjunction with supporting infrastructure progress, Tesla’s official charging account previously announced the launch of two private Supercharger stations in Austin, Texas, dedicated to Robotaxi fleets, with a total of 120 enclosed managed parking spaces, restricted to Robotaxi use only; the Robotaxi Hub next to the Texas Gigafactory was completed in March 2026 and is used for parking and maintaining Cybercab and Model Y Robotaxi. Building permit documents show the site is equipped with an equipment inspection system, Supercharger cabinets and chargers, and a dedicated “cleaning robot.” In addition, Tesla Vice President of Vehicle Engineering Lars Moravy revealed in October this year that the company plans to use Optimus to complete the plugging and unplugging of Robotaxi charging guns before the fully automatic wireless charging system is officially put into use. In terms of production capacity and AI training, Musk said Tesla has started early production of Optimus at the Fremont factory. A brokerage research report pointed out that Tesla is using the “Optimus Academy” to train robots to perform diverse tasks and continuously iterate AI, and is expected to launch a practical and mass-producible robot in the fourth quarter of 2027.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32949</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202312131119503761_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 02:05:51 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Meta Sets Limits on Employee AI Use: Five Job Categories to Implement a Token Budget System</title>
+      <link>https://news.aibase.com/news/32950</link>
+      <description>Meta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage costs. According to an internal memo released on Wednesday by Meta CTO Andrew Bosworth and VP of Engineering Pedro Canahuati, the company will assign different token budgets based on employee roles and divide employees into five categories: Engineering, Product and Design, Hardware, Data and Research, and General Business. The memo specifies that employees in the same category will receive the same monthly token usage quota, regardless of which specific Meta business unit they belong to. However, the exact monthly quotas for each category have not yet been finalized. This arrangement means Meta is trying to standardize internal AI resource usage through role classification and quota management. As generative AI continues to expand in work scenarios such as code development, product design, and data analysis, token consumption has become an important cost variable for enterprises deploying AI. Meta's move also reflects how large tech companies are gradually shifting from encouraging employees to use AI toward refined management that balances application efficiency with cost control.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32950</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202605060956253111_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 02:12:10 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Report: OpenAI Discusses Filing IPO Documents as Early as Late February Next Year: Aiming for Spring Listing, Valuation May Exceed $1 Trillion</title>
+      <link>https://news.aibase.com/news/32951</link>
+      <description>OpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, paving the way for a spring listing. But people familiar with the matter stressed that management is still weighing multiple timelines and options, and that plans could change at any time if the macroeconomic environment or stock market sentiment shifts. This is not the first such rumor. In June this year, OpenAI confidentially filed IPO documents with regulators, about a week later than rival Anthropic; the latter listed successfully last month, while OpenAI chose to hold off in the summer. Last week, Business Insider also reported that OpenAI had privately signaled to Wall Street that it was aiming for an IPO in the first half of 2027. From User Acquisition to Revenue A listing would prompt outsiders to re-examine its business model. Early on, ChatGPT built a large consumer base through its free tier, hoping to monetize through advertising; as Anthropic gained a foothold with enterprise customers, OpenAI also shifted its focus toward enterprise. In early December, President Greg Brockman told employees that they should treat "time-discounted revenue" rather than user growth as the core metric.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32951</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502061719358642_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 02:17:36 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>From Can't Be Broken Up to Can Be Turned Off: Google Accepts a $1 Billion Fine, Campus Search Gives AI More Freedom</title>
+      <link>https://news.aibase.com/news/32952</link>
+      <description>Google once insisted that AI and search were "deeply integrated and inseparable." Now it has agreed to provide schools with search that does not include AI chat features. According to Bloomberg, Google reached a settlement with the U.S. Federal Trade Commission (FTC). In addition to paying a $1 billion fine (about RMB 6.707 billion), it will also let parents and schools choose to turn off AI tools themselves. The conflict was sparked on school campuses. Google's low-cost Chromebook laptops are the most widely used devices in U.S. K-12 schools. At the start of the new school year, Google enabled the Gemini bot by default for some students on Google Classroom, the platform teachers use to assign homework, catching schools off guard. In November, Google announced that AI tools would be off by default for student accounts, but if schools wanted to keep using search, they had to accept the built-in AI as well. This bundling drew criticism from political circles, parents, and even Google's own employees, and dozens of lawmakers called for an investigation. $1 Billion Fine Sets a Record On the 16th, the FTC filed a complaint with a federal court in California, accusing Google of failing to adequately inform parents and schools before launching its AI tools last year, in violation of the federal law protecting children's online privacy. The complaint said Google enabled Gemini by default for children under 13 without explaining how it would handle children's personal information or giving parents oversight tools, "breaking its own promises and breaking the law." The fine is the largest since the U.S. Children's Online Privacy Protection Act took effect. The law requires online service providers to obtain parental consent before collecting, using, or disclosing information from children under 13. Google said in an official blog post that Gemini for schools will be off by default, and that it will continue to provide management features and notifications to parents and schools.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32952</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151642405924_25.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 02:31:15 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Meta Plans to Set Monthly Caps on AI Tokens for Employees by Role, Effective January Next Year</title>
+      <link>https://news.aibase.com/news/32953</link>
+      <description>To control internal spending, Meta is preparing to put the brakes on employees’ AI usage. According to The Information, an internal company memo shows that starting in January next year, it will set monthly limits on full-time employees’ AI token usage. The plan was proposed in the memo by Meta CTO Andrew Bosworth and VP of Engineering Pedro Canahuati. Quotas depend only on job category, not department: Meta divides roles into five categories—engineering, product and design, hardware, data and research, and general business—and employees in the same category get the same monthly token quota. However, management has not yet finalized the specific quota for each category. The two executives said that as AI becomes more widely used internally, Meta needs a clearer picture of where the money is going, and hopes to manage token usage to keep costs under control over the long term without slowing down work. Meta isn’t the only one trying to save money The limits come against a backdrop of internal usage soaring since the start of the year. Meta had previously encouraged employees to use AI; to show they were good at it, some even competed on internal leaderboards over who consumed more tokens, sparking a “token farming” trend. Meta isn’t the only one putting the brakes on AI usage. Tesla had engineers spending thousands of dollars a week on AI, and in July it set a cap of $200 (about 1,342 yuan) per person per week; anything over that must be approved separately. Salesforce also had employees spending thousands of dollars, and in November it introduced limits, with per-person monthly caps ranging from $100 to $1,000 (about 671 to 6,712 yuan) depending on role. Amazon, Cisco, Adobe, Walmart, and Uber also restricted employee AI use this year.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32953</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202605060956253111_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 03:00:50 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Tencent Hunyuan Releases Hy Image 3.5: Overall capability improves by over 30% vs. preview; 2K images at RMB 0.20 each</title>
+      <link>https://news.aibase.com/news/32954</link>
+      <description>Tencent Hunyuan officially released Hunyuan Image 3.5 (Hy Image3.5) on December 17. Positioned as a highly cost-effective professional-grade image generation model with precise editing capabilities, it focuses on controllable and editable professional workflows. The model supports text-to-image and image-to-image, allows up to 5 reference images per upload, supports multiple aspect ratios and up to 2K resolution, and enables continuous creation and editing based on historical context. It is designed for scenarios such as commercial posters, series storyboards, UI design, e-commerce assets, Live2D, and 3D game effects. Image-to-image focuses on multi-turn consistency, preserving people, products, and brand elements more faithfully, keeping previous edits effective, and preventing image quality from degrading with each turn. Text-to-image strengthens semantic understanding and realism. Three new capabilities are added: transparent generation, image set generation, and visual referring. These respectively correspond to directly outputting assets with an Alpha channel and high-precision cutouts, directly outputting style-consistent image sets, and defining edit areas with boxes, brush strokes, and arrows. Blind GSB tests by hundreds of Tencent designers show that the official version improves overall capability by more than 30% over the previous Hy Image3.5preview. Chinese text-to-image improved by 20%, Chinese image-to-image by 27%, and multi-turn generation consistency by nearly 50%. It is in China's top tier, significantly ahead of Kling Image4.0, on par with Seedream5.5, and still behind GPT-Image-2.6. 2K images are priced at RMB 0.20 per image on the Tencent Cloud API, with charges only for output images, the lowest among models with comparable capabilities. The model is now available in applications including Yuanbao, WorkBuddy, Miora, Tencent Miaosi, ima, WorkRally, OnSolo, and LAP Lapu, with its API also launched on Tencent Cloud TokenHub, MPS, and Cloud Video on Demand (VOD). In Agentic creation combined with language models, finished images can be decomposed into structured intermediate artifacts such as alpha channels, normal maps, and depth maps, supporting poster layer decomposition and interactive game effects. The model supports creation instructions in more than 10 languages, including English, Japanese, Korean, and French, and accurately renders text in images, continuing the trend of AI image generation shifting from "direct output" to...</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32954</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1217/6393310248714346046003627.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 03:08:18 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Google Adds Music and Multiple Narrators to Gemini Notebook Audio Overviews: Immersive Beta Now Live</title>
+      <link>https://news.aibase.com/news/32955</link>
+      <description>Boring reports and class notes can now be turned into “private programs” narrated with music and multiple voices. On December 16, Google launched a beta of “Immersive Audio Overviews” for Gemini Notebook, adding music and sound effects to the original experience and supporting customizable multiple narrators, languages, and accents. The classic “Deep Dive” and “Brief” formats remain available. Google says that since Audio Overviews launched, users have created more than 250 million of them to learn about and understand complex topics that are closely relevant to them. The new format lets users create a personalized experience according to their own learning habits. The system recommends a program format based on the source materials provided by the user, helping people get started quickly, while also allowing customization. For example, it can turn vocabulary notes into a language course, transform obscure reports into plain-language explanations, and turn class notes into a content-rich documentary. Rolling out in batches over the coming weeks This new feature will roll out gradually over the coming weeks to eligible individual consumers, as well as Workspace and enterprise/education accounts. The latter two categories are limited to users aged 18 and older, and it will be available on both web and mobile. Audio Overviews is a popular feature of Gemini Notebook: it turns documents uploaded by users into conversational audio, letting people “listen to” and understand complex materials while commuting or doing chores. The addition of background music and multiple narrators takes this listening experience one step further toward a well-produced podcast.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32955</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1217/6393310370639310183198796.png" length="0" type="image/png"/>
+      <pubDate>Thu, 17 Dec 2026 03:28:37 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Replit Acquires Open-Source AI Coding Agent Cline: Buys 17-Person Team for About $110 Million</title>
+      <link>https://news.aibase.com/news/32956</link>
+      <description>Cline is an open-source AI programming agent released as a VS Code extension, licensed under Apache 2.0, with approximately 6.25 million installs in the VS Code Marketplace and more than 100,000 developers using it every day. Now, the company behind this tool has been acquired by AI programming unicorn Replit. According to a December 17 report by The Information, Replit President Michele Catasta has confirmed the acquisition to the outlet and called it the company's largest deal to date. The transaction value is close to Cline's most recent valuation of $110 million (about 738 million yuan). Consideration of $6.5 million per person The Cline team has only 17 engineers and researchers. Based on the $110 million valuation, Replit effectively paid about $6.5 million (about 43.627 million yuan) in stock per person. The term "consideration per person" here refers to the total price paid by the acquirer divided evenly among each employee. Replit itself is no small player: as an unlisted unicorn valued at more than $1 billion (about 6.712 billion yuan), it claims that teams at 86% of Fortune 500 companies use it to build websites.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32956</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1217/6393311339037681871975706.png" length="0" type="image/png"/>
+      <pubDate>Thu, 17 Dec 2026 06:10:00 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Tencent Chatterfly iOS Version Launches on App Store: No Invite Code Required, Just Speak to Generate a Draft</title>
+      <link>https://news.aibase.com/news/32960</link>
+      <description>The iOS version of Tencent's AI-native voice assistant Chatterfly has officially landed on the Apple App Store. No invite code is needed—just download and use it. With this, the efficiency-focused tool has completed the missing piece on Apple's mobile platform. Its tagline is "No need to think it through—just start speaking," and it can be invoked in apps such as WeChat, QQ, WeCom, Tencent Docs, QQ Mail, Yuanbao, and QQ Browser. Unlike traditional voice input tools, Chatterfly doesn't just convert speech to text; it also understands the user's intent, automatically removes filler words, adjusts word order, and organizes the logic—so users don't need to prepare their wording in advance and can produce a draft just by speaking. Say one sentence, and get the work done In addition to voice input, it also supports AI commands: users can directly use voice to ask questions online, create content, and extract information, and the generated results appear directly in the input box, without switching back and forth between multiple apps. For high-frequency scenarios such as work reports, meeting minutes, marketing copy, and prompt optimization, Chatterfly also offers a variety of Skills, which can further deeply polish the input content according to different needs. It hasn't abandoned keyboard input either: it has semantic understanding capabilities and a personal vocabulary, and can continuously learn the user's typing habits. Currently, Chatterfly covers four major platforms—macOS, Windows, iOS, and Android—and can be downloaded from the official website or app stores.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32960</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1217/6393311614464271627208228.png" length="0" type="image/png"/>
+      <pubDate>Thu, 17 Dec 2026 06:55:52 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Anthropic launches Sign in with Claude: Use your Claude account to log in to third-party apps, initially supporting 22 plugins</title>
+      <link>https://news.aibase.com/news/32963</link>
+      <description>Logging into this website with a Google account, signing into that app with an Apple account—now Anthropic wants to put its own account on the table too. On December 17, the company announced the launch of “Signing in with Claude,” a feature that lets users register or sign in to third-party websites, apps, and plugins directly with their Claude account, with initial support for 22 plugins. This kind of “one-click login” is nothing new. It works much like the familiar “Sign in with Google” or “Sign in with Apple”: users authorize a frequently used account for a third-party platform, saving themselves the hassle of repeatedly registering, setting up, and remembering passwords, as well as the trouble of keeping separate credentials for every website. For users, it means one less account and password to remember; for developers, it lowers the barrier for new users and reduces drop-off caused by cumbersome sign-up processes. Still in Testing, Sign-In Only The feature is still in testing and covers all plans: Free, Pro, Max, Ultra, and Team. However, its use is limited to creating accounts and signing in; for now, it does not handle payment authorization, data syncing, or other operations. Developers who want to integrate it can create an app in the Claude Console, then follow the official documentation to add the Claude sign-in option to their plugin, website, or app.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/32963</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1217/6393311929631113369862885.png" length="0" type="image/png"/>
+      <pubDate>Thu, 17 Dec 2026 07:48:28 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>
