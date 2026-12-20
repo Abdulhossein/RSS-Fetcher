@@ -51,6 +51,23 @@ jobs:
           git fetch origin "${GITHUB_REF_NAME}"
           git reset --hard "origin/${GITHUB_REF_NAME}"
 
+      # Offline unit tests: fail the run before fetching if the code
+      # that is about to generate the feeds is broken.
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -v
+
+      # The antibot HTML cache lives in Actions cache, not in git:
+      # committing it bloated the repo and (in the old pickle format)
+      # was a code-execution risk. Rolling key: each run saves a fresh
+      # entry and restores the most recent previous one.
+      - name: Cache antibot HTML cache
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: antibot-cache-${{ github.run_id }}
+          restore-keys: |
+            antibot-cache-
+
       - name: Fetch feeds
         # PYTHONUNBUFFERED makes antibot_bypass prints appear live in the log,
         # which is essential for seeing *which* method succeeded/failed.
@@ -81,15 +98,3 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f feeds/
-          git add -f cache/
-          git add README.md
-          if git diff --cached --quiet; then
-            echo "No feed changes to commit."
-          else
-            git commit -m "chore: update RSS feeds ($(date -u +%Y-%m-%d)) [skip ci]"
-            git push || {
-              git fetch origin
-              git rebase -X theirs "origin/${GITHUB_REF_NAME}"
-              git push
-            }
-          fi
