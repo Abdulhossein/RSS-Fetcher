@@ -15,3 +15,6 @@ feeds/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Anti-bot HTML cache (kept in GitHub Actions cache, not in git)
+cache/
