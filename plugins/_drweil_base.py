@@ -24,7 +24,9 @@ Prefixed with `_` so rss_fetcher's loader skips it.
 
 from __future__ import annotations
 
-import pickle
+import gzip
+import json
+import os
 import re
 import sys
 import threading
@@ -64,27 +66,68 @@ _WORKING_METHOD_NAME: Optional[str] = None
 
 # ---- Module-level article full-text cache (shared across the 4 plugins) ----
 # keyed by article URL; value is (summary, content_html). Persisted to
-# cache/drweil_articles.pkl so repeat runs don't re-fetch every article.
+# cache/drweil_articles.json.gz so repeat runs don't re-fetch every article.
+# Gzip-compressed JSON, never pickle: a tampered cache file must not be
+# able to execute code when loaded. The old .pkl file is simply ignored.
 _ARTICLE_TEXT_CACHE: Dict[str, tuple[Optional[str], Optional[str]]] = {}
-_ARTICLE_CACHE_PATH = _PROJECT_ROOT / "cache" / "drweil_articles.pkl"
+_ARTICLE_CACHE_PATH = _PROJECT_ROOT / "cache" / "drweil_articles.json.gz"
 _ARTICLE_CACHE_LOCK = threading.Lock()
+
+
+def _read_json_gz(path: Path) -> Any:
+    with gzip.open(path, "rt", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def _write_json_gz(path: Path, data: Any, private: bool = False) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    with gzip.open(tmp, "wt", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False)
+    if private:
+        # The cf_clearance cookie is a credential; keep the file
+        # owner-only where the filesystem supports it.
+        try:
+            os.chmod(tmp, 0o600)
+        except OSError:
+            pass
+    tmp.replace(path)
 
 
 def _load_article_cache() -> None:
     global _ARTICLE_TEXT_CACHE
     try:
-        if _ARTICLE_CACHE_PATH.exists():
-            with open(_ARTICLE_CACHE_PATH, "rb") as fh:
-                _ARTICLE_TEXT_CACHE = pickle.load(fh)
+        if not _ARTICLE_CACHE_PATH.exists():
+            return
+        data = _read_json_gz(_ARTICLE_CACHE_PATH)
+        articles = data.get("articles") if isinstance(data, dict) else None
+        if not isinstance(articles, dict):
+            print("[drweil] article cache has unexpected shape; ignoring")
+            return
+        cache: Dict[str, tuple[Optional[str], Optional[str]]] = {}
+        for url, pair in articles.items():
+            if not isinstance(url, str):
+                continue
+            if not (isinstance(pair, list) and len(pair) == 2):
+                continue
+            summary, content_html = pair
+            if not all(v is None or isinstance(v, str)
+                       for v in (summary, content_html)):
+                continue
+            cache[url] = (summary, content_html)
+        _ARTICLE_TEXT_CACHE = cache
     except Exception as e:
         print(f"[drweil] failed to load article cache: {e}")
 
 
 def _save_article_cache() -> None:
     try:
-        _ARTICLE_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-        with open(_ARTICLE_CACHE_PATH, "wb") as fh:
-            pickle.dump(_ARTICLE_TEXT_CACHE, fh)
+        _write_json_gz(_ARTICLE_CACHE_PATH, {
+            "version": 1,
+            "articles": {url: [summary, content_html]
+                         for url, (summary, content_html)
+                         in _ARTICLE_TEXT_CACHE.items()},
+        })
     except Exception as e:
         print(f"[drweil] failed to save article cache: {e}")
 
@@ -125,7 +168,10 @@ _CF_LOCK = threading.Lock()
 # don't each launch a browser or duplicate the expensive method loop.
 _FETCH_LOCK = threading.Lock()
 _CF_EARN_ATTEMPTED = False  # only launch the headed browser once per process
-_CF_CACHE_PATH = _PROJECT_ROOT / "cache" / "drweil_cf.pkl"
+_CF_CACHE_PATH = _PROJECT_ROOT / "cache" / "drweil_cf.json.gz"
+# cf_clearance cookies live ~1 year; treat anything older as expired so
+# we re-earn instead of replaying a dead cookie forever.
+_CF_CACHE_TTL_SECONDS = 365 * 24 * 60 * 60
 # Only DEFINITIVE challenge markers. `challenge-platform` / `cf-chl` are NOT
 # included: Cloudflare injects the challenge-platform script into every page
 # it serves (even after clearance), so those would make valid pages look like
@@ -151,11 +197,20 @@ def _load_cf_session() -> bool:
     try:
         if not _CF_CACHE_PATH.exists():
             return False
-        with open(_CF_CACHE_PATH, "rb") as fh:
-            data = pickle.load(fh)
+        data = _read_json_gz(_CF_CACHE_PATH)
+        if not isinstance(data, dict):
+            return False
         cookie = data.get("cf_clearance")
         ua = data.get("ua")
-        if not cookie or not ua:
+        saved_at = data.get("saved_at")
+        if not isinstance(cookie, str) or not cookie:
+            return False
+        if not isinstance(ua, str) or not ua:
+            return False
+        if not isinstance(saved_at, (int, float)):
+            return False
+        if time.time() - saved_at > _CF_CACHE_TTL_SECONDS:
+            print("[drweil] cached cf session expired; will re-earn")
             return False
         sess = _requests.Session()
         sess.cookies.set("cf_clearance", cookie, domain=".drweil.com")
@@ -175,9 +230,11 @@ def _load_cf_session() -> bool:
 
 def _save_cf_session(cookie: str, ua: str) -> None:
     try:
-        _CF_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-        with open(_CF_CACHE_PATH, "wb") as fh:
-            pickle.dump({"cf_clearance": cookie, "ua": ua}, fh)
+        _write_json_gz(
+            _CF_CACHE_PATH,
+            {"cf_clearance": cookie, "ua": ua, "saved_at": time.time()},
+            private=True,
+        )
     except Exception as e:
         print(f"[drweil] failed to cache cf session: {e}")
 
@@ -301,10 +358,9 @@ def _fetch_html(url: str) -> Optional[str]:
     then falling back to the antibot METHODS loop, and re-earning the
     cookie on 403/challenge.
 
-    We deliberately do NOT call antibot_bypass.get_html() because its cache
-    key is per-domain (drweil.com.pkl), which would return page 1's HTML for
-    every paginated/article URL. We drive METHODS ourselves and validate
-    content instead.
+    We deliberately do NOT call antibot_bypass.get_html(): we drive METHODS
+    ourselves so every response can be validated as real content (not a
+    Cloudflare challenge page) before it is accepted.
 
     The headed cookie-earning pass runs only once per process (guarded by
     _CF_EARN_ATTEMPTED and _CF_LOCK). After the cookie is earned, all
