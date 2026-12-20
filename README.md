@@ -12,16 +12,18 @@ Subscribe to the master feed or a category. Tables below are rewritten on every 
 | Feed | Items |
 |------|-------|
 | [all.xml][feed-all] | 800 |
+| [categories/ai.xml][feed-cat-ai] | 15 |
 | [categories/chinese.xml][feed-cat-chinese] | 300 |
 | [categories/english.xml][feed-cat-english] | 400 |
 | [categories/fitness.xml][feed-cat-fitness] | 321 |
 | [categories/happiness.xml][feed-cat-happiness] | 60 |
 | [categories/health.xml][feed-cat-health] | 380 |
 | [categories/lifestyle.xml][feed-cat-lifestyle] | 100 |
-| [categories/news.xml][feed-cat-news] | 100 |
+| [categories/news.xml][feed-cat-news] | 200 |
 | [categories/tech.xml][feed-cat-tech] | 300 |
-| [categories/telegram.xml][feed-cat-telegram] | 50 |
+| [categories/telegram.xml][feed-cat-telegram] | 100 |
 | [categories/video.xml][feed-cat-video] | 30 |
+| [categories/war.xml][feed-cat-war] | 15 |
 | [categories/youtube.xml][feed-cat-youtube] | 30 |
 <!-- AUTO:FEEDS:END -->
 
@@ -113,6 +115,7 @@ python -m unittest discover -s tests -v
 <!-- AUTO:FEED-LINKS:START -->
 <!-- Feed link targets. GitHub Action rewrites owner/repo/branch. -->
 [feed-all]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/all.xml
+[feed-cat-ai]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/ai.xml
 [feed-cat-chinese]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/chinese.xml
 [feed-cat-english]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/english.xml
 [feed-cat-fitness]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/fitness.xml
@@ -123,5 +126,6 @@ python -m unittest discover -s tests -v
 [feed-cat-tech]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/tech.xml
 [feed-cat-telegram]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/telegram.xml
 [feed-cat-video]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/video.xml
+[feed-cat-war]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/war.xml
 [feed-cat-youtube]: https://raw.githubusercontent.com/Abdulhossein/RSS-Fetcher/refs/heads/main/feeds/categories/youtube.xml
 <!-- AUTO:FEED-LINKS:END -->
