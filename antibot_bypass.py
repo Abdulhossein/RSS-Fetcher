@@ -11,12 +11,14 @@ dependencies that are actually available.
 Caching: fetched HTML is cached to disk in cache/, keyed by the full URL
 (not just the domain) and stamped with a fetch time; entries older than
 CACHE_TTL_SECONDS (default 6h, env ANTIBOT_CACHE_TTL_SECONDS) are treated
-as a miss and refetched.
+as a miss and refetched. Entries are gzip-compressed JSON -- never
+pickle, so a tampered cache file cannot execute code when loaded.
 """
 
+import gzip
 import hashlib
+import json
 import os
-import pickle
 import time
 from urllib.parse import urlparse
 
@@ -84,11 +86,12 @@ def cache_file(url):
     first page's HTML. The domain prefix is kept only so files in cache/
     stay human-browsable; the hash is what actually disambiguates the URL.
 
-    Note: cache files from before this fix (named "<domain>.pkl") are no
-    longer read and can be deleted from cache/ whenever convenient.
+    Note: old pickle cache files ("*.pkl") are no longer read -- the
+    extension changed, so they are simply ignored and can be deleted
+    from cache/ whenever convenient.
     """
     digest = hashlib.sha256(url.encode("utf-8")).hexdigest()[:20]
-    return os.path.join(CACHE_DIR, f"{site_name(url)}__{digest}.pkl")
+    return os.path.join(CACHE_DIR, f"{site_name(url)}__{digest}.json.gz")
 
 
 def load_cache(url):
@@ -96,28 +99,35 @@ def load_cache(url):
     if not os.path.exists(fname):
         return None
     try:
-        with open(fname, "rb") as f:
-            data = pickle.load(f)
+        with gzip.open(fname, "rt", encoding="utf-8") as f:
+            data = json.load(f)
     except Exception:
         return None
 
-    # Only trust the {"html", "fetched_at"} shape; anything else (corrupt
-    # file, foreign format) is a miss rather than a crash.
-    if not isinstance(data, dict) or "html" not in data:
+    # Only trust the {"html": str, "fetched_at": number} shape;
+    # anything else (corrupt file, foreign format, a pickle payload
+    # renamed to .json.gz) is a miss rather than a crash.
+    if not isinstance(data, dict):
+        return None
+    html = data.get("html")
+    fetched_at = data.get("fetched_at")
+    if not isinstance(html, str) or not isinstance(fetched_at, (int, float)):
         return None
 
-    age = time.time() - data.get("fetched_at", 0)
+    age = time.time() - fetched_at
     if age > CACHE_TTL_SECONDS:
         return None  # stale -- let the caller refetch
 
-    return data.get("html")
+    return html
 
 
 def save_cache(url, html):
     fname = cache_file(url)
     try:
-        with open(fname, "wb") as f:
-            pickle.dump({"html": html, "fetched_at": time.time(), "url": url}, f)
+        with gzip.open(fname, "wt", encoding="utf-8") as f:
+            json.dump(
+                {"html": html, "fetched_at": time.time(), "url": url},
+                f, ensure_ascii=False)
     except OSError:
         pass
 
