@@ -1,0 +1,38 @@
+name: Feed request
+description: Ask for a new site, Telegram channel, or YouTube source to be added as a feed
+title: "[Feed] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: source-url
+    attributes:
+      label: Source URL
+      description: Link to the site, public Telegram channel, or YouTube channel
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which category feed should the items join?
+      options:
+        - news
+        - ai
+        - tech
+        - war
+        - health
+        - fitness
+        - lifestyle
+        - english
+        - chinese
+        - telegram
+        - youtube
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything useful — does the site already publish RSS, is full text needed, how often does it update?
