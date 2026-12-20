@@ -363,12 +363,31 @@ class TelegramPlugin(BasePlugin):
                     "login via the t.me/s/ preview page")
     language = "auto"
     categories = ["telegram"]
-    max_items = 50
+    # Total cap across ALL channels in telegram.txt. This used to be
+    # 50 with each channel also fetching 50, so the first channel
+    # filled the whole feed and later channels never appeared.
+    max_items = 100
+    # Per-channel cap in batch mode.
+    PER_CHANNEL_MAX_ITEMS = 50
 
-    # ~20-30 messages per preview page; this safely covers max_items with
-    # room to spare before the per-plugin time budget in rss_fetcher.py
-    # would step in anyway.
+    # ~20-30 messages per preview page; this safely covers the
+    # per-channel cap with room to spare before the per-plugin time
+    # budget in rss_fetcher.py would step in anyway.
     MAX_PAGES = 10
+
+    @property
+    def aggregate_categories(self) -> List[str]:
+        """Block names from telegram.txt (e.g. ["news"]), so
+        rss_fetcher lists those category feeds in the README and
+        routes items into them via "feed_categories"."""
+        if self.source_categories:
+            return list(self.source_categories)
+        cats: List[str] = []
+        for _username, block_cats in _parse_telegram_txt():
+            for cat in block_cats:
+                if cat not in cats:
+                    cats.append(cat)
+        return cats
 
     def __init__(self, channel: Optional[str] = None,
                  max_items: Optional[int] = None,
@@ -399,8 +418,11 @@ class TelegramPlugin(BasePlugin):
             for username, cats in sources:
                 print(f"[telegram_feed] -> @{username}  "
                       f"[category: {', '.join(cats)}]")
-                sub = self.__class__(username, max_items=self.max_items,
-                                      categories=cats)
+                sub = self.__class__(
+                    username,
+                    max_items=min(self.PER_CHANNEL_MAX_ITEMS,
+                                  self.max_items),
+                    categories=cats)
                 try:
                     all_items.extend(sub.get_items() or [])
                 except Exception as e:
@@ -408,7 +430,14 @@ class TelegramPlugin(BasePlugin):
                     continue
             if not all_items:
                 print("[telegram_feed] batch mode produced no items")
-            return all_items
+            # Newest first across channels, then the total cap, so no
+            # single channel can crowd the others out of the feed.
+            all_items.sort(
+                key=lambda it: it.get("pubDate")
+                or datetime.min.replace(tzinfo=timezone.utc),
+                reverse=True,
+            )
+            return all_items[: self.max_items]
 
         return self._fetch_channel(self.channel)
 
@@ -469,6 +498,10 @@ class TelegramPlugin(BasePlugin):
         result = collected[: self.max_items]
         for it in result:
             it["categories"] = extra_cats
+            # Route into the telegram.txt block's category feed(s)
+            # (e.g. news); the username tag alone must not create a
+            # feed, so it is deliberately not included here.
+            it["feed_categories"] = list(self.source_categories)
             it.pop("_msg_id", None)
         return result
 
