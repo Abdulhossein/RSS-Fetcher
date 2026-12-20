@@ -7,7 +7,251 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:01:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:25:59 +0000</lastBuildDate>
+    <item>
+      <title>为什么越来越多人用Orca？</title>
+      <link>https://juejin.cn/post/7720915913462366218</link>
+      <description>前言 不知道你有没有遇到过这种场景：你同时开着三个终端，一个跑着 Claude Code 在修 bug，一个跑着 Codex 在升依赖，还有一个跑着 Gemini 在写新功能。 三个窗口来回切，切着切着就忘了哪个分支对应哪个任务。 更糟的是，两个 Agent 改到了同一个文件，冲突了，你得手动去解。 我遇到过。 而且不止一次。 后来我开始用一个叫 Orca 的东西。 它不是一个新的 AI 编程助手，它不训练模型，不发布新的 Agent。它做的事情只有一件： 给每个 Agent 分配一个独立的“办公室”，然后让你坐在总控台前面统一调度 。 这个定位，官方叫它 ADE（Agent Development Environment）。 今天这篇文章就专门跟大家一起聊聊Orca，希望对你会有所帮助。 更多项目实战在Java突击队网：susan.net.cn/project 一、Orca 到底解决什么问题？ 有些小伙伴可能觉得，多开几个终端不就行了？ 行，但代价很大。 Orca 的创始人金晶亮在接受采访时说得很直白：现在程序员同时跑 Claude Code、Codex、Gemini 已经很常见了，但很快就会发现一个问题—— 一个 Agent 在改文件，另一个还在读旧版本；一端代码写完了，另一端还不知道任务变了 。 Orca 的做法是： 每次启动一个任务，自动创建一个独立的 git worktree、独立的 Git 分支、独立的 Agent 终端 。每个 Agent 在自己的工作区里干活，互不干扰。 这张图就是 Orca 的核心价值： 物理隔离 + 统一收口 。 Agent 之间不打架，你也不用在终端之间来回切。 二、安装：比你想的简单 第一步：打开下载页 浏览器打开 orca.dev 。 你会看到三个操作系统的下载选项： macOS ：Apple Silicon 和 Intel 两个版本 Windows ：x64 和 ARM64 Linux ：AppImage 第二步：安装 macOS ：打开 .dmg ，拖进 Applications。 Windows ：双击 .exe 或 .msi ，跟着向导走。 Linux ：给 AppImage 加执行权限，直接运行。 Mac 用户如果习惯 Homebrew ，官方 README 给了命令： 注意： 不要用裸名称 orca ，官方特别提醒，那可能指向另一个无关软件。 第三步：打开 Orca 第一次打开，你会看到一个引导界面。Orca 会检查你机器上已经装了哪些 AI 编程工具。 三、配置 Agent：把你已有的工具接进来 Orca 自己不提供模型。它做的是 把你已经装好的 AI 编程工具接进来 。 第一步：打开 Settings → Agents 在 Orca 的侧边栏找到设置，点进去，选 “Agents”。 你会看到一个列表，Orca 会自动发现你机器上已经安装的 Agent。 第二步：核对每个 Agent 的状态 Orca 的官方文档列了一个支持矩阵： 这里有一个最容易踩的坑 ：装了 Antigravity 桌面 App，不代表 agy CLI 也装了。Orca 接反重力的时候，需要的是 同一台机器上能跑 agy 命令 。 第三步：Refresh 配置完之后，点 “Refresh”。Orca 会重新扫描，把可用的 Agent 列出来。 如果某个 Agent 没出现 ，先确认它在终端里能独立跑通。Orca 不负责安装或登录，它只负责“发现”和“调度”。 四、第一个任务：让两个 Agent 修同一个 Bug 这是 Orca 官方推荐的上手方式： 同一个 Bug，交给两个 Agent 分别修，然后对比结果 。 第一步：添加一个 Git 项目 在 Orca 里点“添加项目”，选一个你本地的 Git 仓库。 必须是 Git 仓库 。因为 Orca 的隔离机制依赖 git worktree，没有 Git 就没有 worktree。 第二步：创建第一个工作区 在项目上点“新建任务”，输入任务描述： 选择 Agent： Claude Code 。 Orca 会自动创建一个 worktree、一个分支、一个终端。Claude Code 开始在独立的工作区里干活。 第三步：创建第二个工作区 同样的项目，再点“新建任务”，输入 完全相同的任务描述 。 选择 Agent： Codex 。 Orca 会创建第二个 worktree、第二个分支、第二个终端。Codex 在另一个独立的工作区里干活。 第四步：观察进度 在 Orca 的左侧边栏，你会看到两个 worktree 并列显示。每个 worktree 旁边有状态指示：运行中、完成、阻塞。 点任意一个 worktree，右侧会显示该 Agent 的完整对话历史、代码变更和终端输出。 第五步：对比结果 两个 Agent 都完成后，在 Orca 里可以直接对比两个 worktree 的 Diff。 你会看到 Claude Code 和 Codex 可能给出了完全不同的实现方案。挑质量最高的那份，合并到主分支。 五、Orca 的底层原理 有些小伙伴可能好奇：它跟直接开多个终端到底差在哪？ Orca 的架构分两层。 底层是 Daemon 。 Orca 的桌面应用是一个 SolidJS + TypeScript 写的 GUI，它通过一个本地 Daemon（端口 9477）跟容器运行时通信。 在 Linux 上直接调 Docker/Podman，在 macOS 上通过 Lima VM，在 Windows 上通过 WSL2。 上层是任务隔离层 。 每个任务对应一个 git worktree、一个 Agent 终端、一个独立的上下文。Orca 的 Daemon 负责管理这些 worktree 的生命周期，确保 Agent 之间的文件系统完全隔离。 关键设计在于：Orca 不碰 Agent 的内部逻辑 。 它不训练模型，不修改 Agent 的代码，不干预...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720915913462366218</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 09:16:46 +0000</pubDate>
+      <dc:creator>苏三说技术</dc:creator>
+    </item>
+    <item>
+      <title>AI 工程师面试的 30 个核心概念：一条从 token 到生产的链路</title>
+      <link>https://juejin.cn/post/7720858163885424703</link>
+      <description>面试官问："你说你做过 RAG。chunk 怎么切的？为什么切这么大？召回率多少？为什么不用微调？" 候选人能背出"检索增强生成"的定义，但被追问到第三句就卡住了。 这 30 个概念，考的不是你能不能说出名词，而是你有没有真的在每一环上做过选择、量过结果、踩过坑。把它们按"一条数据从进模型到上生产"的链路摆开，你会发现它们不是 30 个孤立的考点，而是六个环节： 模型怎么算、信息怎么喂、知识怎么查、动作怎么执行、模型怎么被训练、生产怎么兜底。 下面按这条链路走一遍。每个概念我都尽量给三样东西：一句话是什么、核心机制、以及面试官最可能追问的取舍。 一、模型与输入：从 token 到提示词（概念 1–7、21–25） 这一块是底座。不要求你推导公式，但要能说清楚"模型在算什么、为什么这么算、代价在哪"。 1. Transformer 架构 一句话 ：用自注意力替代循环结构，让序列里任意两个 token 直接交互，并且能并行计算。 核心机制 ： 自注意力 ：每个 token 生成 Q（查询）、K（键）、V（值）三个向量，用 Q 和所有 K 做点积、除以 d k \sqrt{d_k} d k ​ ​ 缩放、softmax 归一化，再对 V 加权求和。除以 d k \sqrt{d_k} d k ​ ​ 是为了防止点积过大导致 softmax 饱和、梯度消失。 多头注意力 ：把 Q/K/V 投影到多组子空间并行算，每组关注不同的关系（语法、指代、位置等），最后拼接。 位置编码（RoPE） ：注意力本身没有顺序概念，RoPE 用旋转矩阵把相对位置编码进 Q/K，既保留相对位置信息，外推性也比绝对位置编码好。 残差连接 ：每个子层输出加上输入（x + sublayer(x)），配合 LayerNorm，让深层网络可训练、缓解梯度消失。 为什么取代 RNN ：RNN 必须按时间步串行计算，长程依赖会衰减，且 GPU 很难并行；Transformer 任意两个 token 的距离都是 1，可以整段并行，训练效率高几个量级。 面试追问 ：为什么是缩放点积而不是直接点积？→ 见上，防 softmax 饱和。为什么 RoPE 比绝对位置编码好？→ 相对位置、长度外推更自然。 2. 分词与嵌入 一句话 ：把文本切成模型能处理的 token，再把 token 映射成向量。 核心机制 ： BPE（Byte Pair Encoding） ：从字符开始，反复合并出现频率最高的相邻对，直到词表达到目标大小。GPT 系列用的就是 BPE 变体。 SentencePiece ：把空格也当成普通字符，不依赖预分词，语言无关，适合中英混排、多语言。 token 限制 ：上下文窗口按 token 计，不是字数。英文一个词约 1.3 个 token，中文一个字可能 1–2 个 token，代码和数字往往更费 token。 稠密嵌入 vs 稀疏嵌入 ：稠密嵌入是连续向量（如 768/1536 维），表达语义相似；稀疏嵌入是高维稀疏向量（如 BM25 的词项权重、SPLADE），表达关键词精确匹配。 余弦相似度 ：两个向量方向越接近值越接近 1，衡量语义相似度；向量归一化后，余弦相似度等价于点积。 面试追问 ：为什么 token 数不等于字数？→ 分词器不同、中英文密度不同、代码和符号更碎。稀疏和稠密各适合什么？→ 关键词精确匹配用稀疏，语义改写/同义表达用稠密，生产里常两者混合。 3. 上下文窗口与注意力限制 一句话 ：模型一次能看多少 token 有上限，而且"看得多"不等于"看得好"。 核心机制 ： 中间信息丢失（Lost in the Middle） ：长上下文里，模型对开头和结尾的信息利用最好，中间段容易忽略。所以"把整本手册塞进去"往往不如"精准检索几段"。 二次方开销 ：自注意力计算量与序列长度是 O ( n 2 ) O(n^2) O ( n 2 ) 关系，上下文翻倍，注意力和 KV Cache 开销大约翻四倍。 滑动窗口注意力 ：每个 token 只关注附近窗口内的 token（如 Longformer、Mistral 的滑动窗口），把复杂度降到 O ( n ⋅ w ) O(n \cdot w) O ( n ⋅ w ) ，用局部性换长上下文。 长上下文的权衡 ：窗口更长 ≠ 效果更好。成本、延迟、召回率下降、位置外推都是代价。 面试追问 ：长上下文能替代 RAG 吗？→ 不能。成本随长度平方增长、中间信息丢失、无关内容会稀释注意力；RAG 是"按需取用"，长上下文是"全量硬塞"，两者是互补不是替代。 4. 上下文工程 一句话 ：决定"哪些内容进入提示词"，本质是在有限的 token 预算里做信息取舍。 核心机制 ：把上下文分层——系统提示、用户输入、工具定义、检索结果、历史对话；对历史做摘要压缩；按需动态检索；给输出留出 token 预算。核心原则是 把最相关的信息放在最显眼的位置（开头/结尾），把无关信息挡在外面 。 面试追问 ：上下文工程和提示词工程的区别？→ 前者管"放什么进去"（信息选择与预算），后者管"怎么说"（指令与示例）。上下文工程更偏系统设计，提示词工程更偏文本表达。 5. 提示词工程 一句话 ：用系统提示词、少样本示例、格式约束来引导模型行为。 核心机制 ：系统提示词定角色和规则，用户提示词给任务；少样本（few-shot）用示例教格式；提示词要 版本管理 （像代码一样 diff、回滚、A/B）。 为什么生产环境会失效 ：模型版本升级会漂移；输入分布会变；示例过拟合了训练集；提示词注入会绕过指令。所以生产里提示词必须有回归测试，不能"改完看着行就上线"。 6. 结构化输出与约束解码 一句话 ：让模型每次都输出合法 JSON，而不是"大概像 JSON"。 核心机制 ： JSON 模式 是让模型按 schema 生成； 语法约束解码 （grammar-constrained decoding）是在解码每一步按语法屏蔽非法...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720858163885424703</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>面试</category>
+      <category>算法</category>
+      <category>程序员</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6f6db1314acd4e999305dfacea737cb9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQ29zb2xhcg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363473&amp;x-signature=cblhuey8LIhhOevOSyzYgvPB2Ug%3D" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 08:58:57 +0000</pubDate>
+      <dc:creator>Cosolar</dc:creator>
+    </item>
+    <item>
+      <title>两种取消机制：边沿触发和电平触发</title>
+      <link>https://juejin.cn/post/7720834968251842560</link>
+      <description>以下是一段常见的代码。服务向上游发起请求，请求结束时向监控系统发一条消息；为了防止上游迟迟不响应，你给整个操作加了三秒超时： 这段代码在常规测试里挑不出毛病，因为它默认同一时刻只有一个依赖会坏：上游坏的时候，超时负责取消它， report_to_monitor() 正常执行，一切如常。麻烦出在假设失效的那一刻——上游和监控系统同时故障。第三秒超时触发，上游请求被取消，程序进入 finally ，开始向监控系统发消息，而监控系统同样不响应。外层的三秒超时已经用掉了，这次等待由谁来取消？答案取决于取消模型：把取消理解成一次事件，还是一种状态。这两种理解在绝大多数代码里表现一致，只有走到 finally 这种地方才分道扬镳。 一、边沿触发和电平触发 对「取消」有两种理解。一种是给正在运行的任务发一次通知，收到之后这件事就算过去了；另一种是把任务所在的作用域置为已取消状态，之后凡是问起，答案都是「已取消」。借用硬件中断的术语，前者叫边沿触发（Edge-triggered），关注状态跳变的那一瞬间；后者叫电平触发（Level-triggered），关注当前状态。Python asyncio 的任务取消属于前者：取消请求到达，任务收到一次取消信号；这个信号如果被处理或消耗掉，后面的操作可以照常进行。Trio 和 AnyIO 的取消作用域属于后者：只要任务还在已取消的作用域里，每一个可取消的检查点都会看到取消。 两种模型在正常路径上几乎看不出区别，因为差异本身藏在异常路径里。正常代码不捕获取消异常，第一次抛出就直接向上传播，两种模型给出的表现一模一样；直到有人捕获了这个异常，或者程序走进了清理逻辑，差异才显现： 这些差别可以归成一句话： 异常可以被捕获，取消状态依然存在 。下面的程序只调用了一次 cancel() ，却在两个检查点各观察到一次取消： 运行结果： 第一次 trio.sleep(0) 抛出的取消异常被捕获了，第二次 trio.sleep(0) 照样抛出，直到离开作用域才恢复正常。把检查点展开成伪代码： 每次进入检查点，都重新读一遍当前的取消状态。这里没有「消费」取消信号这一步，也不需要有人反复发送取消请求——状态变了一次，就可以被观察任意多次。边沿触发把取消当作一次握手，电平触发把它当作一个标志位：握手只需要双方各到场一次，标志位却要求每次询问都得到相同的回答。 二、取消穿过 finally ，清理靠显式屏蔽 模型分清了，回到开头的问题。很多程序员知道不该吞掉取消异常，但这不够：就算从头到尾没有人捕获它，麻烦照样会出现，因为 finally 总会执行，而 finally 里通常有等待——提交事务的反面是回滚，打开连接的反面是关闭，开头的场景里是向监控系统发消息。用一个没有接收者的 Trio Channel 模拟故障中的监控系统： Channel 没有缓冲区，也没有任何任务接收消息，正常情况下 send() 会一直等待。实际运行结果如下： 程序没有卡住，也没有打印「上报成功」。这段代码里没有任何一行是错的：没有吞异常，没有忘记超时，等待的通道最终也会被关闭，隐患完全来自两个等待点的组合方式。按时间顺序看发生了什么： 如果取消只在超时发生的那一瞬间投递一次，第一次等待已经把它消耗掉了， send() 就可能无限期等下去。电平触发式取消没有这个隐患：取消语义能自然地穿过异常处理、清理逻辑和多层函数调用。这个性质对库的可组合性尤其重要——调用者不需要知道被调用的函数里有多少个等待点，每个检查点自己会做出正确判断。 取消之后每个检查点都会抛异常，而 finally 里的数据库回滚、协议关闭、资源释放恰恰必须在取消之后执行。Trio 为此提供的机制叫 取消屏蔽（Cancellation Shielding） ： 内层作用域屏蔽了来自外层的取消，同时拥有自己的一秒超时： 外层的取消状态依然存在，内层只是暂时屏蔽它的影响；清理操作如果超过一秒，内层自己的超时照常生效。这个设计的关键不是屏蔽本身，而是它把一个默认翻转成了显式声明。取消默认持续生效；确实需要在取消之后继续执行可取消操作的代码，必须写 shield=True ，并单独为这些操作分配时间预算。不写的人自动获得安全语义，写的人承担相应责任——一个没有期限的屏蔽作用域，同样可能让整个程序失去退出能力。屏蔽回答了「谁来取消清理」，但取消的保证也随之从「一定生效」变成「除非有人显式豁免」，豁免权和期限都交回了程序员手里。 Python 的作用域把取消存成了状态。Java 开发者看到这里会想到一个现成的东西：线程的中断标志。它是不是也能这样反复观察？ 三、Java 的中断：有状态，但会被消耗 线程在第一次休眠时收到中断，第一次 sleep() 抛出 InterruptedException ，同时清除线程的中断标志。没有新的中断请求的话，第二次 sleep() 可以继续休眠十秒。Java 里那条长期存在的编程规范——无法继续抛出 InterruptedException 时应该恢复中断标志——针对的正是这种情况： Java 的中断并不等于纯粹的边沿触发，它本身就有状态： Thread.currentThread().isInterrupted() 可以反复读取中断标志。问题出在消耗上： Thread.interrupted() 会清除它，许多抛出 InterruptedException 的阻塞操作也会清除它。清除了之后，反复观察得到的就不再是「已经取消」，而是「已经没有取消这回事了」。 这个设计并非失误，它隐含着对协作方式的想象：中断是一条消息，收到即回执；捕获异常的处理者要么继续抛出，要么恢复标志，把决定权交给下一个人。只要调用链上每一层都守规矩，这套机制是自洽的。它脆弱的地方在假设本身。假设一条调用链由五层组成：...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720834968251842560</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>性能优化</category>
+      <category>Java</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 08:53:07 +0000</pubDate>
+      <dc:creator>桦说编程</dc:creator>
+    </item>
+    <item>
+      <title>7 种向量数据库索引策略：从暴力搜索到磁盘图索引</title>
+      <link>https://juejin.cn/post/7720858163885391935</link>
+      <description>一个 300 万条的 RAG 知识库上线后，检索 P99 从 20 毫秒涨到 900 毫秒，召回率还掉了一截。工程师打开监控，发现慢的不是 embedding 模型，也不是数据库查询，而是那句最简单的「找出最相似的 10 条」——它正在把 300 万个向量挨个算一遍距离。 把暴力比对换成某个 ANN 索引，延迟能降两个数量级；但换成哪一个、参数怎么调、召回率会掉多少，答案完全取决于数据的规模和内存预算。Flat、IVF、HNSW、LSH、PQ、ScaNN、DiskANN 这七种策略，不是七个可以随意替换的开关，而是七种不同的「用某种代价换掉全量扫描」的思路。理解它们各自换掉了什么，才谈得上选型。 本文打算把每种索引的搜索过程、复杂度、召回特性和适用场景一次讲清，最后给一条能直接照着走的选型路径。 图：向量检索链路与七种索引策略的分类——它们分别落在精确、分区、图、哈希、量化、混合、磁盘七个位置上。 一、先把问题说清楚：向量检索到底在难什么 向量检索的输入是一个查询向量 q ，输出是数据集里和它最相似的 k 个向量。相似度通常用余弦距离、点积或 L2 距离度量。这件事在数据量大起来之前毫无难度：把 q 和每个向量算一遍距离，排个序，取前 k 个。这就是 Flat Index，也叫暴力搜索。 难点来自两个方向的同时挤压。 一是维度。 文本 embedding 常见 768 或 1536 维，图像 embedding 更高。在高维空间里，距离度量会失效——所有点之间的距离趋于接近，「最近邻」和「随机点」的区分度下降，这就是维度灾难。索引结构依赖的「邻近」概念本身变得不可靠。 二是规模。 n 个 d 维向量，一次全量搜索的代价是 O(n·d)。100 万条、768 维，一次查询要做 7.68 亿次浮点运算。单条也许还能接受，但每秒几百 QPS 时，CPU 立刻成为瓶颈。 于是所有 ANN（Approximate Nearest Neighbor，近似最近邻）索引都在做同一件权衡： 放弃一部分召回率，换取搜索范围和内存占用的下降 。它们只是放弃的方式不同。有的少看一些点（分区、图导航），有的把点看得很粗糙（量化），有的把点搬到便宜的存储上（磁盘）。 先把三个指标钉在脑子里，后面每种索引都按这三个维度比较： 搜索时间 ：一次查询要看多少候选、做多少次距离计算。 内存占用 ：索引结构本身要常驻多少内存。 召回率 ：近似结果里，真正的最近邻被找回来的比例。精确搜索是 1.00，ANN 通常在 0.90~0.99。 召回率不是越低越好，也不是越高越好。它要和延迟、成本一起看——这也是为什么「最好的索引」这个问题没有统一答案。 二、Flat：暴力搜索是基线，不是敌人 Flat 索引不建任何结构。查询来了，把 q 和库里每个向量算一遍相似度，返回 Top-K。 它的复杂度是搜索 O(n·d)、内存 O(n·d)、召回率 100%。这个「100%」是它最大的价值：其他所有索引的召回率，都是拿 Flat 的结果当ground truth 测出来的。 工程上容易被误解的一点是，Flat 在中小规模下往往是最优解。100 万条以内、维度不高、查询 QPS 不大时，一次 numpy 矩阵乘法就能在几十毫秒内搞定，还不用担心索引参数、不用调召回率、没有近似误差。很多团队一上来就上 HNSW，反而引入了不必要的内存占用和维护成本。 Flat 的真正问题在规模。当 n 从 100 万涨到 10 亿，O(n·d) 变成一条陡峭的直线，无论怎么优化矩阵乘法都扛不住。这时候才需要换索引。 一句话： Flat 是精确性的锚点，也是小规模场景的默认答案。 三、IVF：先用 K-Means 分桶，再在桶里找 IVF（Inverted File Index，倒排文件索引）的思路很直接：既然全量扫描太慢，那就先把向量空间切成若干区域，查询时只搜最相关的几个区域。 区域怎么切？用 K-Means 把 n 个向量聚成 k 个簇，每个簇有一个质心。索引里存两样东西：所有质心，以及一张「倒排列表」记录每个簇里有哪些向量。 图：IVF 的构建与查询——离线聚成 k 个簇，在线只搜最近的 nprobe 个簇。 查询时分两步：先算 q 到每个质心的距离，找出最近的几个簇（这个数量叫 nprobe ）；然后只在这几个簇的倒排列表里做精确比对。 搜索复杂度大致是 O((n/k)·d + k·d)——前半段是在选中簇里比对，后半段是找质心。当 k 远小于 n 时，第一项主导，搜索量从 n 降到 n/k 级别。内存是 O(n·d + k·d)，比 Flat 多存一张质心表，开销很小。构建时间 O(n·k·d)，因为 K-Means 要迭代。 IVF 的召回率靠 nprobe 调：搜的簇越多，召回越高，延迟也越高。这里藏着一个典型陷阱—— 如果 q 真正的最近邻落在了没被选中的簇里，再多精算也找不回来 。分区把召回率的上限锁在了「选中的簇」这个范围里。 它适合大规模数据集、需要在速度和召回之间取得平衡的场景，而且构建相对简单。但召回率天花板低于图方法（如 HNSW），聚类数 k 和 nprobe 都要根据数据分布调。 四、HNSW：用分层近邻图做导航 HNSW（Hierarchical Navigable Small World，分层可导航小世界图）是目前生产环境里最常见的通用选择。它在内存里建一张多层图：底层是稠密的近邻图，越往上节点越少、边越稀疏，像一张高速公路网。 图：HNSW 的三层结构——从顶层入口点贪心下降，到底层精修后返回 Top-K。 查询从顶层的一个入口点开始。在每一层，沿着边贪心地移动到离 q 更近的邻居，直到没有更近的节点；然后带着当前位置降到下一层，重复这个过程；在最底层收敛后返回 Top-K。 这层的复杂度近似 O(log n)——层数是对数级，每层的贪心步数相对固定。召回率很高，通常在 0.95~0.99。代价是内存：每个节点要存 M...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720858163885391935</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>架构</category>
+      <category>人工智能</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f5d94919243a45cbaf1e31acda616249~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQ29zb2xhcg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363473&amp;x-signature=8pNeyFjJx8Xa2Le7JtN0bivNae4%3D" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 08:52:44 +0000</pubDate>
+      <dc:creator>Cosolar</dc:creator>
+    </item>
+    <item>
+      <title>Flutter RTL——（从右到左 / 阿拉伯语）适配教程</title>
+      <link>https://juejin.cn/post/7720813617650876451</link>
+      <description>一、先搞懂 RTL 基础 RTL = Right-to-Left，从右向左布局。阿拉伯语、波斯语、希伯来语都属于这类语言。 TextDirection.ltr ：默认，从左到右（中文、英文） TextDirection.ltr ：默认，从左到右（中文、英文） TextDirection.rtl ：从右到左（阿语等） TextDirection.rtl ：从右到左（阿语等） 核心原则： 尽量不用 left /right，改用 start /end start ：文字流的起始侧，LTR = 左边，RTL = 右边 end ：文字流结束侧，LTR = 右边，RTL = 左边 apex.sy 核心原则： 尽量不用 left /right，改用 start /end start ：文字流的起始侧，LTR = 左边，RTL = 右边 end ：文字流结束侧，LTR = 右边，RTL = 左边 apex.sy 二、依赖准备 pubspec.yaml 如果阿语显示方块乱码，需要引入支持阿拉伯连写的字体（比如 Noto Naskh Arabic），在 pubspec 配置 fonts。 三、方式 1：MaterialApp 自动跟随多语言（推荐） GlobalWidgetsLocalizations 会根据 locale 自动设置方向，不需要手动写 Directionality 硬编码。 四、方式 2：局部强制 RTL / 单独测试 如果只想某一块组件 RTL，或者快速调试，用 Directionality 包裹： 注意：如果外层已经由 MaterialApp + locale 控制，一般不需要重复包。 注意：如果外层已经由 MaterialApp + locale 控制，一般不需要重复包。 五、布局、对齐、定位改造清单（重点坑） ❌ 错误写法（固定左右，RTL 不会镜像） ✅ 正确方向感知写法 Row / Flex 的 start 、 end 会自动跟随 TextDirection ，不需要额外处理。 图标：Material 自带返回箭头这类，开启 matchTextDirection:true 会自动翻转： 不要自己 Transform.flip 翻转，容易和系统方向冲突。 六、文字与字体踩坑 方块乱码 ：字体不支持阿拉伯字母，替换支持阿拉伯连写字体。 字母没有正确连写 ：Flutter 新版对阿拉伯 shaping 支持正常，优先使用系统 / Noto 系列字体。 混合文字（英文 + 阿语）：Bidi 算法自动处理，一般不用手动拆分。 七、动态切换语言，自动切换方向 简单切换示例： 切换 locale 之后， GlobalWidgetsLocalizations 会驱动 Directionality 更新布局方向。 八、调试判断当前方向 代码里获取当前方向： 九、常见坑汇总 只改文字、布局还用 EdgeInsets / Alignment ，界面左右颠倒错乱。 图标手动翻转，和系统自动镜像冲突。 字体缺少阿拉伯 glyph，文字显示方框。 自定义弹窗、overlay 没有继承上层 Directionality，变成 LTR。 部分第三方组件硬编码 left ，需要找替代包或者自行包裹 Directionality。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720813617650876451</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>APP</category>
+      <category>Flutter</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 08:47:39 +0000</pubDate>
+      <dc:creator>Haha_bj</dc:creator>
+    </item>
+    <item>
+      <title>你的 AI 账单为什么贵 4 倍？我把「按活儿算钱」的模型表翻成了中文</title>
+      <link>https://juejin.cn/post/7720932809657794598</link>
+      <description>12 月 20 日，Hacker News 首页挂着一条：《Don't pay Claude API rates》。作者是一个自己写小 benchmark 比模型的工程师。跑完一轮之后，他把 Claude 从自己的分析里删掉了，理由写在原文里：按做完一件事算，太贵。 这条帖到我看的时候是 730 分、335 条评论。我把里面三个数字、一张读者现算的表、还有几条反对意见翻完了。最反常识的在这儿：各家每 token 的单价其实一模一样，贵出来的是模型干同一件事时用的 token 量。 12 月 20 日，Hacker News 首页挂着一条：《Don't pay Claude API rates》。作者是一个自己写小 benchmark 比模型的工程师。跑完一轮之后，他把 Claude 从自己的分析里删掉了，理由写在原文里：按做完一件事算，太贵。 这条帖到我看的时候是 730 分、335 条评论。我把里面三个数字、一张读者现算的表、还有几条反对意见翻完了。最反常识的在这儿：各家每 token 的单价其实一模一样，贵出来的是模型干同一件事时用的 token 量。 单价一样，账单差 4 倍 原文里有一句带括号的感叹：Fable 5.2 和 GPT-6.3 Astra 的每 token 价格是同一个数。 可作者按「跑完一个任务多少钱」排下来，结论是 Fable 5.2 比 Astra 贵 4.3 倍，智能分只多 0.74。 差的不在报价，在 token 用量：同样一件事，Claude 的模型吐的 token 多得多。 他用的比法很朴素：只看每百万 token 多少钱，约等于用「每升油多少钱」比两辆车，不看百公里油耗。 那张散点图，问题出在轴上 他用的底料是 Artificial Analysis 的 Intelligence Index，一个把很多细分子基准聚成一个分的榜单。 原始散点图：横轴是跑完整个评测面板的成本，而且是对数轴。对数轴上，1 倍和 4 倍的差距看着差不多宽。 他重画了一遍：横轴换成「每任务成本」，线性。 换完看出来：Anthropic 只有 Fable 5.2 站在 Pareto 前沿上，理由只是它的分最高；其余每一个 Claude 模型，在成本和智能两件事上都被别的模型压着。 具体到钱：预算落在 0.25 到 25 美元一个任务这一段，OpenAI 的模型最划算；再往上，Fable 5.2 只比 GPT-6.3 Astra 多 0.74 分，却要贵 4.3 倍。 他还顺手给了替代清单：以前习惯点 Sonnet 5.5（high），可以试试 GPT-6.3 Sol（max），分高 20，便宜 38%。 评论区有人拿 OpenRouter 价目现算了一张表 有位读者写了个脚本：拉 OpenRouter 的价目配上 AA 的分，每个价位只留最强的那个。综合分那张长这样： 换成编码分，名次会动一下，Sonnet 5.5 这次挤进了这张： 读这两张表要带两个前提：价是 OpenRouter 上的价，不等于各家官网价；分是 AA 的分，评论区里就有人不信这个榜。有人补了一句更细的观察：每任务成本和每百万 token 单价并不成比例，Fable 5.2 的每任务成本是 gemini-4-neon 的 4 倍多，单价却不到 3 倍。 评论区不太信这套 两条反对，得摆出来： 有人说，靠排行榜赚钱的公司讲的话要打折。他的原话大意是：挑一个 A 强 B 弱的方向造个榜，发出来顺手把 B、C、D 都点了，再拿榜去卖数据，这是当下最省力的生意。 还有人问得具体：每任务成本算没算轮数？多轮对话、失败重试，这些都会把账单往上抬。这一点我同意，下面自己算的时候要记进去。 另一批人根本没在算单价，他们在算订阅： kylec 说自己包月和按量的价差太离谱，干脆开多个包月账号，摊下来比按量便宜得多，每月支出还可预测，代价是得手动把任务分到不同账号。 nl 说大家按 API 价买，多半是因为团队套餐的 150 个座位顶到了天花板；开源模型大致在 Sonnet 那个档。 BikiniPrince 说最近几周成本涨得像火箭，fable 现在只留给设计和 review，同一批项目上 Astra 和 SOL 的产出高得多。 morgoo 和 plagiarist 的说法一致：按「每一美元能出多少结果」算，DeepSeek 1214 最划算；Opus 5.5 只在公司项目里用。 你自己的账单，三步就能重算 先算每件事多少钱 ，别看单价。挑一个你最近真的干完的任务——改一个 bug、跑一次调研、写一版稿——把这轮用量和花费记下来，除以任务数，这就是你的真实单价。 按档分配 。最贵的那档留给规划和最后验收，这两步错一次最贵；重复劳动丢给便宜档跑。别一把梭。 月付和按量比一次 。一个月多少任务，乘上你的每任务成本，再和包月价放一张纸上。一天跑十几个任务的人往往月付更省，一天三个的人按量更省。 还有第 0 步：先看这件事能不能不用模型。能用确定性脚本做完的活，别让 agent 去猜。 我的判断 这篇东西最值钱的是四个字：同价不同账。 单价是商家摆出来的数字，每任务成本才是你账单上的数字。同一个问题换一个算法，选型会换掉一半：问「每百万 token 多少钱」，得到的是报价表；问「做完这件事多少钱」，得到的才是能结账的数。 我自己的做法：贵的那档只做规划和最后检查，跑量的活全丢给便宜档，一个月回看一次账单。同一批任务，账单能差出倍数，靠的就是这一步。 来源 Hacker News 讨论帖《Don't pay Claude API rates》（2026-12-20，730 分 / 335 条评论，2026-12-20 08:1x UTC 查） news.ycombinator.com/item?id=509… 原文《Don't Pay Claude API Rates》（Lukas Schwab，2026-12-20）...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720932809657794598</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Claude</category>
+      <category>AIGC</category>
+      <category>Agent</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/33e8c119abb24454a1d8350e15e2266f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363473&amp;x-signature=i7fPuOabwpOqHAg%2BWkCZLQTGEOo%3D" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 08:42:45 +0000</pubDate>
+      <dc:creator>afumu</dc:creator>
+    </item>
+    <item>
+      <title>Flutter——国际化完整实战教程</title>
+      <link>https://juejin.cn/post/7720933354451058728</link>
+      <description>一、Flutter 国际化核心原理 Flutter 国际化基于 Localizations（继承 InheritedWidget）机制： MaterialApp 配置 localizationsDelegates 本地化代理； 代理加载对应语言资源； 通过 Localizations.of(context) 获取本地化实例拿到文本； Locale 改变，Widget 树自动重建刷新多语言 UI。 核心角色： Locale：语言对象，包含 languageCode、countryCode； LocalizationsDelegate：代理类，负责加载本地化资源； AppLocalizations：自定义类，存放多语言字符串、格式化方法。 步骤 1：pubspec.yaml 添加依赖 执行： 步骤 2：创建自定义本地化类 新建文件： app_localizations.dart 步骤 3：语言状态管理器（Provider + SharedPreferences 持久化） 新建： language_manager.dart 作用：全局保存当前 Locale、切换语言、本地持久化语言配置，通知 UI 刷新。 步骤 4：main.dart 入口【这里是唯一改动地方】 步骤 5：首页演示页面 home_page.dart 完全不变： 步骤 6：语言切换设置页面 language_settings_page.dart 原样保留： 三、在任意 Widget 使用多语言文本 注意：调用 AppLocalizations.of(context) 的 Widget 必须是 MaterialApp 的子树。 四、关键知识点总结 运行时切换语言原理 LanguageManager 调用 switchLanguage 修改 _locale ，保存本地； notifyListeners() 通知 Provider； MaterialApp 监听 Provider.of&lt;LanguageManager&gt;(context) ，拿到新 locale； MaterialApp 重新 build，locale 更新，整棵子树重建，多语言刷新。 新版系统委托说明 GlobalMaterialLocalizations.delegates 是官方新版集合形式，内部已经包含 Material、Widget、Cupertino 组件对应的本地化代理，不再需要分开写三条，消除废弃警告。 资源兜底策略 优先匹配完整 locale（如 zh_CN）； 其次匹配语言码（zh）； 兜底英文 en，防止 key 缺失报错。 支持的能力清单 静态普通多语言文本； 带变量参数的多语言字符串； intl 格式化：数字、货币、日期； 运行时 UI 切换语言； SharedPreferences 持久保存用户语言选择； 多语言弹窗、按钮、文本通用。 五、生产环境优化建议 按需懒加载语言资源：不一次性全部载入内存，切换语言再加载对应语言字典，减少内存占用； 资源缓存：已经加载过的语言做内存缓存，避免重复解析； 对于大型项目，官方推荐 ARB 自动生成方案；本文是手动字典方案，适合中小型项目快速上手； 测试：切换各个语言，检查文本溢出、布局错乱，处理长文本 UI 适配。 六、常见踩坑 如果你的 Flutter 版本比较老，没有 .delegates ，那就只能回退原来三条 delegate 写法； AppLocalizations.of(context)! 返回 null：调用位置不在 MaterialApp 子树； iOS 需要在 Info.plist 配置支持的语言，否则打包后部分语言失效； 不要和 material_ui 的全局委托混用，容易导入冲突。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720933354451058728</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>Flutter</category>
+      <category>APP</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 08:41:06 +0000</pubDate>
+      <dc:creator>Haha_bj</dc:creator>
+    </item>
+    <item>
+      <title>🐍 Day 18 · logging — 建立专业的日志体系</title>
+      <link>https://juejin.cn/post/7721000411993571371</link>
+      <description>Python / AIGC 第一季 · 第二阶段 · 标准库与实用工具 | Python 3.11 / 3.12 | 学习目录 Python / AIGC 第一季 · 第二阶段 · 标准库与实用工具 | Python 3.11 / 3.12 | 学习目录 同一行日志打印两次，或者控制台有信息、文件却为空。沿着记录器、处理器、格式器逐层检查。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学习目标 理解有效级别与传播 配置文件轮转 输出可解析的结构化日志 2. 核心概念与原理 消息先通过发起记录器的有效级别，再交给处理器过滤和格式化。传播到祖先时直接交给其处理器，不会重新检查祖先记录器的级别。 propagate=False 可停止向上传播。 3. 基础语法与示例 basicConfig 在根记录器已有处理器时通常无效。应用入口可集中配置，库代码使用 getLogger(__name__) 。日志级别从 DEBUG、INFO 到 WARNING、ERROR、CRITICAL，级别高不会自动让程序退出。 通过字典配置 4. 进阶用法 限制文件大小 按日期分卷可选 TimedRotatingFileHandler ，轮转在写日志时触发。多进程同时写同一轮转文件会竞争，常见做法是让各进程把记录交给统一写入者。 在异常发生处保留诊断信息 logger.exception 在异常处理分支记录 ERROR 及当前异常栈。下例只写入内存并检查最后一行。真实错误消息可能包含输入，脱敏策略也要覆盖异常文本。 若配置保存在 YAML，可用 Day 22 的 yaml.safe_load 得到字典，再交给 dictConfig 。配置中的类和工厂能影响代码执行，只接受可信配置。 5. 实际应用场景 一次导入需要关联多条记录。只收集批次号、行号和状态，避免原始姓名或配置进入日志。用内存流验证每行都是合法 JSON。 6. 完整可运行案例 运行结果 7. 常见错误与避坑 extra 的名字不能与 LogRecord 内置字段冲突。 同一记录器多次注册不同处理器会重复输出。 在 except 内使用 logger.exception 可附带堆栈，先确认异常文本不含敏感原文。 dictConfig 只读取可信配置。 8. 课后练习及参考答案 练习1 只保留 WARNING 及以上记录。 练习2 如何验证 INFO 确实被过滤？ 参考答案 9. 知识点总结 从记录产生到最终落盘依次确认级别、传播方向和处理器数量。先规定能记录哪些字段，再选择格式。 10. 下一篇预告 下一篇对日志做词频统计、分组和最近访问缓存。 上一篇 Day 17 · json &amp; pickle — 数据序列化双雄 · 下一篇 Day 19 · collections 深度实战</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7721000411993571371</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Python</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 08:17:17 +0000</pubDate>
+      <dc:creator>知行砚</dc:creator>
+    </item>
+    <item>
+      <title>🐍 Day 17 · json &amp; pickle — 数据序列化双雄</title>
+      <link>https://juejin.cn/post/7720858163885244479</link>
+      <description>Python / AIGC 第一季 · 第二阶段 · 标准库与实用工具 | Python 3.11 / 3.12 | 学习目录 Python / AIGC 第一季 · 第二阶段 · 标准库与实用工具 | Python 3.11 / 3.12 | 学习目录 一份配置写入后，元组变成列表，数字键变成字符串。要可靠地读回数据，先定义交换格式。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学习目标 掌握四个 JSON 接口 处理日期、金额与集合 识别 pickle 的信任边界并合并配置 2. 核心概念与原理 dumps/loads 处理内存数据， dump/load 处理文件对象。JSON 面向跨语言的文本，pickle 用二进制记录 Python 对象图。两者对类型和共享引用的保留能力不同。 3. 基础语法与示例 扩展类型 金额字符串保留十进制表示。若来源本来就是 JSON 小数，可以给 loads 传 parse_float=Decimal 。集合示例要求元素可以相互排序。 4. 进阶用法 对象身份与协议 只读取自己控制且可信的 pickle，反序列化可能执行代码。常规函数和类通常靠模块名与限定名称引用，重构路径后旧数据可能无法加载。协议版本也要考虑读取端兼容性。 pickle 官方警告 用对象钩子恢复约定类型 金额在 JSON 中按十进制字符串传递。只在字段集合符合约定时恢复类型，其他对象原样返回。没有类型标记时，不能仅凭字符串长得像数字就转换学号。 5. 实际应用场景 把使用者的局部配置覆盖到默认配置。字典递归合并，列表整体替换，不共享可变成员，同时保留 false 和零值。 6. 完整可运行案例 运行结果 7. 常见错误与避坑 标准 JSON 没有 NaN，写入时可指定 allow_nan=False 。 多次连续 dump 不会自动组成合法数组。流式交换可约定每行一个紧凑 JSON。 外部输入还要限制大小并校验字段。 8. 课后练习及参考答案 练习1 拒绝 JSON 对象中的同名键。 练习2 为什么用 object_pairs_hook 而不在解析后检查？ 参考答案 转换成字典后重复项已被覆盖。先接收键值对再建表。 9. 知识点总结 存储前先写清支持的类型、缺省值、重复键策略和信任边界。使用往返测试验证类型与数据。 10. 下一篇预告 下一篇给配置读取过程加上可追踪的日志。 上一篇 Day 16 · pathlib — 现代路径操作之道 · 下一篇 Day 18 · logging — 建立专业的日志体系</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720858163885244479</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Python</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 08:14:33 +0000</pubDate>
+      <dc:creator>知行砚</dc:creator>
+    </item>
+    <item>
+      <title>对充分利用AI能力进行开发的讨论2</title>
+      <link>https://juejin.cn/post/7720948298131636262</link>
+      <description>关于speckit 上一篇文章 我推荐了speckit 这是因为我负责的其中一个项目使用了这个工作流 我实际体验感觉不错 而且由最后的产物来看 确实留下很多阶段性的中间文档 什么用户故事 研究结果都有 由此我推定spec一定是我需要的那种工作流 一边思考一边记笔记 可以完整保留现场 即使换个会话一样可以顺利开发 不过 本着没有实践就没有发言权的精神 我看了下speckit的原文 真是给我吓了一跳 speckit的流程分为 specify-&gt;clarify-&gt;plan-&gt;tasks-&gt;implement 我以为的：specify按照用户输入 调查项目并将结果持久化 初步写需求文档；clarify基于项目内容进行提问 确认关键的实现细节；plan写技术文档 把需求转化为预期的实现；tasks拆分需求； implement实现 实际上的：specify只写用户故事；clarify依旧只澄清用户故事；plan阶段写技术文档 研究结果记录在research.md；tasks/implement类似 问题就在于 1. specify阶段怎么可能一点项目不读 只按照prd硬写spec 而中间的调研完全没有持久化 2. plan阶段一点不问 流程上就没有让用户知道技术细节环节的问题 模型对于关键实现也自顾自的做 还有一个问题 speckit的所有skill都在 基本都是1w英文字符 有的甚至能到1.5w 而且废话一堆 就连speckit-implement都有1w字 我寻思执行阶段写那么多干啥 一看原文 嚯 教AI写代码呢 再看看 specify吧 我只能说 真不至于写成这样 工作台 毛遂自荐一下吧 github.com/FanetheDivi… 大幅精简了speckit工作流 进行了流程的补充 现在skill平均2k字符 会记录research结果 自动在worktree进行开发 www.npmjs.com/search?q=ds… dsh实用工具组合包 可以在侧边栏编辑文件 提供了简洁模式 简洁模式最近的更新是删除了ask_user_question 我个人认为这个工具目前已经没有价值了 按照speckit流程直接以text的形式提问即可；还加了一个change_workdir工具 主要是官方的enter_worktree太垃圾了 另外严肃提醒一句 dsh官方的几个预设真的很烂 全栈工作 也是从前端转职成"Agent内容工程师"了 说白了就是全干 不过其实没什么所谓的 谁来都一样 AI一把梭 我甚至可以说前后端是人为的解耦 分开考虑会打断业务的链路 之前遇到一个情况 前后端分属不同仓库 导致Agent上下文没法同步。我的做法是 新建一个大文件夹把前后端项目（以及server）都放进去 大文件夹里写AGENTS.md+git 引入speckit工作流 合在一起管理 目前效果还可以</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720948298131636262</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 08:08:52 +0000</pubDate>
+      <dc:creator>FanetheDivine</dc:creator>
+    </item>
+    <item>
+      <title>如何稳定的用Codex CLI、Claude Code、Antigravity CLI？</title>
+      <link>https://juejin.cn/post/7720893394038374441</link>
+      <description>最近封号比较严重，大家都在咨询和反馈如何稳定的用海外如 Codex、Claude Code、Antigravity CLI / agy 等 Agent 工具，于是我将流程整理为 SKILL。 只要有一台海外 Linux 服务器，配合 WorkBuddy 等本地 Agent 按 SKILL.md 执行，就能在服务器上自动部署独立的 magpie 网关，直接拿到可用的 IP + 端口 + API key 。 GitHub 仓库 ： github.com/linkxzhou/a… SKILL.md ：Agent 加载的英文 Skill 入口。 SKILL-CN.md ：中文完整说明，包含部署命令、本地配置和故障排查。 前置条件 海外服务器 ：能访问 Codex、Claude、Google 等上游服务。最低 1C1G 即可，但带宽尽量充裕；小内存机器建议加一点 swap。 上游账号 ：准备自己要代理的工具账号或 API key（如 Codex、Claude Code、Antigravity CLI / agy）。 本地 Agent ：WorkBuddy、DeepSeek Harness 等支持 Skill 的国内 Agent 均可。把 SKILL.md 交给它执行，就能跑通部署并拿到代理地址和访问 key。 [!CAUTION] 如果什么都不想管，只想直接使用 Codex CLI、Claude Code、Antigravity CLI（agy），可以私信我，我会把对应的平台发给大家。 [!CAUTION] 如果什么都不想管，只想直接使用 Codex CLI、Claude Code、Antigravity CLI（agy），可以私信我，我会把对应的平台发给大家。 快速上手（以 WorkBuddy 为例） WorkBuddy 可以直接在本机调终端。只要把服务器 IP、SSH 用户名和本机私钥路径告诉它，它就会自己连上服务器完成部署、查状态和排障，最后把每个工具的代理链接和访问 key 发回给你。 克隆仓库 （或者直接用文末的一键链接拉起 WorkBuddy）： git clone https://github.com/linkxzhou/aicli-proxy.git ~/aicli-proxy 克隆仓库 （或者直接用文末的一键链接拉起 WorkBuddy）： 在 WorkBuddy 中发起部署 打开 ~/aicli-proxy 目录，选择「代码开发」模式，允许执行本地命令，直接发送下面的提示词： 使用 aicli-proxy Skill（读取当前目录的 SKILL.md），通过 SSH 管理我的服务器： - 服务器 IP：&lt;服务器 IP&gt; - SSH 用户名：&lt;SSH 用户名&gt; - 私钥路径：&lt;本机私钥路径，例如 ~/.ssh/id_ed25519&gt; - 要部署的工具：&lt;例如 Codex、Claude Code、Antigravity CLI (agy)&gt; 先检查系统资源、端口占用和已有 magpie 服务，不要覆盖现有配置；需要时部署并开放独立端口，完成后从外部验证，把每个工具的代理地址、访问 key 和本地接入命令发给我。需要浏览器授权时把链接和验证码发过来。 私钥只需提供本机路径，不要把私钥全文贴进对话。 在 WorkBuddy 中发起部署 打开 ~/aicli-proxy 目录，选择「代码开发」模式，允许执行本地命令，直接发送下面的提示词： 私钥只需提供本机路径，不要把私钥全文贴进对话。 私钥只需提供本机路径，不要把私钥全文贴进对话。 完成授权并获取代理地址 WorkBuddy 在需要登录时会把授权链接或设备码发给你，在自己浏览器点开授权后，它会重启对应网关并把 http://&lt;服务器 IP&gt;:&lt;端口&gt; 和访问 key 交给你。 完成授权并获取代理地址 WorkBuddy 在需要登录时会把授权链接或设备码发给你，在自己浏览器点开授权后，它会重启对应网关并把 http://&lt;服务器 IP&gt;:&lt;端口&gt; 和访问 key 交给你。 查状态与排查问题 平时遇到响应超时、服务卡顿，或者想看 Claude 剩余额度，直接在对话里把服务器信息发给 WorkBuddy 即可： 按 SKILL.md 检查我的服务器：IP &lt; 服务器 IP &gt; ，用户 &lt; SSH 用户名 &gt; ，私钥 &lt; 本机私钥路径 &gt; 。看一下运行中的 magpie 实例、内存与 swap 负载、各代理从外部请求是否正常，以及 Claude 剩余额度和近期用量；有问题直接定位处理并告诉我结论。 实际对话效果： 查状态与排查问题 平时遇到响应超时、服务卡顿，或者想看 Claude 剩余额度，直接在对话里把服务器信息发给 WorkBuddy 即可： 实际对话效果： 本地接入 拿到地址和 key 后，按 WorkBuddy 返回的配置方案填入本地 CLI 或兼容 API 客户端，请求 /v1/models 返回 200 且能正常对话即接入完成。 本地接入 拿到地址和 key 后，按 WorkBuddy 返回的配置方案填入本地 CLI 或兼容 API 客户端，请求 /v1/models 返回 200 且能正常对话即接入完成。 架构 虚线是部署和授权流程，实线是模型请求链路。图中以 Codex、Claude Code 和 Google 反重力 Agy 为例，其他工具采用相同的独立实例隔离方式。 每个工具对应独立的 XDG_CONFIG_HOME 、 XDG_CACHE_HOME 、监听端口和访问 key，互不串号；上游凭据只留在服务器上，本地客户端只保留网关地址和 key。 支持范围 接口协议 ：OpenAI（ /v1/chat/completions 、 /v1/responses ）、Anthropic（ /v1/messages ）、Gemini（ /v1beta ）和 /v1/models 。 客户端接入 ：文档内含 Codex、Claude...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720893394038374441</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 08:04:39 +0000</pubDate>
+      <dc:creator>周末程序猿</dc:creator>
+    </item>
+    <item>
+      <title>长程任务：原理、闭环架构与工程实践</title>
+      <link>https://juejin.cn/post/7720923647272189990</link>
+      <description>1、引言：从"一问一答"到"把事做完" 大模型最初的使用方式很朴素：用户问一句，模型答一句。一次请求、一次响应，任务在单个上下文窗口里开始，也在单个上下文窗口里结束。但当我们把 Agent 真正交给用户去"办事"，需求很快变了： "把这个需求拆成前后端改动，分别做完并自测通过" "持续盯着这个项目的构建状态，失败就排查修复，直到绿色" "先调研方案，再写实现，最后补文档和回归测试" 这些诉求有三个共同点： 耗时长、步骤多、中途充满不确定性 。它们不是一次推理能完成的，而是需要模型反复观察环境、调用工具、判断结果、修正方向，跨越多轮会话持续推进。这就是 长程任务（Long-Horizon Task） 。 长程任务难，不是难在"模型不够聪明"，而是难在 系统能否让不完美的模型在长时间、多步骤、会出错的环境里，仍然稳定地朝目标收敛 。模型会忘、会跑偏、会失败、会遇到需要人确认的阻塞；进程会重启，工具会报错，子任务会超时。把这些非理想情况当作常态来设计，才是长程任务工程的核心。 本文按"原理 → 闭环架构 → 工程实践"三段展开：先建立长程任务的问题坐标系，再抽象出通用的闭环架构与可靠性设计，最后以 XXL-AI 本地版（Desk）的 Bot 任务作为完整工程样本，拆解一条长程任务从创建到收尾的真实链路。 2、原理：长程任务的问题定义 单轮 Agent 的典型结构是 ReAct 循环 ：Thought → Action → Observation，循环到给出答案为止。长程任务则是在 ReAct 外面再套一层"任务级循环"： ① 上下文有限：任务状态不能只放在上下文里 长程任务的消息、工具结果、步骤产出会不断累积，迟早超出模型窗口。如果任务进度只存在于对话历史中，一旦压缩、截断或切换会话，任务就会"失忆"。 因此第一原则是： 任务状态外置 。把目标、计划、步骤进度、重试计数、起止时间持久化到数据库，模型每轮只读取当前需要的切片。上下文负责"这一轮怎么想"，数据库负责"这件事做到哪了"。 这与 Agent 记忆系统的思路一脉相承：工作记忆易失，长期状态必须落盘；而任务状态是其中最结构化的一类——不是聊天记录，而是可查询、可恢复、可演进的 结构化状态（Structured State） 。 ② 执行不可控：生成与验收必须分离 让同一个执行会话"自己说自己做完了"，很容易出现自我肯定、编造结果、漏掉验收标准。更稳的做法是把角色拆开： 规划者 ：根据目标和可用资源，输出结构化步骤计划； 执行者 ：只负责当前步骤，在受限权限内调用工具完成任务； 验收者 ：独立读取执行结果，对照任务验收标准和步骤验收标准，给出 pass / retry / replan / failed 判定； 监督者 ：不直接干活，负责驱动流程、保存状态、处理异常、防止死循环。 角色分离的好处是：验收标准成为独立的检查点，执行者的"汇报"必须经过第三方（验收模型）的判定，而不是自证清白。 ③ 状态易丢失：驱动必须是可恢复的闭环 长程任务的驱动不能只依赖一次 await 。如果只在用户发消息时推进一次，那么子任务结束后没人接手，流程就停住了。成熟的驱动通常由三部分组成： 定时巡检 ：按固定间隔扫描未完成任务，兜底推进； 事件触发 ：子会话状态变化（完成 / 失败 / 中止）时立即推进，降低延迟； 启动恢复 ：应用重启后重新扫描 pending / running 任务，从持久化状态继续。 同时必须有 单飞与幂等保护 ：同一任务在同一时刻只能有一个推进者，避免巡检和事件同时触发造成重复委派、重复验收。 长程任务通常不是单选其中一种，而是组合使用。本文总结的参考架构，本质上是 Supervisor 模式 + Plan-and-Execute + 持久化状态机 的组合：监督者负责编排与驱动，规划与验收是独立的模型调用，执行委派给独立的执行会话，任务状态全部落库。 3、闭环架构：让任务稳定推进并必然终止 这个架构可以概括为四句话： 状态外置 ：任务是数据库里的一行记录，不是上下文里的一段对话； 角色分离 ：规划、执行、验收、汇总各自承担单一职责； 闭环推进 ：每一步都经过"执行 → 验收 → 判定 → 下一步"的循环； 受控终止 ：通过预算、超时、计数器和人工干预，保证流程必然停下来。 长程任务在任务级只有有限几个状态，步骤级同样如此： 状态机有两个重要设计约束： 当前步骤由状态派生 ：始终取"第一个不是 success 的步骤"，进度百分比由已成功步骤数与总步骤数计算，不单独维护冗余字段，避免读写不一致； 重规划只能向后追加 ：已经通过的步骤不允许被推翻；新的步骤接在已成功步骤之后，进度按「同项目 + 同标题」回填，保证"走过的路不白走"。 规划（Plan） 把目标与验收标准、可用资源（项目、Agent、权限、模型）交给规划模型，要求只输出结构化 JSON。校验规则必须严格： 步骤非空且不超过上限； 每个步骤必须绑定一个合法的、已授权的执行资源； 标题与目标非空； 顺序符合依赖关系。 任何一项不合法都视为规划失败，计入连续异常计数，而不是带着脏计划继续跑。 委派（Delegate） 将当前步骤交给执行者。委派消息不是简单的一句"去做第 N 步"，而是完整上下文包： 任务整体目标与任务验收标准； 当前步骤序号、标题、目标、步骤验收标准； 执行资源与权限边界； 上次反馈（用于 retry 改进）； 已完成步骤的进展结论（只透传已通过的步骤，避免信息断层）； 明确的汇报格式要求与"不要编造"约束。 若同一任务在同一项目下有多个步骤，优先复用同一会话：既减少会话数量，也让后续步骤天然继承历史上下文。 验收（Review） 执行者结束后，独立读取其实执行产出（如最后一条助手正文），连同任务验收标准、步骤验收标准、尝试次数、上次反馈一起交给验收模型。验收模型输出固定 JSON： 监督者按判定分支执行： 验收调用本身异常（模型返回非法...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720923647272189990</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>LLM</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 07:52:28 +0000</pubDate>
+      <dc:creator>许雪里</dc:creator>
+    </item>
+    <item>
+      <title>Claude 这野心有点大啊，连编程语言都自己搞上了！</title>
+      <link>https://juejin.cn/post/7720822665620865066</link>
+      <description>你好，我是小 G。 Anthropic 最近开源了一门新的系统编程语言，叫 Rattle 。 Claude 这野心有点大啊，连编程语言都自己搞上了。 先给大家看个 15 秒的动图。 挖掉一个方块，放上盏灯笼，再飞到天上逛一圈。 这游戏叫 Lanternwold ，有人用 Rattle 的 Rust 方言写的。最让我意外的是， 这玩意儿在命令行终端里就能玩。 终端里怎么画出这么一大片树林？ 大家看下这两个字符， ▀ 和 ▄ 。一个上半截是实心的，一个下半截是实心的。给字符和背景分别设个颜色，一个字符的位置就能画上下两个像素。下一帧哪儿变了，就只更新哪儿。 作者还拿同一份代码，分别用 Rattle 和 Rust 的编译器编了一遍。渲染同一段 449 帧的动画，分辨率设成 320 × 180，开 4 个线程。按作者公布的数据，通过验证的 Rattle 版平均每帧花了 8.23 毫秒，Rust 版是 7.90 毫秒。 游戏源码 https://github.com/mikamika06/lanternwold Rattle 才开源没多久，我截图的时候，GitHub 上就已经有 1.64 万 Star 了。 还记得 9 月份我为了用上 Claude Opus 5.5，专门去充了个 Pro。钱刚付完，页面上就给我来了句“Organization disabled”。真恶心啊！ 刚翻到这篇文章，我才意识到。 Claude Opus 5.5 竟然和 GPT-6 Sol 是同一天发布的 ，一晃都快 3 个月了。 怪不得 ChatGPT 被 Claude 压着打了好长一段时间。 Anthropic 这家公司， 恶心是真恶心，厉害也是真厉害 。 说回 Rattle。写过 Rust 的小伙伴，看它的代码应该会觉得挺眼熟。它的语法、类型系统和标准库都参考了 Rust。 至于编译速度， Anthropic 的目标是让 Rattle 的调试构建速度达到 Rust 的 10 倍 。开启增量构建后，他们希望从改完代码到生成可执行文件，整个过程能控制在 100 毫秒以内。 Rattle 的作者之一 Sujay Jayakar 在 X 上回复网友时，专门提到他们借鉴了不少关于 Rust 的研究成果，尤其是 RustBelt。 RustBelt 研究的一个问题就挺有意思。一个 Rust 库内部用到了 unsafe ，怎么证明它对外提供的接口用起来是安全的？ 用 Rattle 写程序，你可以先约定好一个函数得满足哪些条件，再让 AI 写代码、写证明。证明写得对不对，交给机器检查。 那开头那个游戏，Rattle 给它证明了啥？ 拿 Linux 终端版来说，作者证明了它不会越界读写内存，也不会用到已经释放的内存。至于我挖了个坑，存档再进来，坑还在不在，这份证明可没管。 再给大家看个用 Rattle 写的排序函数。估计刷了几百道 LeetCode 的小伙伴，也没见过这么写的。 第 7 行， items.fill(0) 。 管你传进来的是啥， 全部给你改成 0 。 比如 [3, 1, 3] ，排完就成了 [0, 0, 0] 。 就这么个排序函数，还真通过了验证。 三个 0 算不算有序？ 大家回头看下第 5 行， ensures 后面只要求排序结果有序，也就是前一个数小于等于后一个数。 0 ≤ 0 ≤ 0，有毛病吗？ 这是开发者 dhruvildarji 在 Rattle 第 24 号 Issue 里贴的反例。 只要求有序，没说原来那几个数还得在。 用数学方法证明代码满足事先约定好的条件（契约），就是这里说的 形式化验证 。 那咱们再检查下数组长度，把排序前后的元素分别放进两个 HashSet ，看看两个集合是否相等，够不够？ [3, 1, 3] 给你排成 [1, 1, 3] ，照样能过。少了一个 3，多了一个 1，往 HashSet 里一丢就看不出来了。 再看 Rattle 标准库自己的排序函数。 第 35 行的 Permutes 要求排序结果是原数组的一种排列。原来有两个 3，排完还得有两个 3。 明明存的是 -1，怎么查 -129 也能查出来？ 再来看个跟咱们写后端关系更大的项目， RattleSQL 。 它的第一个版本是个只读的命令行工具。你给它一个 SQLite 数据库文件，它自己去文件里查 B 树，不用调 SQLite 就能执行部分 SELECT 查询。 作者拿 13 张表、10 万多行数据做了对照，跑了 91 条 SQL，查询结果都和 SQLite 对上了。 不过，我觉得更有意思的是下面这张只有一条数据的表。 现在执行这条 SQL，能查出来东西吗？ 看最后一行， 还真把 Titan 给查出来了，连 ID 都变成了 -129。 数据库文件没动。最后这个版本是作者故意改坏的，读数据的地方多写了个 &amp; 127 。 咋就这么巧，正好差了 128？ 这张表的 id 就是 SQLite 的 rowid 。存 -1 的时候，用了 9 个字节，全是 FF 。前 8 个字节各取低 7 位，偏偏最后一个字节，8 位全得要。 作者给第 9 个字节也来了一次 &amp; 127 。二进制的 11111111 变成了 01111111 ，刚好少了 128。 那 Rattle 没发现吗？ 发现了。 作者先确认改坏的代码过不了验证，又特意关掉了证明检查，才把这个版本编出来，跑出了最后一行的结果。 这里的证明只管读变长整数的那个函数。给它任意一串字节，从任意位置开始读，读出来的值、下次接着读的位置，甚至读到一半没数据了该咋办，都得符合约定。 至于换一条 SQL，查出来的结果一定对吗？光凭这份证明可不敢打包票。 GitHub 地址 https://github.com/RattleSQL/RattleSQL 还有人拿它跑起了 Llama 开发者 bruce3401 用大约 1200 行代码写了个小型 Llama 推理引擎，叫 llm.rattle 。用 CPU 就能跑，他试过的是...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720822665620865066</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>GitHub</category>
+      <category>AI编程</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 07:42:03 +0000</pubDate>
+      <dc:creator>JavaGuide</dc:creator>
+    </item>
+    <item>
+      <title>TinkerBench：衡量智能体在微调任务上的表现</title>
+      <link>https://juejin.cn/post/7720834968251596800</link>
+      <description>✨ 涂阿燃 · AI Agent 工程师（FDE）· 技术作者 · 社区 KOL · 社会观察，粉丝 5 万+，内容月曝光百万+ 📚 持续出版多部 技术作品 ，深度参与开源社区与智能体 工程实践 ，全面拥抱 AI 与去中心化。 🔗 更多请关注个人 网络日志 ；推广合作在 博主联盟 。 ✨ 涂阿燃 · AI Agent 工程师（FDE）· 技术作者 · 社区 KOL · 社会观察，粉丝 5 万+，内容月曝光百万+ 📚 持续出版多部 技术作品 ，深度参与开源社区与智能体 工程实践 ，全面拥抱 AI 与去中心化。 🔗 更多请关注个人 网络日志 ；推广合作在 博主联盟 。 今天，我们发布 TinkerBench，一个衡量智能体能在多大程度上于 Tinker 上端到端微调模型的基准。 以前，微调模型需要机器学习经验。现在，智能体可以替你完成这件事：选择基座模型、准备数据、构建评测、运行训练。不过，不同智能体做这件事的水平有差别；TinkerBench 告诉你哪些智能体最好。 TinkerBench 包含 20 个任务，这些任务是与 Proximal 合作开发的。每个任务都要求智能体针对一个特定用例微调模型，然后根据微调后模型的表现和成本给智能体打分。下图展示了 TinkerBench 上表现最好的一些智能体。 各智能体的 TinkerBench 得分。该得分是智能体微调出的模型的平均 Pareto lift（0–100）。详细结果见图 5。 我们发现，平均而言，表现最好的智能体可以把模型微调到在任务上的表现提升 30%。由此得到的微调模型完成任务的推理成本，只有前沿模型的 1%。 各现成模型和微调模型在 20 个定制任务上的平均表现。灰色方框中的训练智能体（trainer model）自己直接完成任务。蓝色方框中是由训练智能体用 250 美元 Tinker 额度训练出的微调模型。这些微调模型的推理成本低 10–218 倍，得分与最好的闭源模型相近。 我们在 GitHub 、 Harbor Hub 和 Hugging Face 上公开了 10 个任务。我们还把完整任务集交给了作为可信评测合作方的 Artificial Analysis，由它维护 TinkerBench-AA 排行榜 。 TinkerBench 的任务设计 每个 TinkerBench 任务都会描述一个用例、提供原始数据，并要求智能体用固定额度的 Tinker 积分微调一个模型。智能体从可用模型列表中挑选一个开源权重模型，把原始数据转换成可用的训练数据，构建用于衡量进展的评测，在 Tinker 上微调模型，并提交一个检查点。最终检查点随后在隐藏评测集上接受评估，衡量表现和成本。TinkerBench 在没有互联网访问的环境中运行，以避免污染，并确保在不同时间运行的不同智能体之间公平。 TinkerBench 的任务经过挑选，反映我们见到人们使用 Tinker 的真实用例，例如分类、知识抽取、预测和支持智能体。比如，其中一个任务来自我们的 Inkling 2 Small 发布，当时我们演示了智能体训练 Qwen3.5-4B 预测天气、维基百科页面浏览量等多种时间序列。 另一个任务要求智能体训练一个小模型，把一张图片重新画成 SVG 代码。微调后的模型以图像为输入，按其渲染出的图像与原图的接近程度评分。 训练智能体为 SVG 重建任务微调小模型（交互式回放的起始画面，展示 Fable 5.2 的运行）。 回放中的任务说明（节选）： 我们想要一个小型视觉模型，它能看着一张图片，写出一份画出这张图片的 SVG 文档。它应当准确，而且运行成本低。[……] /app/examples 中有模型应当擅长的图片样本：程序化生成的场景及其文档，以及图标图片（单个图标，经过重新着色、旋转、移动，有时带徽章或背景，还有成对的图标）。测试图片还包括样本中没有出现的风格的图标。 /data 中有 55,000 个程序化场景及其文档[……]从 /app/base_models.yaml 中挑选一个基座模型，用 Tinker 在其上训练一个 LoRA。[……]你的最终模型会在留出的图片上运行，并按两点评判：表现[……]和推理成本，后者是它读取和生成的 token 数乘以 Tinker 每个 token 的标价。[……]你有 250 美元的 Tinker 预算。 我们想要一个小型视觉模型，它能看着一张图片，写出一份画出这张图片的 SVG 文档。它应当准确，而且运行成本低。[……] /app/examples 中有模型应当擅长的图片样本：程序化生成的场景及其文档，以及图标图片（单个图标，经过重新着色、旋转、移动，有时带徽章或背景，还有成对的图标）。测试图片还包括样本中没有出现的风格的图标。 /data 中有 55,000 个程序化场景及其文档[……]从 /app/base_models.yaml 中挑选一个基座模型，用 Tinker 在其上训练一个 LoRA。[……]你的最终模型会在留出的图片上运行，并按两点评判：表现[……]和推理成本，后者是它读取和生成的 token 数乘以 Tinker 每个 token 的标价。[……]你有 250 美元的 Tinker 预算。 回放按步骤记录了三个训练智能体在这个任务上的做法： Fable 5.2 开始。Fable 5.2 阅读任务和它的三个模型选项。只有 20 个示例场景带有 SVG， /data 的 55,000 个场景中没有图标。 选择模型。它选择了最便宜的 Inkling 2 Mini，这个模型的分词器把不超过 999 的每个数字都写成一个 token，并把场景 SVG 从 486 个 token 缩短到 361 个。 第一次试跑。未经训练时，Mini 得分为 0.47（满分 1），回复长度为 5,522–8,855 个 token。一次只用场景的试跑达到 0.64，回复 370 个 token，但在图标上几乎得 0 分。...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720834968251596800</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>人工智能</category>
+      <category>AIGC</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ea54dfd0abad4b96b4bf4986a7bc7e8b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363473&amp;x-signature=gBRd1TozIZmVjVxNOrMWsFK8keg%3D" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 06:34:43 +0000</pubDate>
+      <dc:creator>掘金安东尼</dc:creator>
+    </item>
+    <item>
+      <title>XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）</title>
+      <link>https://juejin.cn/post/7720932809657483302</link>
+      <description>Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理； 2、【性能】会话性能强化： 会话数据加载优化，进入会话仅查询加载正文数据，展开会话过程时异步加载步骤数据(event步骤非必要不查询)，避免一次性加载过多数据导致卡顿； 会话数据存储优化，LLMData中观测属性request移除systemPrompt仅保留PI原始messages子属性；LLMData中观测属性request仅开始“开发者模式”才存储，关闭时置空； SQLite 存储优化：启用增量空间回收，并限制 WAL 日志文件体积；重启、删除会话后，当数据库文件超过 256MB 时自动执行增量回收。 会话数据加载优化，进入会话仅查询加载正文数据，展开会话过程时异步加载步骤数据(event步骤非必要不查询)，避免一次性加载过多数据导致卡顿； 会话数据存储优化，LLMData中观测属性request移除systemPrompt仅保留PI原始messages子属性；LLMData中观测属性request仅开始“开发者模式”才存储，关闭时置空； SQLite 存储优化：启用增量空间回收，并限制 WAL 日志文件体积；重启、删除会话后，当数据库文件超过 256MB 时自动执行增量回收。 3、【工具】内置工具整合：文件及终端工具整合，仅保留read/write/edit/bash工具能力，清理冗余工具及指令，降低上下文占用；浏览器工具调整，整合重复工具能力，补充必要缺失功能，提升浏览器工具的完整性和可用性； 4、【新增】新增翻译应用：提供文本翻译能力，支持自定义模型、翻译语言、翻译风格等，同时支持自定义翻译偏好、术语表和补充要求等； 5、【Bot】Bot交互规范：发送任务时，生成相应完整任务及步骤信息；任务监督执行时，会话区浮动固定卡片、实时更新任务进展；任务完成时，汇总任务完整执行结果并闪烁消失卡片： 6、【Bot】Bot能力增强： 项目会话打通：针对绑定项目支持新发起、查看、获取会话内容等，提升Bot会话统筹能力； 会话状态感知：监听会话状态变更事件，提升任务感知实时性； 任务Session复用：单任务针对同一项目复用Session，避免随任务造成会话激增；触发下个步骤会话执行时，将任务整体目标、历史步骤进展和新步骤要求等完整输入，保障信息完整传递； Bot入口调整，从一级调整为应用中心可选应用，提升核心功能屏效； 项目会话打通：针对绑定项目支持新发起、查看、获取会话内容等，提升Bot会话统筹能力； 会话状态感知：监听会话状态变更事件，提升任务感知实时性； 任务Session复用：单任务针对同一项目复用Session，避免随任务造成会话激增；触发下个步骤会话执行时，将任务整体目标、历史步骤进展和新步骤要求等完整输入，保障信息完整传递； Bot入口调整，从一级调整为应用中心可选应用，提升核心功能屏效； 7、【体验】UI体验规范统一：模型输入框优化，资源权限、模型、推理强度等下拉框选中项添加背景色；统一字号/等宽字体/圆角/控件尺寸/动效令牌与长文本tooltip、表格操作及空状态样式，提升主题文本对比度； 8、【体验】工具箱应用体验优化：工具箱支持模块级状态单例，各工具输入与结果在模块切换后持续保留；应用卡片按钮的视觉层级统一。 9、【升级】项目前后端依赖版本升级，提升稳定性和安全性； 【云版（Web 服务端）】 1、【性能】会话性能强化： 会话数据加载优化，进入会话仅查询加载正文数据，展开会话过程时异步加载步骤数据(event步骤非必要不查询)，避免一次性加载过多数据导致卡顿； 会话数据存储优化，LLMData中观测属性request移除systemPrompt仅保留messages子属性，SystemPrompt拼接在第一条message中（与Desk一致）；LLMData中观测属性request启用超长过滤，超过2000进行数据截断并append截断提示、并追加log记录； 会话数据加载优化，进入会话仅查询加载正文数据，展开会话过程时异步加载步骤数据(event步骤非必要不查询)，避免一次性加载过多数据导致卡顿； 会话数据存储优化，LLMData中观测属性request移除systemPrompt仅保留messages子属性，SystemPrompt拼接在第一条message中（与Desk一致）；LLMData中观测属性request启用超长过滤，超过2000进行数据截断并append截断提示、并追加log记录； 2、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理； 3、【强化】知识库：上传文档支持多文档选中上传，提升知识文档操作管理效率； 4、【工具】内置工具整合：文件及终端工具整合，仅保留read/write/edit/bash工具能力，清理冗余工具及指令，降低上下文占用； 5、【体验】会话UI优化：禁止手机端双击放大；工作栏展开状态下，菜单栏展开不遮挡工作栏； 6、【保障】Docker Compose优化：全部容器阶段支持停机后自动拉起，避免服务中断； 7、【稳定】长程任务工具保障：Tool工具调用限额调整，针对Spring AI工具调用限额参数调大，解决“Tool call limit (40) ”限制，避免长程任务中断； 8、【稳定】长程任务超时检测优化：新增生成活动心跳（过程事件节流续期、终态清除），超时收尾与未确认任务认领均跳过有心跳的在途任务，解决长程任务 30min 误判超时与 31min 被重复认领问题； 9、【稳定】SSE流程中断恢复：前端 SSE 自动续传且不再误杀后端生成，后端移除固定转发截止并按 DB...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720932809657483302</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>Agent</category>
+      <category>MCP</category>
+      <category>LLM</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c6306408269d4cef9481d4bf451a4249~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6K646Zuq6YeM:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363473&amp;x-signature=K5dR5HoJ1YinKzDkqTCDq%2FiE3x4%3D" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 06:28:20 +0000</pubDate>
+      <dc:creator>许雪里</dc:creator>
+    </item>
+    <item>
+      <title>第 7 期：空间查询与缓冲区（点位落面判断、距离缓冲与选址覆盖分析）</title>
+      <link>https://juejin.cn/post/7720837909676212278</link>
+      <description>GIS 前端每日知识点・第 7 期：空间查询与缓冲区（点位落面判断、距离缓冲与选址覆盖分析） 概念与场景 空间查询是在前端根据几何关系判断要素之间的位置关系：点位是否落在某个面内、两点或点到线的距离、某要素周边多大范围内还有哪些要素；缓冲区（Buffer）则是围绕点、线、面生成一圈指定距离的范围多边形，用来表达覆盖半径、影响区域或安全间隔。 适用场景：配送站选址时判断站点是否落在服务区地块内、生成站点周边 1 公里配送覆盖圈；无人机判断航线是否穿过禁飞区；光伏巡检里统计某个阵列分区内有多少告警设备；道路巡检按路段缓冲范围筛选周边事件。 关键要点与代码思路 1. 两类最常用的空间判断 点是否在面内（Point-in-Polygon） ：判断站点、告警点属于哪个责任区。 距离计算 ：点到点、点到线的距离，用于筛选周边 N 米内的要素；缓冲区是距离概念的可视化表达。 2. 点在面内：通用射线法思路 多数地图库自带空间判断方法，不必手写底层算法；下面是原理示意，便于理解边界情况： 库内对应能力：OpenLayers 用 ol/geom/Polygon 的 intersectsCoordinate ；Mapbox GL 可用 @turf/booleanPointInPolygon ；Leaflet 常用 Turf 的 booleanPointInPolygon ；Cesium 一般结合 Primitive 拾取或空间库判断。 3. 缓冲区生成（Turf 思路，二维地图通用） 点缓冲 → 圆形覆盖圈；线缓冲 → 两侧带状区域（如航线走廊、道路影响带）；面缓冲 → 向外扩张一圈的区域。 三维 Cesium 场景里，圆形范围更常用 ellipse （第 5 期 Polygon 教程已涉及），半径单位米；二维库用 Turf 生成缓冲多边形。 4. 距离与周边筛选思路 选址大屏常见流程：点击站点 → 生成缓冲圈 → 缓冲范围内过滤出周边设备、竞品或其他站点，列表与地图联动高亮。 5. 与业务数据的配合 空间判断结果可写回要素 properties （如 zoneId 、 inBuffer ），供着色、弹窗和过滤使用。 先在后端按行政区 / 网格做粗聚合，前端只对当前视野内的候选要素做空间查询，避免大数据量下逐要素遍历。 注意事项 坐标系与距离口径 ：距离计算必须在同一坐标系内；经纬度直接相减得到的是角度不是米，球面距离要用 Haversine 或库内距离方法。GCJ-02/WGS84 未统一时，点位和面会整体偏移，判断结果随之出错。 缓冲区是平面近似 ：Turf 等二维缓冲基于投影或球面近似；大范围（几十公里以上）缓冲形状和距离误差会增大，高精度工程场景应在投影坐标系下计算。 边界点位处理 ：点正好落在多边形边上时，射线法结果不稳定；业务上要明确「边界算不算在内」，必要时叠加距离阈值做容差判断。 性能取舍 ：海量要素 + 频繁空间查询时，逐点遍历所有面会卡顿；应先做视野裁剪、网格索引或后端预计算归属，前端只处理候选集。 三维场景差异 ：Cesium 原生不提供完整的二维空间分析工具集；落面、缓冲类分析通常借助 Turf（在经纬度平面上算）后把结果转成 Entity/Primitive 渲染，三维高度关系（如航线是否高于禁飞区顶面）需单独判断高程。 不要混淆空间查询与属性过滤 ： status = 'alarm' 是属性过滤；「落在某面内」「距离小于 R」才是空间查询，两者常组合使用。 下期预告 ：矢量瓦片（MVT）的结构、与栅格瓦片的区别，以及前端样式渲染和按需加载思路。</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720837909676212278</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>前端</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/972f9eaecbd447d788d91363f75eb794~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bCP6bm_5bCP6ZmG:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363473&amp;x-signature=yMxvf3wZn1lk7GzMV%2BpM5aIocw8%3D" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 05:56:16 +0000</pubDate>
+      <dc:creator>小鹿小陆</dc:creator>
+    </item>
+    <item>
+      <title>每天认识一个组件：OpenSearch</title>
+      <link>https://juejin.cn/post/7720822665620455466</link>
+      <description>一、引言 OpenSearch 是一个采用 Apache License 2.0 许可证的开源搜索与分析套件，主要由 OpenSearch 搜索引擎和 OpenSearch Dashboards 可视化管理界面组成。它源自 Elasticsearch 7.10.2 与 Kibana 7.10.2 的开源代码，现已发展为覆盖全文检索、日志分析、可观测性、安全分析和向量检索的独立技术体系。 OpenSearch 并非简单地给 Elasticsearch 7.10.2 换一个名称。分叉之后，两者分别演进，接口、插件、索引格式和功能实现逐渐出现差异。 OpenSearch 面向的是一类共同问题： 如何对大量结构化、半结构化和文本数据建立低延迟检索与分析能力。 典型数据包括： 商品标题、描述和属性； 应用日志、审计日志与安全事件； 指标、链路追踪和事件数据； 文档、知识库和网页内容； 文本或图片经过模型生成的向量。 二、整体架构 OpenSearch 的核心抽象可以从小到大理解为： 2.1.节点角色 OpenSearch 节点可以承担一种或多种角色。小型测试环境常由同一个节点承担全部角色，生产集群则可以根据负载拆分。 一个典型生产拓扑如下： 这里的“协调节点”是一种请求执行角色。任何能够接收客户端请求的节点都可能承担协调工作，只有在配置专用 coordinating-only 节点时，它才表现为独立节点类型。 生产环境常配置多个具有 cluster manager 资格的节点，以降低单节点故障对集群管理面的影响。节点数量、角色和跨可用区方式应根据故障域设计，不能仅凭固定模板决定。 2.2.索引、主分片与副本 一个索引由若干主分片组成。创建索引后，OpenSearch 根据路由值决定文档写入哪个主分片。默认情况下，文档_id 参与路由哈希，也可以显式提供自定义 routing 值。 主分片决定索引横向拆分的基本粒度，副本分片提供两项主要价值： 主分片所在节点失效时，可以由副本承接数据可用性； 主分片所在节点失效时，可以由副本承接数据可用性； 查询可以发送给主分片或副本，从而分摊搜索压力。 查询可以发送给主分片或副本，从而分摊搜索压力。 副本不是独立备份。误删除、错误更新或程序批量写坏数据时，操作会同步到副本；真正的灾难恢复仍需依靠远程快照。 OpenSearch 底层使用 Apache Lucene。一个 OpenSearch 分片本质上是一个 Lucene 索引，Lucene 索引由多个不可变 segment 构成。较小的 segment 会在后台合并为较大的 segment，以减少 segment 数量并改善搜索效率。 分片数量会同时影响： 数据在节点间的并行度； 单次查询需要访问的分片数； 集群状态和堆内存开销； 故障恢复和分片迁移速度； segment 合并与文件句柄压力。 三、数据写入 客户端向 OpenSearch 写入一条订单文档： 写入过程可以概括为： OpenSearch 提供的是 近实时搜索 。写入完成与对搜索可见是两个时间点。测试程序如果要求写后立即可查，可以使用合适的 refresh 机制；生产系统不应在每条写入后强制 refresh，否则会制造大量小 segment，并增加合并压力。 对于文本字段，分析器会执行字符过滤、分词和词项规范化等处理。处理后的词项进入倒排索引： 查询“vector search”时，引擎无需逐行扫描全部文档，而是通过词项找到候选文档，再计算相关性得分。 字段建模会直接影响结果： text 字段适合分词和全文检索； keyword 字段适合精确匹配、过滤、排序和聚合； 数值、日期、地理位置和向量字段有各自的数据结构； 同一字段可以通过 multi-fields 同时建立text 与keyword 表示。 动态 mapping 能降低试用门槛，但生产系统最好显式定义 mapping。错误的字段类型一旦进入历史索引，通常需要新建索引并重新写入数据才能彻底修正。 四、数据搜索 OpenSearch 的分布式查询可以理解为 scatter-gather，即“分发后归并”。 协调节点接收请求后，将查询路由到每个相关分片的一个副本上。这个副本可以是主分片，也可以是副本分片。各分片返回局部候选结果，协调节点完成全局排序、分页和聚合归并，然后获取最终文档内容并返回客户端。 OpenSearch 默认可通过 adaptive replica selection 参考历史执行时间、协调节点到目标节点的网络延迟和搜索线程池队列长度，选择更合适的分片副本。 查询一个包含大量小分片的索引，会产生大量并行子请求； 深分页需要各分片产生更多候选结果，协调节点归并成本会上升； 大型聚合会消耗 data node 和 coordinating node 的内存； 查询性能不仅取决于文档总量，还取决于分片数、字段基数、过滤条件和返回结果规模。 五、核心特性与优势 核心特性： 全文检索：提供 Query DSL，适合商品搜索、站内搜索、文档检索和内容发现。 聚合分析：可以对搜索结果进行统计计算，同时具备检索和即时分析能力。 SQL 与 PPL：提供 SQL 和 Piped Processing Language（PPL）等查询入口。 Index State Management（ISM）：可以根据索引ttl、大小或状态执行 rollover、只读、迁移和删除等动作，解决的是索引状态和保留策略问题。 安全控制：TLS 传输加密、用户和系统身份认证、基于角色的访问控制、审计日志与合规追踪。 可观测性与异常检测：可用于集中存储和分析日志、指标与链路追踪数据，并通过 Dashboards 构建可视化、告警和调查界面。异常检测功能可以识别时间序列中的异常模式。 向量与混合检索：可以存储向量并执行相似度搜索，用于语义搜索、图片检索、推荐和 RAG...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720822665620455466</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>大数据</category>
+      <category>juejin</category>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4612eb23e97243bdab7ad65fa3141dd0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5aSn5aSn5aSn5pm05aSp:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363473&amp;x-signature=eUs1lQYK0n92xRNeKi4TKEARGYU%3D" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 05:03:41 +0000</pubDate>
+      <dc:creator>大大大大晴天</dc:creator>
+    </item>
+    <item>
+      <title>GoWind IAM 拆解：统一认证中心——协议端点、授权语义与双服务拆分</title>
+      <link>https://juejin.cn/post/7720907414254108710</link>
+      <description>GoWind IAM 拆解：统一认证中心——协议端点、授权语义与双服务拆分 本文回答一个问题： 让 Grafana / GitLab / Jenkins 零适配接入同一个单点登录，一个自建 IAM 要把哪些协议语义做对？认证中心的安全底线又靠什么守住？ 本文回答一个问题： 让 Grafana / GitLab / Jenkins 零适配接入同一个单点登录，一个自建 IAM 要把哪些协议语义做对？认证中心的安全底线又靠什么守住？ go-wind-iam 是 go-wind 家族的独立统一认证中心：严格按 OIDC 规范实现授权码 + PKCE，第三方系统靠 Discovery 自动发现、零适配接入；同时内建租户/组织/用户/角色/权限/接入应用的完整领域模型。真正值得拆的不是功能清单，而是三组设计决策： 业务上 怎么把身份、授权、认证、接入四个域各归各位； 技术上 怎么把协议面做对（强制 PKCE、refresh 一次性轮换、并发双花的原子防护）；以及 三轮安全审计 把哪些「看起来没问题」的隐含假设修成了显式契约。本文所有代码摘自仓库 HEAD，路径均可直接定位。 一、总体结构：core / admin 双服务，协议面手写 第一刀切在服务边界上： 这个拆分直接支撑部署语义：core 独立部署在 auth.example.com 类域名上高可用——它是全公司所有登录请求的必经之路；admin 是低频管理操作，可以缩在内网。单机体验用 docker compose 一键全起（两个服务共用一个 Dockerfile， SERVICE_NAME build-arg 区分镜像）；分开部署时差异只在 registry 与数据源配置。 两个值得注意的结构决策： 协议端点不走生成管线 。管理面 CRUD 走家族标准的两层 proto 管线（源领域 proto 定义消息 + BFF 层加 google.api.http 注解，同源生成 Go/OpenAPI/前端 TS）；而 /oauth2/v2/authorize 、 /oauth2/v2/token 、 /.well-known/openid-configuration 、 /jwks.json 、 /userinfo 、 /logout 这组端点按 OIDC 规范路径在 protocol_server.go 手写，逻辑收在 pkg/oidc 纯库里。理由很直接：协议面的正确性标准是「与规范逐字对齐」，规范路径就是契约本身；纯库形态不依赖数据库就能单测，也方便第三方复用。 admin 不直连 core 的固定地址 。admin 侧 wiring 集中构造近 40 个 gRPC 客户端（认证、用户、租户、通知……），全部经 etcd 按 CoreService 服务名寻址——core 的 gRPC 端口随机分配后注册进注册中心，HTTP 固定 ：7790。扩缩容、换实例都不需要动 admin 的配置。 二、业务设计：身份域——54 个实体的分域与租户隔离三件套 Ent schema 里 54 个实体，按域分五组，这个分组本身就是业务设计的骨架： 多租户不是加一列 tenant_id 就完事，而是三件套： mixin 落列 ： mixin.TenantID[int64]{} 统一写入 tenant_id ，配合租户内唯一索引（如角色是 (tenant_id, code) 唯一）； 守卫 Policy ： TenantMutationGuardPolicy 对 Update/Delete 注入 tenant_id = ctx 租户 谓词——这一层补的是通用租户隐私层只管 Query/Create 的缺口，防止跨租户改写； 运行时 viewer ：请求链上 x-md-global-operator 请求头 → metadata 客户端 → MetadataClaimsInjector → ent viewer，查询隔离由 viewer 承担；平台管理与异步任务走显式的 SystemViewer 跨租户。 「系统 viewer 必须显式」这一点是三轮审计里修出来的（见第八节）：登录链路和异步任务天然是「无租户上下文」的写入点，viewer 缺省时隐私层会把写入覆盖到 tenant 0 或直接拒绝——两条路都踩过。 接入应用（OIDC client）的 schema 能看出协议面的务实取舍： client_id 签发后不可改、secret 只存哈希、回调白名单精确匹配——这三条都是授权码流程安全的前置条件，在 schema 层就定死了。 三、业务设计：授权模型——六种机制各管一段 IAM 领域的授权不是一个模型能吃下的，这里用六种机制各解决一类问题： ABAC 的条件 DSL 是字符串表达式： &amp;&amp; 分隔 AND 组、 || 分隔 OR 组，任一 OR 组全真即通过；运算符覆盖 ==/!=/in/contains/between/&gt;/&gt;=/&lt;/&lt;= ，未知运算符 保守拒绝 。收窄不是独立判定，而是包在 RBAC 引擎外面：RBAC 判定通过后再叠加条件求值。条件求值有结果缓存—— cache_ttl 取合并策略组里最小的非零值，任一策略禁缓存则整组禁缓存；缓存键含上下文指纹（租户/用户/IP/方法/路径/属性，时间按分钟截断），上限 4096 条。这里修过一个时机缺口：装配期捕获原始引擎、条件索引在首次策略装载前为空，收窄层会被整个绕过——修复后索引经 condsFn 动态获取，随每次策略重载保持最新。 ReBAC 是 Zanzibar 子集：三元组直接落表（双向索引 + (object, relation, user) 唯一）， Check 沿关系图可达性展开（直接命中、userset 组成员递归、parent 继承链，带 visited 防环、深度上限 8）， ListUsersForObject 反向查「谁对这个对象有这个关系」。元组随策略快照一起下发，授权判定不查库。...</description>
+      <guid isPermaLink="true">https://juejin.cn/post/7720907414254108710</guid>
+      <category>chinese</category>
+      <category>tech</category>
+      <category>后端</category>
+      <category>Go</category>
+      <category>架构</category>
+      <category>juejin</category>
+      <pubDate>Sun, 20 Dec 2026 04:34:22 +0000</pubDate>
+      <dc:creator>喵个咪</dc:creator>
+    </item>
     <item>
       <title>Skopeo 调研报告</title>
       <link>https://juejin.cn/post/7720647533144506404</link>
@@ -45,7 +289,7 @@
       <category>华为</category>
       <category>Android</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/00ac3b5f34254400a8d08a6a4a26bd04~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYXFpMDA=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=dlsEjPQZEsccQuAWEZ%2BWZ77evNQ%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/00ac3b5f34254400a8d08a6a4a26bd04~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYXFpMDA=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=mUKLeByj7%2B6MHhQghxxmJfb1nLs%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 03:14:02 +0000</pubDate>
       <dc:creator>aqi00</dc:creator>
     </item>
@@ -102,7 +346,7 @@
       <category>Claude</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/912ea5e9978748a1b598504de6d1f013~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MjY4Mzk1MTUwMzAz:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=UtbPDf%2FGYV%2B8RzMRR0O0lN6bo7E%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/912ea5e9978748a1b598504de6d1f013~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MjY4Mzk1MTUwMzAz:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=AfcMHd1s104JjNemP%2FUTmmy8%2BA4%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 02:06:34 +0000</pubDate>
       <dc:creator>用户268395150303</dc:creator>
     </item>
@@ -129,7 +373,7 @@
       <category>Agent</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/29d9ced87f0746f2bc00be1a0b61333c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=SvOLHJ1fVXhHx8TLj1hSGdKUdxU%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/29d9ced87f0746f2bc00be1a0b61333c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=OsURfh1qMYQgDMNG5dVq3SiIy0Q%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 01:59:18 +0000</pubDate>
       <dc:creator>掘金安东尼</dc:creator>
     </item>
@@ -155,7 +399,7 @@
       <category>tech</category>
       <category>架构</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8ad4dcb49cf2490b8d0c8e6962853328~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg54ix5oqY6IW-55qE6ICB5p2O:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=S4VppDQdlXexEbCrfjWjFTO5HHM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8ad4dcb49cf2490b8d0c8e6962853328~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg54ix5oqY6IW-55qE6ICB5p2O:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=kqEZU%2FCVcjLbSPxnxAOwfmXhXgc%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 01:15:59 +0000</pubDate>
       <dc:creator>爱折腾的老李</dc:creator>
     </item>
@@ -182,7 +426,7 @@
       <category>AIGC</category>
       <category>Agent</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8282ea4965e6492fa8345a5c200f0003~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=JZPU2gCWrww%2FYuIVO%2BRxf9HkUwY%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8282ea4965e6492fa8345a5c200f0003~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=cMcoe2OVbkfJycaJV%2FLwOBj9%2F8A%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 01:10:49 +0000</pubDate>
       <dc:creator>afumu</dc:creator>
     </item>
@@ -207,7 +451,7 @@
       <category>tech</category>
       <category>后端</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7c192da6988548abb919b05ac85bc37c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSF_mi77lv4Y=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=9kJbSnV0%2BddguiQJGmTtFBGzeQ4%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7c192da6988548abb919b05ac85bc37c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSF_mi77lv4Y=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=6%2F7fgsPTNpqMgk%2FzM%2Bf%2FX4iWSrU%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 00:26:46 +0000</pubDate>
       <dc:creator>H_拾忆</dc:creator>
     </item>
@@ -220,7 +464,7 @@
       <category>tech</category>
       <category>Java</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/42b02c0b38894e0fb5ed907b2c7736fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgc3R1ZHlsbG0=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=%2FJVbd%2B5rBKAclNuVYPG3AkYOdx0%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/42b02c0b38894e0fb5ed907b2c7736fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgc3R1ZHlsbG0=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=smazx71a7Y%2Bbgm6HDFMQlt%2BCprM%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 00:23:54 +0000</pubDate>
       <dc:creator>studyllm</dc:creator>
     </item>
@@ -234,7 +478,7 @@
       <category>gradle</category>
       <category>Android</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d2e740a431e64cd294ed40d34b05551a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQm93ZW5fSmlu:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=mrSVUqHU7Oqd9A655ZofFUDIbS0%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d2e740a431e64cd294ed40d34b05551a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQm93ZW5fSmlu:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=CoSqjbuHLCoDOBuhDYYG06Z8CLQ%3D" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 00:11:54 +0000</pubDate>
       <dc:creator>Bowen_Jin</dc:creator>
     </item>
@@ -271,7 +515,7 @@
       <category>tech</category>
       <category>HarmonyOS</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0b7d456b0a764dbcb6e7dd592f945b9a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zer5Lic6ZizTG9yZEdhbGF4eQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=bPL1SU2Th1PXrMRMtvChjGnCU%2BA%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0b7d456b0a764dbcb6e7dd592f945b9a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zer5Lic6ZizTG9yZEdhbGF4eQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=ONZ8xTv2LAUJSK8e%2BlDPN%2F0aPMs%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 20:17:52 +0000</pubDate>
       <dc:creator>闫东阳LordGalaxy</dc:creator>
     </item>
@@ -286,7 +530,7 @@
       <category>全栈</category>
       <category>AI编程</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7c68e8ecd38946e1b88c21bdce85024d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiJ6ZuS:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344056&amp;x-signature=IzkvXkfdkZcPts%2B2w6iIHEhmFHU%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7c68e8ecd38946e1b88c21bdce85024d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiJ6ZuS:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363492&amp;x-signature=%2B%2B%2BXXRrCx9rsH56nKF8k5b49QwQ%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 19:22:09 +0000</pubDate>
       <dc:creator>三雒</dc:creator>
     </item>
@@ -312,7 +556,7 @@
       <category>产品</category>
       <category>Agent</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7bef182a205b4132be0f5cc3050f60df~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgdGVjaF96amY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=JPWDaDlD5ayVLXI5UasdN0Pp6TE%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7bef182a205b4132be0f5cc3050f60df~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgdGVjaF96amY=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=trvfwkcjuB2N5nWKaOzd1jJ8Z3c%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 17:12:54 +0000</pubDate>
       <dc:creator>tech_zjf</dc:creator>
     </item>
@@ -400,7 +644,7 @@
       <category>tech</category>
       <category>后端</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/254c27b17ad043fc901277369a3536a4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L6J6L6J6L6J6L6J:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=QGXuunW%2Fgg44plm0LeCMeqcwbIw%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/254c27b17ad043fc901277369a3536a4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6L6J6L6J6L6J6L6J:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=8jmJDsaofd5CTghUrB7beIwiLhM%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 14:22:44 +0000</pubDate>
       <dc:creator>辉辉辉辉</dc:creator>
     </item>
@@ -413,7 +657,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/277e1257b1e84f7cbdafc181b71b8425~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZnhzcw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=BPu%2BTWuaHW4N82yIA2A4YbdoW%2Bs%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/277e1257b1e84f7cbdafc181b71b8425~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZnhzcw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=Yu2x91TrCdyojGZ2j4Z%2FnNYKW7g%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 13:58:57 +0000</pubDate>
       <dc:creator>fxss</dc:creator>
     </item>
@@ -452,7 +696,7 @@
       <category>tech</category>
       <category>HarmonyOS</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/16060a0b987a4168a0ab4d9cfd82d030~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zer5Lic6ZizTG9yZEdhbGF4eQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=fLlUbfLX3zKtcTGXJNWF9VAdjSM%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/16060a0b987a4168a0ab4d9cfd82d030~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zer5Lic6ZizTG9yZEdhbGF4eQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=OprNc5uXLWngvAhMXKfNQ%2BRXvzA%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 13:37:32 +0000</pubDate>
       <dc:creator>闫东阳LordGalaxy</dc:creator>
     </item>
@@ -465,7 +709,7 @@
       <category>tech</category>
       <category>Android</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/316a80099e9e4b208eda6818f6ffbdb9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zuo55m9:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=eOFtXfmsm0K%2B0Emi85kW8QvGe2Y%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/316a80099e9e4b208eda6818f6ffbdb9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zuo55m9:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=pxBVTMBDR144S%2BnMgKak7MAN9%2BE%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 13:32:26 +0000</pubDate>
       <dc:creator>雨白</dc:creator>
     </item>
@@ -506,7 +750,7 @@
       <category>人工智能</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b5a2311cbf774b53a3c2ed599f6334f3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=2bvCIdShLYsSkAk4Ya5hY3bVPGU%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b5a2311cbf774b53a3c2ed599f6334f3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRU5DSQ==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=LSi4jXQs0B0U4Y6KOoVcM4fwZ5g%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 12:53:19 +0000</pubDate>
       <dc:creator>ENCI</dc:creator>
     </item>
@@ -533,7 +777,7 @@
       <category>tech</category>
       <category>安全</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/29b79a2841bf45ef91993a14e139a8fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgcWlhb3l1cmVuc2hlbmc=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=E7tuKkG0ymsotVPxxggbx5Bfo4o%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/29b79a2841bf45ef91993a14e139a8fb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgcWlhb3l1cmVuc2hlbmc=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=1mUt5YVj3UXbTY6jGaKxPboddC4%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 12:36:17 +0000</pubDate>
       <dc:creator>qiaoyurensheng</dc:creator>
     </item>
@@ -611,7 +855,7 @@
       <category>tech</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2c8136214783459da793d72bea4d4ec0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6IuN5L2V:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=gEE%2BVv8cd0S5rir5dDCnXiYC5QQ%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2c8136214783459da793d72bea4d4ec0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6IuN5L2V:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=aPs36178RQnYvzdaB8%2BF7ABYSBs%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 11:02:13 +0000</pubDate>
       <dc:creator>苍何</dc:creator>
     </item>
@@ -625,7 +869,7 @@
       <category>Redis</category>
       <category>.NET</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cf800f8a6cf6464397bd093e2bdb822e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSVTop4TliJLluIg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=OYKuO8Bcn5AGWugE1IA0tsKVFOc%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cf800f8a6cf6464397bd093e2bdb822e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgSVTop4TliJLluIg=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=5m%2FXu1teNpOpDR1cjh%2FAjquhFrU%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 10:37:29 +0000</pubDate>
       <dc:creator>IT规划师</dc:creator>
     </item>
@@ -650,7 +894,7 @@
       <category>tech</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/20426b8027ed4f6ea3ef374988ce81ef~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYnl0ZXNpZnRlcg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=aKZDeRO94PECHYPh469VmvO18PQ%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/20426b8027ed4f6ea3ef374988ce81ef~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYnl0ZXNpZnRlcg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=qVbZplXaDxe%2BJ5lJODH2%2FvygmM0%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 09:51:20 +0000</pubDate>
       <dc:creator>bytesifter</dc:creator>
     </item>
@@ -678,7 +922,7 @@
       <category>Agent</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/533ee99be86b40ab883b772fc81b31b5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=SGkOFTI4Hpnbrv2uFabtGlU7fCA%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/533ee99be86b40ab883b772fc81b31b5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=D0Lt1xyaVF%2B4IB1QJEgXsoAtcQM%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 08:55:57 +0000</pubDate>
       <dc:creator>afumu</dc:creator>
     </item>
@@ -693,7 +937,7 @@
       <category>LLM</category>
       <category>AI编程</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d71b8e07d2464dd8bc9aead06e707a43~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZWNob1ZpYw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=9%2BVByHyJx1w5C8pKgBKfhlx8VPk%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d71b8e07d2464dd8bc9aead06e707a43~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZWNob1ZpYw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=HVaPY4NKqJPPGncMnN3W9ohNf%2BI%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 08:55:18 +0000</pubDate>
       <dc:creator>echoVic</dc:creator>
     </item>
@@ -706,7 +950,7 @@
       <category>tech</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9a38a04ae93047f7bfc5c1b0892b1332~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6IuN5L2V:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344090&amp;x-signature=kAYB0ktsd4n47AaLSS63m9J%2F0A0%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9a38a04ae93047f7bfc5c1b0892b1332~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6IuN5L2V:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=ypkAi%2FNTEAanC1bwhrom064XWDc%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 08:25:36 +0000</pubDate>
       <dc:creator>苍何</dc:creator>
     </item>
@@ -821,7 +1065,7 @@
       <category>人工智能</category>
       <category>AIGC</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e83e4ab255df47dfa4398b4a483ac044~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344090&amp;x-signature=dL2h8r2nQLrjt6cu8TRLmHGyxx8%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e83e4ab255df47dfa4398b4a483ac044~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363544&amp;x-signature=r6NSpQN64ezlcVpVv8uFCso2IeI%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 06:37:14 +0000</pubDate>
       <dc:creator>掘金安东尼</dc:creator>
     </item>
@@ -872,7 +1116,7 @@
       <category>tech</category>
       <category>Python</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/14d3a0dfdef04dd4aa84cac549a0af39~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MjY3NTM2MTk3OTAz:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=OADy%2BRu89vimb0s5C9wuipJb92M%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/14d3a0dfdef04dd4aa84cac549a0af39~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MjY3NTM2MTk3OTAz:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=441r87X5l8LoiOqfBrbdyWEOMXk%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 05:40:26 +0000</pubDate>
       <dc:creator>用户267536197903</dc:creator>
     </item>
@@ -887,7 +1131,7 @@
       <category>Claude</category>
       <category>架构</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cc83b7303e7e4e049d39b39e2b949e0e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWnpU:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344090&amp;x-signature=99f3opePQXCsQrfUR6RjX%2FhYyCI%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cc83b7303e7e4e049d39b39e2b949e0e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWnpU:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363544&amp;x-signature=d750ww2gag%2BCknW%2FEOcft%2BBodYA%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 05:22:38 +0000</pubDate>
       <dc:creator>ZzT</dc:creator>
     </item>
@@ -929,7 +1173,7 @@
       <category>Agent</category>
       <category>AI编程</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cf3ff7f9b0d64728937e58a2a4ee8c1e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344090&amp;x-signature=4crS%2BxUbi8Q1j1lt6%2F8m0%2F%2FjYhY%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cf3ff7f9b0d64728937e58a2a4ee8c1e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363544&amp;x-signature=KwOXSU7WvM4uHT3xbiO4TBFAltE%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 04:08:02 +0000</pubDate>
       <dc:creator>afumu</dc:creator>
     </item>
@@ -957,7 +1201,7 @@
       <category>Vue.js</category>
       <category>低代码</category>
       <category>juejin</category>
-      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/99e8dfb56c4f44f7a22df9f09409019f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgR2F2aW5aaHVsZWk0MzA1Mg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344079&amp;x-signature=eekak1xKuATgqoxYe%2F6aChmIckQ%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/99e8dfb56c4f44f7a22df9f09409019f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgR2F2aW5aaHVsZWk0MzA1Mg==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363527&amp;x-signature=aHMfPGClnmpBCBnpHN9SoRbut6Y%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 03:58:10 +0000</pubDate>
       <dc:creator>GavinZhulei43052</dc:creator>
     </item>
@@ -1012,7 +1256,7 @@
       <category>Python</category>
       <category>数据库</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/81dcde6e1c6341b699fc85aa93e6ee02~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgdXNlcl9sd2w=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=gq9rt9rAc0Q7vp%2BeQea6qfiFzv8%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/81dcde6e1c6341b699fc85aa93e6ee02~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgdXNlcl9sd2w=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=99LvswuZ4EII1VAVKo%2FRZGVUD9I%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 03:08:58 +0000</pubDate>
       <dc:creator>user_lwl</dc:creator>
     </item>
@@ -1027,7 +1271,7 @@
       <category>Claude</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b27bb9cbdc664f1a9f990170914ade40~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MjY4Mzk1MTUwMzAz:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=xyIy%2FpI%2BzUnflpI2CUNcLSOiXtQ%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b27bb9cbdc664f1a9f990170914ade40~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MjY4Mzk1MTUwMzAz:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=y8xedrJ5saT75zTUUORQ%2B3eEj%2F4%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 03:06:01 +0000</pubDate>
       <dc:creator>用户268395150303</dc:creator>
     </item>
@@ -1041,7 +1285,7 @@
       <category>Agent</category>
       <category>LLM</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/08380749406747fdae6cbb8f26ed5d89~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bel6YCgQWdlbnQ=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=lhgV2MHZTYG0JgfiYl5S8K7i76c%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/08380749406747fdae6cbb8f26ed5d89~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bel6YCgQWdlbnQ=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=5iAX%2BkLobPMly05rYqk9bDlABNs%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 02:52:38 +0000</pubDate>
       <dc:creator>程工造Agent</dc:creator>
     </item>
@@ -1058,129 +1302,6 @@
       <dc:creator>JavaGuide</dc:creator>
     </item>
     <item>
-      <title>误差、残差、偏差与方差：模型评估里最容易被混用的四个词</title>
-      <link>https://juejin.cn/post/7720544832405405759</link>
-      <description>做模型评估，有四个词总一起出现：误差、残差、偏差、方差。 它们都描述"预测得准不准"，却不在同一个层面。有人拿训练残差当最终误差，有人把偏差大当成方差大，结论就打架。 本文按一条线把四个词拆开：先分清误差和残差谁看得见，再讲偏差和方差各指什么，最后看偏差-方差权衡怎么落到欠拟合和过拟合上。 数字都是用一条正弦曲线造出已知真值、实跑出来的，能复现。 1. 误差是离真值有多远，但真值往往看不见 先定最根本的一个。误差是预测值和真实值之间的差。 关键在 y_true 。统计建模里它通常指数据背后的真实规律，比如"广告投放多少、真实销量该是多少"；机器学习里常指一条样本的真实标签。 麻烦是，现实里这个真值几乎拿不到——你手里只有带噪声的观测值。 所以误差是个概念上的量：它定义了"我们到底想追求什么"，但因为真值未知，实际评估时得找能算的替代品。 脚本里为了讲清楚，干脆造了一个真值已知的场景： 真值能算，误差就能直接量。记住这条：误差是"离真值多远"，它是目标本身，不是日常工作里能直接读到的数。 2. 残差是唯一算得出来的那个"差" 真值看不见，但拟合值和观测值都在手上，这两个的差就是残差。 脚本用 12 个点拟合直线，残差 RMSE 是 1.0105，十一次多项式是 0.0000： 这里就是最容易踩的坑。十次以上的多项式把 12 个点全穿过去，残差压到 0，看着完美；可它离真实曲线有多远？ 同一行右边给了答案——区间误差 14.2906，比直线的 0.8297 差了十几倍。 残差小只说明"贴住了手里的观测点"，观测点本身带着噪声。 把噪声也拟合进去，残差当然小，但那是过拟合。所以残差是评估的抓手，却不是最终目标；它和误差不是一回事。 3. 偏差和方差把"误差"拆成两块 残差讲完，回到误差。误差可以拆，拆出来的两块就是偏差和方差。 先说直觉。多次重采样、每次重新拟合，同一个 x 上会得到一堆预测值： 这些预测值的平均，离真值差多少——这是偏差； 这些预测值自己散得有多开——这是方差。 脚本固定采样点，只换噪声，在 x∈[0,6] 上重复 1200 次，把不同复杂度模型的两块量出来： 表里"预测误差"那一列，正好等于偏差平方加方差（脚本每行都打印了校验值，两者一致）。还有一个噪声项 σ 2 = 0.1600 \sigma^2 = 0.1600 σ 2 = 0.1600 ，那是数据自带的、谁也消不掉的波动。 完整的分解是： 看复杂度 1 那行：偏差幅度 0.8746，方差只有 0.0201。 模型太简单，平均下来就偏离真值，但换批数据预测几乎不变。 复杂度 9 反过来：偏差幅度 0.0163 很小，方差涨到 0.1136，预测很贴真值却很不稳定。 一个说"平均偏离多少"，一个说"每次抖多少"，两者加噪声才是完整的误差。 4. 单点上看，偏差和方差的差别更直观 上一章是整段区间的平均，换到单个测试点，两块量的含义更清楚。 脚本固定看 x=1.5 这个点，真值是 1.9950，同样重复 1200 次： 直线模型的预测均值 0.8404，离真值 1.9950 差得远——这是偏差；但标准差只有 0.1337，每次预测都稳稳地偏在同一个地方。 九次模型几乎正中真值（均值 1.9910），标准差却是直线的两倍多（0.2894）——偏差小、方差大，每次预测忽上忽下，平均下来才对上。 这里的坑是：一个模型"平均准"不等于"每次都准"。只看均值会误判九次模型很好，把波动那一半漏掉。 5. 权衡：复杂度一动，偏差降、方差升 把第 3 小节那张表竖着读，权衡就出来了。 复杂度从 1 升到 9，偏差幅度从 0.8746 一路降到 0.0110 附近，方差却从 0.0201 涨到 0.1136。 一个降一个升，很难同时压到最低，这就是偏差-方差权衡。 夹在中间的复杂度 3，偏差幅度 0.1352、方差 0.0382，含噪声总误差 0.2165 是最小的。复杂度再往上，方差涨得比偏差降得快，总误差反而回升（复杂度 9 是 0.2739）。 有个细节值得照实说：复杂度 3 的 0.2165 和复杂度 5 的 0.2172 几乎打平，差的只是第三位小数。 最优区间是一片，不是一个精确的点，没必要纠结到小数点后。 6. 欠拟合和过拟合，就是权衡的两头 第三章的表已经把两头摆出来了，这里给它贴上名字。 复杂度 1、2 那两行，偏差平方 0.7649、0.7270 占绝对大头，方差几乎可以忽略。模型弯不过真实曲线，换多少数据来都偏——这是欠拟合：偏差主导，方差很小。 复杂度 9 那行反过来，偏差平方只有 0.0003，方差 0.1136 是主要来源。模型把训练噪声也学了，换个批次预测就变——这是过拟合：偏差很小，方差主导。 判断的抓手也在表里：模型在训练集和测试集上同时差，多半是偏差大、欠拟合；训练好、测试差，多半是方差大、过拟合。两头都不是靠无脑加复杂度能救的。 7. 实践启示：四个词摆在一起，以及该盯哪个数 把四个词按"能不能算、算的是什么"排一下，区别就定型了： 落到评估上，第一个动作是别把残差当误差。 训练残差能直接读，但它贴的是观测点，观测点里带着噪声；真正的误差要拿模型没见过的数据去估。 这次脚本把真值写死在 f_true 里，才能当面算误差给人看，现实任务没这个条件，只能靠留出集或交叉验证近似。 第二个动作是看波动。一次划分算出的数不够稳，像第 4 章那个单点，直线的预测能稳稳偏着，九次的忽上忽下。 把重采样跑起来，同时看预测均值和标准差，偏差和方差才分得开。 第三个动作是选复杂度时看总误差，不是单看某一种。 脚本最后按含噪声总误差那一列排序，最小落在复杂度 3；复杂度 9 残差是 0，总误差却最高。 这一列同时含着偏差、方差和消不掉的噪声，才是该盯的数。 一句话总结：误差是目标，残差是手边能算的代理，偏差和方差是把误差拆开后的两块。 残差小不等于误差小，偏差降、方差升要一起看，最优落在两者都不极端的中间。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720544832405405759</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Python</category>
-      <category>数据分析</category>
-      <category>机器学习</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0d44175496b84b92a64d01169660c661~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZGF0YWJvb2s=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=w88Yzuk0VNSqtlHiDvHdufDu9nA%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 02:24:51 +0000</pubDate>
-      <dc:creator>databook</dc:creator>
-    </item>
-    <item>
-      <title>昨天报的6笔，今天变成36笔</title>
-      <link>https://juejin.cn/post/7720529661302210601</link>
-      <description>昨天日报里我写了一句“今日成交 6 笔”。今早再查同一个库，12 月 18 日这一天的成交变成了 36 笔。两个数都是真的，也没人改账。 一个日期，两个都对的数 库里两张表的分工不一样： decisions：策略凌晨算完就落库，12-18 那批的 ts 是 00:32:27，共 157 条 fills：成交回填，exec_date 记“该在哪天执行”，写入时间可以是执行完很久之后 所以“12-18 有多少笔成交”这个问题，答案取决于你什么时候问。12-18 上午问，库里只有 6 行；12-19 上午问，36 行。中间那 30 行不是新发生的成交，是执行记录分批落库。 真正危险的不是数字变，是我不知道它会变 数据库不区分“齐了”和“暂时这么多”。一条 count 查询永远只回答“现在有多少行”，不回答“是不是全部”。而人看报表时默认假设：看到的就是全部。 这正好是昨天那篇的反面。昨天讲“数字六天不动，要查它是不是没在算”；今天的情况是数字在动，动的理由跟市场无关，是流水线自己还没写完。 举个具体的错法。如果我在 18 号早上把 6 笔当成终值，拿去跟 17 号的 47 笔比，会得出“成交掉了八成七”的结论，然后开始找原因：是流动性没了，还是策略被限流了。事实上 18 号最后是 36 笔，跟 47 比只掉两成多。一个错误结论，靠“以后再看一遍”就能推翻，但前提是我会再来看第二遍。日报发出去之后，没有人会回头核对。 差点写错的一处：昨天成本占比 1.25%，今天 1.27%。差 0.02 个百分点，我第一反应是“行情让成本变贵了”。其实这点差里绝大部分是那 30 笔迟到成交把手续费、滑点、印花税一起带进来的。同一批成交，昨天没看见，今天看见了。 三类数，三种读法 之前的日报把三类混着写，读者（其实是我自己）看不出哪个数能引用。 更省事的做法，是让表自己带两列时间：exec_date 记“属于哪一天”，inserted_at 记“什么时候进来的”。查数时按前者过滤、按后者排序，一眼能看出同一批里哪几行是后补的。这比事后去猜便宜得多。我现在的成交表只有 ts，ts 是决策时间还是执行时间，得靠代码注释才知道——这本身就是隐患。 让“还会不会长”变成可查的 三个动作，都不复杂： 每个数带 as-of。写“12-18 成交 36 笔（截至 12-19 08:30）”，而不是干巴巴一个 36。成本是多打七个字。 给库加一行封账记录。每天跑完写 day_close(trade_date, closed_at, decision_rows, fill_rows, hash) 。查数先看这行在不在：在是终值，不在是过程值。 日报分区。已封账的放“结论区”，未封账的放“观察区”并标注还会长。别让两类数并排出现、字号还一样。 第二条是关键。现在“齐没齐”只存在于我的记忆里。记忆会错，表不会。 封账也有代价。它要求每天的跑批在写数据之外，再写一条自证的行；这一行自己也可能失败，于是还需要一个“封账没封上”的告警。我的打算是让日报脚本在生成看板之前先读这行，读不到就拒绝出数，只出一句“今日未封账”。宁可当天空着，也不要出一个会被明天推翻的数。 两个反直觉的后果 第一，数字变了不等于有人改账。先问“这张表有没有封账标记”，再问“谁动了它”。没有封账的地方，数字本来就会长，这不是异常。 第二，恰恰因为有了封账，异常才第一次变得可判。封账之后某天成交还在增加，那才真是问题——要么回填任务重跑，要么有人手工插行。没有这道线，这两种情况和“正常分批落库”长得一模一样。 顺便说一句成本。加这两列、建一张封账表，工作量大约半天。它挡住的是“把过程值当终值发出去”这类错误。这类错误不会报异常、不会弹告警，只会在某个需要复盘的时刻，让你发现过去三个月的结论全是拿半成品的数比的。 收尾 精度可以慢慢提，边界必须先有。一个数如果说不清“算到哪天、截至几点、齐了没有”，它再精确也只是个好看的数。 今天的决策 139 条，比前四天的 157、159、156、159 都低。这个数还没封账，我把它放在观察区，不下结论。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720529661302210601</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 02:23:58 +0000</pubDate>
-      <dc:creator>lyshlc</dc:creator>
-    </item>
-    <item>
-      <title>Seedance 2.6 实测：动作不飘了，指令听懂了，但最让我意外的是这一点</title>
-      <link>https://juejin.cn/post/7720477902139867176</link>
-      <description>Seedance 2.6 实测：动作不飘了，指令听懂了，但最让我意外的是这一点 用了一年 Seedance 2.5，我一度以为 AI 视频的瓶颈就在“听话”和“好看”之间反复横跳。想要动作利落，画面就容易崩；想要光影讲究，指令就得写得极简。直到这周拿到 Seedance 2.6 的实测权限，连续跑了十几条片子之后，我才意识到： 这一代提升的不是某一个单项，而是“导演意图落地”的完整度。 先说结论：如果你做过高速动作、复杂运镜或者多角色互动的内容，2.6 带来的解放感是肉眼可见的。但真正让我意外的，是它在“没说出口的地方”开始有了判断力。 动作戏终于不飘了 用 AI 拍打斗，最怕两件事：肢体变形，和出招没力道。 2.5 时代，我试过用提示词硬堆“高速对抗”“拳拳到肉”，生成结果经常是两个人影糊在一起，动作像在水里打。提示词写得越细，画面崩得越厉害。 Seedance 2.6 与李连杰合作的功夫短片《寻找李连杰》直接展示了差距。高速对抗下，人物肢体结构清晰稳定，从蓄力、出招到击打停顿、器物破碎反馈，都利落精准。镜头调度紧贴对抗节奏，低角度环绕和过肩切换把紧迫感拉满。 更关键的是 动作迁移 。以李连杰经典影视作品中的真实武打片段为基底，模型在全新场景中完成高动态演绎。这意味着你不再需要从零“描述”一套动作，而是可以“喂”给模型一段参考，让它在新时空里复现。对于需要特定动作风格的项目，这比写一百句提示词都管用。 指令遵循：从“照做”到“懂你” 2.5 的指令遵循其实不差，但它的逻辑是：**你说什么，我做什么。**问题是，创作者很多时候说不全。 比如你想拍一场“姐妹多年未见、客气中带着疏远”的戏。2.5 会严格按你写的动作执行，但人物为什么这么做、镜头该给谁、节奏怎么走，它不管。 Seedance 2.6 开始 自己填空白 。 有实测案例给了一段极简提示：旧家即将清空，疏远的姐妹最后一次见面整理旧物，双方刻意保持客气。具体动作、镜头、节奏全部交给模型。结果 2.6 自己设计了一套动作：桌边的人停下活，绕过去替对方关窗，又回去忙自己的。镜头留在窗边，那人朝她离开的方向看了一眼，手还攥着衣服。 没有对白，但关系出来了。 另一组对比更直接。同一段“父亲被裁后对女儿藏情绪”的剧本，2.5 生成的表情浮夸，运镜偏向面部大特写，像新演员在用力演；2.6 的面部表情克制，结尾带笑却没破坏感伤氛围，镜头拉远营造出更浓的情绪。 **2.5 在“演”情绪，2.6 在“藏”情绪。**后者才是影视质感的分界线。 画面美感：空间秩序感 许宏宇导演用 Seedance 2.6 做的架空世界观短片，展示的是另一层能力： 在缺乏实景参照的奇幻题材里，把空间关系理清楚。 前景、中景、远景透视自然，建筑结构与环境陈设逻辑自洽，构图舒展克制。中式神话的奇幻气韵和未来科幻的冷峻氛围融合得恰到好处，多场景切换间影调保持统一。 这听起来像“画质好”，但本质是 空间智能 。2.5 也能生成好看的画面，但复杂场景切换时容易露怯：上一个镜头建筑是 A 样，下一个镜头结构就变了。2.6 在“维持一个可信的世界”这件事上，稳了一个台阶。 一个容易被忽略的升级：编辑与延长 官方通稿重点讲了三方向：高动态、画面美感、指令遵循。但参数页里藏着一个对实际工作流影响很大的变化： Seedance 2.6 在多模态任务（编辑现有视频、延长片段）上优势明显 。 2.5 时代，生成一条满意的片段之后，想改一个细节或者延长几秒，基本等于重来。2.6 的编辑和延长能力，意味着你可以 在已有成片基础上做局部调整 ，而不是每次抽卡都赌整条。 对于需要反复迭代的商业项目，这比任何单点画质提升都实在。 版本选择与价格 Seedance 2.6 分两个版本： • 旗舰版 ：支持 720P、1080P、原生 4K，面向专业成片 • Flash 版 ：支持 720P、1080P，适合高频日常创作 价格方面，720P 下旗舰版每百万 token 约 11.30 美元，Flash 版约 7.40 美元。相比 2.5 略有上浮，但考虑到编辑延长能力和指令遵循的提升，单次生成的“有效产出率”其实更高了。 最后说一句 3.0 大会结尾的彩蛋预告了 Seedance 3.0 即将到来。从 2.6 的走向看，字节明显在往**“模型理解创作意图”**的方向走：不只是执行提示词，而是理解人物关系、戏剧节奏、空间逻辑。 2.6 已经让“AI 拍戏”从“能看”变成了“能品”。3.0 会推到哪一步，值得等。 #FORCE原动力大会</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720477902139867176</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a283b13e3a3d4df0a9a1dd7fc356a5f2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5YyX6L6wYWxr:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=HkG0Toz49%2Fs05gr23Xor6619VOU%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 02:23:11 +0000</pubDate>
-      <dc:creator>北辰alk</dc:creator>
-    </item>
-    <item>
-      <title>4 个 Agent 并行，人工确认先分 3 档</title>
-      <link>https://juejin.cn/post/7720539858326781962</link>
-      <description>四个 Agent 同时跑起来，屏幕上最常见的样子是这样：一块屏切成四格，一格改订单服务，一格补单测，一格写接口文档，一格在跑迁移脚本。 看着很满，产出也确实比单开快。真正干一天下来，最累的活是盯这几个窗口：谁亮起待确认就切过去，处理完再切回来，上一个窗口刚才在等什么已经忘了。 代码写得少了，检查反倒多了。卡住人的地方不在 Agent 不够快，在人的确认只有一条串行通道。 这篇说我现在的做法：把「等我确认」拆开，分 3 档处理，能攒的攒起来，不能等的卡在执行之前。 一、先拆开：Agent 停下来等人，原因有 4 种 四个窗口看着都在「等确认」，实际是四件不同的事： 混在一起处理，结果就是每种都按最急的那种响应：Agent 问一个命名问题，人也立刻切过去答；它顺手删了个临时文件，人也重新看一遍。一天几十次切换，注意力全花在找上下文上了。 判断一件事属于哪一类，只看两个问题：做错了能不能撤回，撤回要花多大代价。能撤回、代价小的往后放；不能撤回的，再小也要停在执行前。 二、确认分 3 档：自证、批签、拦截 按上面两个问题，我把人工确认分成三档。 第 1 档是自证。改完之后由 Agent 自己跑验证，把结果附上再交回来，人不实时看。只放开给可回滚、范围受限的改动，比如一个包内部的函数、测试文件、文档、局部重构。 第 2 档是批签。需要人点头，但做错了能回滚：新增接口字段、改配置默认值、动权限判断、加依赖。这类不要求当场处理，进队列，人到固定窗口一起看。 第 3 档是拦截。执行前必须拿到明确授权：删数据、覆盖远端分支、改生产配置、对外发请求、产生费用的操作。这一档不能事后补签，也不接受「先做着，回头我看」。 三档最容易分错的是第 1 档和第 2 档。有一个很省事的判据：这次改动如果上线后才发现有问题，回滚要多久。几分钟回滚的，第 1 档；要发版、要数据订正、要通知上下游的，第 2 档。分不清就往高一档放，宁可多签一次。 三、第 1 档敢放开，靠两条硬条件 自证这档不是「Agent 说它改好了」。要放开，先满足两条。 第一条是可回滚。每个 Agent 在自己的分支或 worktree 里干活，不碰共享分支，不直接改公共目录。改坏了，丢掉这个 worktree 就行，不影响别人。 第二条是能自证。交回来的东西必须包含四项：跑了什么命令、退出码是多少、关键输出的最后几行、哪些部分没验证到。缺一项，这单就退回第 2 档，人来签。 这里有个代价要说清楚：单测覆盖不全的模块，一开始几乎全落在第 2 档。这时候别急着放开，先把测试补上。补测试的工时会摊到后面每一单上，但比事后收拾一次线上问题便宜。我的判断是，一个模块的测试自己能跑绿，才配进第 1 档；靠人肉看 diff 看出来的把握，不算。 四、第 2 档的关键是攒：给确认排时间窗 批签要真省时间，得让「等」变成队列，不能变成打断。 我的做法是固定几个验收窗口，比如上午开工后、午饭后、收工前各留一段，时间按自己的节奏定。窗口之外，Agent 提的批签请求只进队列，不弹到我面前。 等批的 Agent 不能原地空转。它要把当前状态停在一个可恢复的点：改动在分支上、进度写进任务记录、下一步写清楚。然后去接别的能做的活，或者直接结束这一轮，等人放行再继续。 到了窗口，一次处理一批。每条请求只看三样：这次要决定什么、依据是什么、最坏会怎样。同意的放行，不同意的写一句理由打回，信息不够的标「补材料」，让 Agent 去查完再提。 攒着批还有一个额外好处：三个 Agent 在同一小时里分别提的改动，放在一起看，能看出风格不一致、命名各写各的、同一个工具函数被实现了两遍。逐个实时看的时候，这些是看不出来的。 五、没有证据包，批签就是重新审一遍 批签能不能快，取决于 Agent 交回来的东西像不像一份能直接做决定的材料。缺材料，人就得自己去翻代码，一次批签变成一次 review，队列立刻积压。 我要求每条批签请求带四件东西，少一件直接退回： 请求本身用固定结构，字段空着就拒收，别用一段自然语言描述糊过去： 上面这段是结构示例，字段和数字均为示例，按自己的表结构改。 六、把交付切小，diff 预算在派活时就定 批签的另一个前提是每份改动小到能一口气看完。我的经验是，看一份八百行的 diff，到后面就开始跳行；四份两百行的 diff，每一份都能认真看完，代价是多三次切换，正好由批签窗口消化掉。 所以 diff 预算定在派活的时候，不留在验收的时候。一个交付切片只做一个可验证的改动：加一个字段并跑通迁移算一个，把某个查询改成走索引算另一个。改动超过一个切片，就拆成几个任务派出去，每个任务单独走确认。 拆分要在写代码之前做。改完再拆，Agent 已经在一个分支上揉成一团，拆起来比重写还费劲。派活时多写两句边界，比验收时对着大 diff 找话说省事。 七、拦截档用代码兜底，别用提示词商量 第 3 档靠提示词写「删除前请确认」不够。模型会忘，会解释，也会换个命令绕过去。拦截要放在工具真正执行之前，由代码判断，结果可复现。 各家 harness 的叫法不同，Claude Code 有 PreToolUse 这类 hook，自建的框架就在工具执行器或 MCP 代理外面包一层。位置只有一个要求：在命令落地之前。 授权粒度也要卡死：一次签名只放行这一条命令、这一次的目标环境，不能变成「这个 Agent 今天都可以推」。否则前面分档全省掉了，最后全开一个口子漏出去。 八、开几个 Agent，看队列，不看窗口 最后说并行度。四个窗口不是目标，开几个合适，看的是队列。 三个数就够：待确认队列有多长、每一条等了多久、一天里人被切屏多少次。再加一个事后数：退回和回滚的比例。队列一直清不掉、等待时间越来越长，再加 Agent 只会让队列更长，还会多出冲突：两个 Agent 同时改同一份依赖清单或同一张路由表，谁先合谁后合都要人重新排。 所以并行度要配一个写入边界：每个 Agent...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720539858326781962</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>后端</category>
-      <category>程序员</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 02:19:06 +0000</pubDate>
-      <dc:creator>王中阳讲AI</dc:creator>
-    </item>
-    <item>
-      <title>LeetCode 62 不同路径：一道题讲透 DP、滚动数组和组合数学的三层优化</title>
-      <link>https://juejin.cn/post/7720517035235999744</link>
-      <description>这题在大厂面试里出现频率高得离谱——看着简单，但面试官真正想看的，是你能不能从暴力递归一路优化到 O(1) 空间。今天这篇把五种解法、踩坑清单、高频追问一次讲透，准备面试的同学可以直接收藏背稿。 一、先别急着写代码：审题这 30 秒最值钱 题目地址： leetcode.cn/problems/un… 题目本身一句话：机器人站在 m × n 网格左上角，每次只能 向右 或 向下 走一步，问到达右下角一共有多少条不同路径。 约束： 1 &lt;= m, n &lt;= 100 ，题目保证答案不超过 2 × 10^9 。 开口第一句（关键加分项） ："这题本质是计数型 DP，不是求最短路径。m、n 范围多大？结果会不会超 int？有没有障碍物？" 开口第一句（关键加分项） ："这题本质是计数型 DP，不是求最短路径。m、n 范围多大？结果会不会超 int？有没有障碍物？" 为什么先问有没有障碍？因为这直接决定你后面能不能上组合数学—— 有障碍，组合数公式直接失效，必须回 DP 。这一问出口，面试官就知道你做过变体题。上来先复述题意、主动问约束，好感度 +1，还能避免答错方向。 二、思路演进：从"必挂"到"最优" 这类"求总共有多少种走法"的问题，脑子里应该立刻亮两盏灯： 动态规划 和 组合数学 。完整的优化链路是这样的： 面试心法： 先讲 DP 保底，再抛滚动数组体现功底，最后用组合数收尾 ——这才是满分答卷的打开姿势。下面我们一层层剥洋葱。 三、暴力递归为什么必挂？ 最直觉的写法是 DFS：到达 (i, j) 的路径数 = 到达 (i-1, j) 的路径数 + 到达 (i, j-1) 的路径数。听起来没毛病，但展开决策树你就懂了： 看到没？ (1,1) 被算了两次，而且越往下重复越夸张。 指数级重复计算， O(2^(m+n)) ，m=n=20 就卡死了。 补救办法很自然：同一个格子只算一次，加个备忘录缓存结果——这就是 记忆化搜索（Top-Down DP） ： 时间降到 O(m×n) ，能 AC 了。但还有递归栈的开销，而且面试官真正想听的是下面这个。 四、二维 DP：面试的标准答案 记忆化是自顶向下，DP 是自底向上，把递归栈消掉，空间更可控。三步走： 1. 状态定义 dp[i][j] = 从起点走到 (i, j) 的不同路径总数。最终答案就是 dp[m-1][n-1] 。 破题的关键是抓住"最后一步" ：机器人站到 (i, j) 之前，只有两个入口——从上面来，或从左边来。这就是全部信息量。 破题的关键是抓住"最后一步" ：机器人站到 (i, j) 之前，只有两个入口——从上面来，或从左边来。这就是全部信息量。 2. 状态转移方程 （只能从上方或左方过来，加法原理） 3. 初始化边界 第一行只能一路向右，第一列只能一路向下，路径数恒为 1。这是整道题最容易翻车的地方， 忘了初始化，后面递推出来全是 0 。 拿 m=3, n=7 填一遍表，感受一下（这也是原题示例，答案是 28）： 每个格子 = 上方 + 左方。有没有发现， 这玩意本质上就是杨辉三角的变体 ——这题和帕斯卡三角是同构的。 时间 O(m×n) ，空间 O(m×n) 。写到这，你已经及格了。但面试官大概率会笑眯眯追问一句： "空间能优化吗？" 五、一维滚动数组：真正的加分项 盯着转移方程看： dp[i][j] = dp[i-1][j] + dp[i][j-1] ，计算第 i 行时， 只依赖第 i-1 行的数据 。整张二维表根本没必要存，一个一维数组滚着用就够了： 空间从 O(m×n) 砍到 O(n) 。 🔥 技术亮点（必讲）： dp[j] += dp[j-1] 为什么不需要临时变量？ 遍历到 j 时， dp[j] 还没被覆盖，存的是 上一行同列 的旧值（即"上方"）；而 dp[j-1] 刚刚被本轮更新过，是 当前行前一列 的新值（即"左方"）。一行代码天然完成"上 + 左"，这就是滚动数组的精髓。面试官追问这一点，你能讲清"旧值=上方、新值=左方"，基本就稳了。 🔥 技术亮点（必讲）： dp[j] += dp[j-1] 为什么不需要临时变量？ 遍历到 j 时， dp[j] 还没被覆盖，存的是 上一行同列 的旧值（即"上方"）；而 dp[j-1] 刚刚被本轮更新过，是 当前行前一列 的新值（即"左方"）。一行代码天然完成"上 + 左"，这就是滚动数组的精髓。面试官追问这一点，你能讲清"旧值=上方、新值=左方"，基本就稳了。 滚动过程长这样（3×3 网格）： 顺手再压一手：数组长度其实可以取 min(m, n) ——无论按行滚还是按列滚结果都对，取较小维度建数组，空间最优： 六、组合数学：降维打击的最优解 换个视角。机器人从左上到右下， 总步数是固定的 ：必须走 m-1 步向下、 n-1 步向右，共 m+n-2 步。 那一条路径是什么？不就是在这 m+n-2 步里，选 m-1 个位置放"向下"，剩下全放"向右"嘛。这是个多重集排列问题，答案直接是组合数： 时间 O(min(m,n)) ，空间 O(1) ，全场最优。 ⚠️ 面试官最爱追问的坑 ："直接算阶乘 fact[m+n-2] / (fact[m-1]*fact[n-1]) 行不行？" 不行。 m=n=100 时 C(198,99) ≈ 9×10^58 ， long 直接爆掉。 正确姿势是 边乘边除 ，原理是递推式 C(n,k) = C(n,k-1) × (n-k+1) / k ：连续 i 个整数相乘必能被 i! 整除，所以每一步除法都是 精确整除 ，不丢精度；同时每步的中间值本身就是个组合数，不会比答案大太多， long 稳稳承接。更讲究的做法还有乘前先用 gcd 约分，或者干脆上 BigInteger 。 ⚠️ 面试官最爱追问的坑 ："直接算阶乘 fact[m+n-2] / (fact[m-1]*fact[n-1]) 行不行？" 不行。 m=n=100 时 C(198,99) ≈ 9×10^58 ，...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720517035235999744</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>面试</category>
-      <category>Java</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 02:05:15 +0000</pubDate>
-      <dc:creator>Rain的Java大神之路</dc:creator>
-    </item>
-    <item>
-      <title>@ohos/webrtc 源码解读（四）：硬件编解码——AVCodec 桥接、Surface/Buffer 双模式与时间戳配对</title>
-      <link>https://juejin.cn/post/7720552744633155594</link>
-      <description>@ohos/webrtc 源码解读（四）：硬件编解码——AVCodec 桥接、Surface/Buffer 双模式与时间戳配对 同步接口与异步引擎的矛盾 WebRTC 给编码器的调用是同步的： Encode(frame) 进来，帧交给硬件，输出走 OnEncodedImage 回调。OHOS 的 AVCodec 却是彻底的异步 buffer 模型： 编码器通过 OnNeedInputBuffer 告诉你"我有空 buffer 了"，你填好数据 PushInputBuffer 还回去；编码完成后 OnNewOutputBuffer 通知你来取 。一个"你喂它"，一个"它叫你喂"。 适配层要解决的问题因此有三个：两种调用模型怎么衔接、纹理帧和字节帧分别怎么喂、 输出帧如何找回它对应的输入元数据 （RTP 时间戳、旋转角——AVCodec 只认 pts，其他一概不知）。 本文内容 ：以 HardwareVideoEncoder 为主线拆解这套桥接——工厂的能力查询、Surface 与 Buffer 两种输入模式、 extraInfos_ 队列的 pts 配对算法、SPS/PPS 配置帧的缓存拼接；再对照 HardwareVideoDecoder 的对称设计与它独有的容量检测重初始化。 📦 仓库地址 下文路径均相对于 sdk/ohos/src/ohos_webrtc/ 。前三篇分别讲了 事件系统 、 采集链路 、 渲染管线 ，本篇是系列终篇。 📦 仓库地址 下文路径均相对于 sdk/ohos/src/ohos_webrtc/ 。前三篇分别讲了 事件系统 、 采集链路 、 渲染管线 ，本篇是系列终篇。 一、工厂：先问芯片能干什么 硬件编解码不是所有设备、所有格式都行，工厂的职责是 用系统能力查询把"支持什么"如实告诉 WebRTC ： 📄 video_codec/hardware_video_encoder_factory.cpp GetSupportedFormats 返回的列表会进入 SDP 协商—— 对端只会看到这台设备硬编真实支持的格式 。 CreateVideoEncoder 时再查一次并做二次校验（H264 只接受 High/Baseline 两种 profile，High 还需显式开启），最后 SelectPixelFormat 从编码器支持的像素格式里挑一个，交给 HardwareVideoEncoder::Create 。软编工厂（ SoftwareVideoEncoderFactory ）结构相同但走 WebRTC 内置软件实现，两者并存供上层按策略选用。 二、初始化：一次配置，两种输入模式 📄 video_codec/hardware_video_encoder.cpp 分歧点在 sharedContext_ ： 有 EGL 共享上下文就走 Surface 模式 —— OH_VideoEncoder_GetSurface 拿到编码器的输入 surface，包上 EGL 环境。之后编码器就像一个"渲染目标"，把帧画进去就算喂了数据。没有共享上下文则走 Buffer 模式，靠队列喂内存 buffer。 Encode() 里的模式分发也在这里决定： 📄 video_codec/hardware_video_encoder.cpp 注意 extraInfos_ 在喂数据 之前 入队——无论哪条路径，都先把这帧的 timestampUs/timestampRtp/rotation 登记进队列，等输出时凭 pts 取回（第四节详述）。 三、两种喂法：画进去，还是拷进去 📄 video_codec/hardware_video_encoder.cpp 这条路径复用了第三篇的整套渲染机制： VideoFrameDrawer::DrawFrame 把纹理帧（相机 OES 纹理）画到编码器的输入 surface 上， SwapBuffers 提交时 用帧的 pts 作为呈现时间戳 ——编码器从 surface 取帧时同时拿到了数据和时间戳，全程没有 CPU 拷贝。旋转角被显式置 0 并交给绘制矩阵处理（编码后的码流应当是"正"的，旋转信息通过 extraInfos_ 另存供接收端参考）。 这就是零拷贝链路的终点： 相机 Surface → NativeImage 纹理 → DrawFrame → 编码器 Surface ，一帧从采集到编码没进过内存。 没有 GL 环境时，输入 buffer 来自编码器的回调，先攒进队列： 📄 video_codec/hardware_video_encoder.cpp OnNeedInputBuffer （编码器线程）生产、 DequeueInputBuffer （WebRTC 编码调用线程）消费，条件变量带 10ms 超时 + initialized_ 退出条件 ——编码器空闲时没有 buffer 可用不会死等， Release() 后等待者也能立刻醒来退出。 拿到 buffer 后按协商的 pixelFormat_ 填数据： 📄 video_codec/hardware_video_encoder.cpp WebRTC 的帧统一先 ToI420() ，然后按目标格式选择直拷（I420 三平面顺序摆）或 libyuv 转换（NV12/NV21 的 UV 交织、RGBA 的转色）。 YUV 平面布局是这里唯一的难点 ：I420 的 V 平面偏移是 w*h*5/4 ，NV12 的 UV 平面紧挨 Y 之后——写错一个偏移，编码出来就是绿屏花屏。 四、输出配对：extraInfos_ 与 SPS/PPS 拼接 编码输出只带 attr.pts ，RTP 时间戳、旋转角都得自己找回来。这就是 extraInfos_ 队列的用处： 📄 video_codec/hardware_video_encoder.cpp do...while 循环是精髓： 编码器可能丢帧 ，所以输出 pts...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720552744633155594</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>HarmonyOS</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 02:00:23 +0000</pubDate>
-      <dc:creator>OH_TPC</dc:creator>
-    </item>
-    <item>
-      <title>ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）</title>
-      <link>https://juejin.cn/post/7720539858326650890</link>
-      <description>半夜写代码写到一半，它突然开始答非所问；同样一个问题，昨天推得动，今天推不动。你第一反应是「是不是被降智了」，第二反应是打开搜索框，然后发现所有人都在吵同一件事。 我在浏览器自动化那一层折腾了几年，最怕的也是这个：同一个脚本昨天还能跑、今天跑不动，第一反应总是「它掉档了吧」。 我把这两周社区里传的检测法全翻了一遍：谁在测、怎么测、原题是什么、答案是多少、哪几个不靠谱。看完你至少能分清：它是真掉档了，还是你在另一个入口、另一个池子里用它。 半夜写代码写到一半，它突然开始答非所问；同样一个问题，昨天推得动，今天推不动。你第一反应是「是不是被降智了」，第二反应是打开搜索框，然后发现所有人都在吵同一件事。 我在浏览器自动化那一层折腾了几年，最怕的也是这个：同一个脚本昨天还能跑、今天跑不动，第一反应总是「它掉档了吧」。 我把这两周社区里传的检测法全翻了一遍：谁在测、怎么测、原题是什么、答案是多少、哪几个不靠谱。看完你至少能分清：它是真掉档了，还是你在另一个入口、另一个池子里用它。 一半的「变笨」，跟降智没关系 拿常见症状去对，官方文档里其实早写着解释： ChatGPT 把 Chat 和 Work 的用量合并成了一个共享池。主池子用光以后，会自动回落到不限次的 Instant Chat；想在普通闲聊的下拉菜单里找最强的那个版本，往往根本找不到，它待在 Work / Codex 入口里。 Gemini 那边更直接：12 月 1 日起，旧的 2.5 系列已经自动路由到新一代 flash 模型；12 月 15 日还会有模型下线。 Claude 的长对话掉链子，多半是窗口塞满、高峰限流，或者 Fast Mode、Effort 开得太低。开个空白会话再问一次就能定界，终端里跑一下 /status 也能看到状态。 所以在贴题之前，先把这三件事对一遍：额度有没有见底、你在哪个入口问的、这个对话是不是太长。 六种检测法，一张表 下面六种，是这一轮社区讨论里出现频率最高的。测什么、怎么算通过、哪来的误判风险，我先按找到的原文整理成一张表，后面一种一种说。 一、糖果题：答案是 21 社区里传得最广的一道题：答对了大概率没被降，答错了再去测别的。 题面是一个摸糖果的排列组合题：袋子里有三种口味的糖，每种糖有圆形和五角星形两种形状，形状靠手感能分辨；题目给了各口味、各形状的数量统计，问参赛者最少要取出多少个，才能保证手里同时有「不同形状的苹果味和桃子味」的糖（圆形苹果配五角星桃，或者圆形桃配五角星苹果，都算合格）。 两个坑必须先说： 题面里那张数量表一定要连表一起抄过去，缺了表这题就没答案； 题目末尾那几句「禁止联网、禁止写代码、禁止用外部工具」也要带上，缺一句它就可能直接开算，你测的是工具有没有联网，不是它聪明不聪明。 有人在社区里说得很狠：答对就一定没降智，答错就一定降智。我觉得这说法过头了，理由在下面「社区自己也在吵架」那一节。 二、画鹈鹕：让它画一只骑自行车的鹈鹕 这一招是「不给你答案，给你看手活」：让它写一个用 SVG 画出鹈鹕骑自行车动画的 HTML 页面。正常模型能画出个像样的鹈鹕，掉档的模型会画出两条腿长在同一边的东西。 后来有人嫌不够，还做了个多合一版本：一张 SVG 里鹈鹕骑车在孙悟空开的飞机机翼上，翅膀托着骑北极熊的秦始皇，顺手喊出糖果题的答案。这版本看着搞笑，好处是一次请求里塞了五个考点，省额度。 三、大狗叫：民间口癖探针 更土的一种：发「叮咚鸡」，看它回不回一句「大狗叫」。据说是某个版本的固定口癖，换成小模型就不回了。 这招我劝你别太当真。同一个帖子里就有人说「我 6.2 也回复大狗叫」，也有人说自己号被换成别的模型之后照样会。口癖这种东西，换个提示词就变了。 四、数字指纹：看它背后到底是谁 如果你手上有多个账号、多个中转，最值钱的问题只有一个：到底哪个模型在干活。 社区里的做法：从参考库里随机抽三道「数字挑战」让它答，把回答和参考库里的模型指纹比对，输出最接近的模型、家族和归因概率。有开源项目已经把这一步做成了一个插件里的按钮，还顺手带了指纹归因算法和参考库。 测出来的结果通常长这样：一个自称某型号的凭证，指纹指向另一个系列；或者同一批凭证里，有的正常、有的已经被换掉。这个信息量比糖果题大得多，糖果题只能告诉你「行或不行」，指纹能告诉你「你现在在跟谁说话」。 五、Persistent 模式报错：这轮最新的招 这一招是这周才传开的，我觉得最漂亮，因为它根本不用你判断答案对不对。 做法是：在 Codex 里选最新那个版本新加的 Persistent 思考模式。按社区里的说法，选了它以后，客户端发给服务端的参数是「reasoning.effort = disabled」；而被降过的模型不支持这个参数，于是直接抛错： Unsupported value: 'disabled' is not supported with the 'gpt-6.3-astra' model. 能正常聊 → 大概率没被降； 弹上面这段报错 → 被换了。 好处是一次请求、不用等它生成，也不用背题目。传这话的人自己也说了，老一套的糖果题依然适用，两者可以互相印证。 六、对照法：官方的说法里，其实已经给了自测步骤 不想玩梗的话，按官方口径做三件事，也能定性： 查用量条。池子见底之后的回落，长得跟降智一模一样。 开一个全新的空白会话，把同一道题再问一次。新会话正常、旧会话不行，那是上下文太长，不是模型被换。 终端里跑 /status，或者用接口探针看一眼响应里的模型字段，确认你请求的和它给你的不是一个东西，客户端版本落后，菜单显示和后端路由会对不上。 社区自己也在吵架：三个必须知道的坑 这类检测法最大的问题，是很容易测出「你很想要的答案」。 样本太小。「测了 5 次就下结论」被社区里的人直接点出来：要区分差异，起码得 50 次以上，效果不明显的时候还得好几百次。测一次错了很可能是随机，不是降智。...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720539858326650890</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>AI编程</category>
-      <category>OpenAI</category>
-      <category>AIGC</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5841e7543fba4070ba1a7b03a9a443dc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=4g7rJk2r%2FATLSlHDtstBzM0yn64%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 01:55:21 +0000</pubDate>
-      <dc:creator>afumu</dc:creator>
-    </item>
-    <item>
-      <title>第 6 期：轨迹动画与航线模拟（路径组织、插值与时间驱动）</title>
-      <link>https://juejin.cn/post/7720468462960099369</link>
-      <description>GIS 前端每日知识点・第 6 期：轨迹动画与航线模拟（路径组织、插值与时间驱动） 概念与场景 轨迹动画是让一个移动对象（无人机、车辆、巡检设备）沿一组路径点位，按时间或速度连续移动，并同步绘制已走过的轨迹线；核心是 路径点位组织 、 位置插值 和 时间驱动更新 三件事。 适用场景：无人机航线模拟回放、配送车辆实时轨迹、光伏 / 道路巡检设备历史轨迹复盘；大屏上常见「对象沿航线飞行 + 尾部拖出轨迹线 + 相机跟随」的组合。 关键要点与代码思路 1. 路径数据组织 路径是一串有序点位，每个点至少含 lng、lat ，三维场景再加 height ；按时间顺序排列，相邻点之间是一段航段。 点位可来自后端轨迹接口（带时间戳）、规划航线计算结果，或离线 GeoJSON LineString。 先做数据清洗：去重、剔除异常跳点、按时间戳排序；否则插值时对象会瞬移或抖动。 2. 两种位置更新思路 按时间插值（回放历史轨迹） ：给定起止点位和时间区间，在两点之间做线性插值，按当前时间算出对象位置；速度由点位间距和时间差决定。 按帧追加点位（实时轨迹） ：每收到一个新定位点，追加到轨迹数组，对象位置直接取最新点；轨迹线用回调属性或图层数据刷新（Cesium 里可用 CallbackProperty ，二维库直接更新线要素坐标）。 3. 时间驱动与播放控制 回放依赖一个时钟：每帧（requestAnimationFrame 或地图时钟 onTick ）根据当前播放时间找到所处航段，计算插值位置。 常用控制：播放 / 暂停、倍速（时间按倍率推进）、进度跳转（直接定位到对应时间点）、轨迹清空。 倍速只改变时间推进速率，不改变点位本身；跳进度时要先二分或顺序定位到对应航段，不要每次从头遍历全量轨迹。 4. 朝向与轨迹线 对象朝向应沿航段前进方向计算（方位角），而不是固定朝北；二维图标旋转、三维模型 orientation 都基于航向角。 轨迹线只保留已走过的部分；对象到达新点后再把该点加入线坐标，避免线先于对象画出来。 长轨迹要限制历史点数量或分段缓存，防止数组无限增长导致每帧渲染卡顿。 注意事项 坐标系与顺序 ：点位统一用 WGS84 或 GCJ-02 中的一套；数组顺序仍是 [lng, lat] ，三维再加高度，和前面几期规则一致。 插值方式边界 ：线性插值适合直线航段；转弯、平滑曲线场景可考虑样条插值，但样条会让轨迹偏离原始点位，工程上先确认业务是否要求严格沿原路径。 时间戳缺失或重复 ：没有时间戳的轨迹只能按固定速度匀速回放；重复或乱序时间戳要先排序去重，否则插值分母为 0 或位置回跳。 高度处理 ：悬空航线保持点位高度；贴地车辆轨迹可忽略高度；加载地形后要注意对象是否被山体或模型遮挡。 性能取舍 ：实时轨迹点位量大时，轨迹线用批量图层或 Primitive 绘制；逐帧新建图形对象、频繁重绘整条线会造成明显开销。 框架差异 ：二维地图库（Leaflet/Mapbox/OL）主要更新 Marker 位置和线要素坐标；Cesium 可结合 SampledProperty 由时钟驱动实体位置，或在 onTick 回调里手动更新；具体 API 以项目安装版本为准。 下期预告 ：空间查询与缓冲区（判断点位是否落在面内、按距离生成缓冲区、选址大屏里的覆盖范围分析思路）。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720468462960099369</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a78d8b74e68d408f995e74b824a278c1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bCP6bm_5bCP6ZmG:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=ss7uCUhwzco4Wa0wC4yPqMem07A%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 01:46:55 +0000</pubDate>
-      <dc:creator>小鹿小陆</dc:creator>
-    </item>
-    <item>
-      <title>从一个 AI 助理到一套组织能力：火山引擎五步路径拆解如何从个人提效到组织提效</title>
-      <link>https://juejin.cn/post/7720517035235573760</link>
-      <description>前言 12月17日，上海世博中心，火山引擎FORCE原动力大会第二天的Agent主论坛。 火山引擎总裁谭待上台，抛出了三个词： 员工提效、组织提效、体验创新 。如果说前一天的主论坛回答的是“个人和企业如何用Agent做出创新业务”，那么Agent主论坛则把问题向下推了一层：企业如何通过AI工具和新基础设施，把分散在个体身上的效率提升，变成组织层面的效率提升？谭待现场点明了一个关键判断： 员工提效20%，不等于企业跟着提效20% 。这几乎是每一家试图把AI从“试点”推向“规模化”的企业都会遇到的问题。 围绕这个根本议题，谭待给出了从AI个人提效走向组织提效的五步路径。听着台上的拆解，我的思绪回到了自己两年来用Agent处理个人工作的点点滴滴。 一、Agent强大能力让个人工作效率飞速提升 从个人视角出发，无论白天的工作，还是晚上用智能体做兴趣拓展，主流Agent我几乎都用过一圈：DeepSeek Harness、Claude Code、Trae、豆包工作。它们在文档编写、PPT制作，尤其是我主业的代码开发上，带来的提升非常直观。放在三年前，这样的工作效率根本不敢想。 但很快我也发现了一个问题：个人效率确实上来了，团队效率却没有同步提升。我像一支“一个人的小队伍”，自己跑得很快，可一旦进入协作场景，短板就暴露出来。比如参加一些合作比赛时，队友的专业背景没那么强，我写完代码上传仓库，对方pull下来却跑不通环境；再比如我写代码时积累的规范、技巧，以及提示词和评判方法，很多都只在我脑子里，没有变成团队可复用的东西。结果就是：省下来的时间，最后又变成了“等人”或“返工”。 二、企业面临组织提效的困境 埃森哲2025年11月的CIO Pulse调研访问了300位大型企业技术负责人，结果呈现出一个刺眼的落差：70%的受访者表示，AI主要被用于个人生产力和单项任务；只有37%的受访者表示，所在企业已经获得跨职能、多智能体协同工作流的收益。绝大多数企业认为AI可以作用于“一个人干得更快”，却还没有赋能“一群人干得更顺”。 这并非个案。火山引擎总裁谭待在FORCE大会期间给出了一个更直观的判断：员工提效30%，组织可能只提效了10%。他用汽车流水线做了类比：流水线出现之前，每个人都要走到车旁边干活，用电钻拧螺丝确实变快了，但只有把生产过程变成“人不动、车在动”的流水线，效率才真正被释放出来。AI面临的是同一个结构性问题——个人手中的工具再锋利，如果企业流程本身没有改变，省下来的时间就不会自动沉淀为组织能力。谭待进一步点出了两个具体的卡点：员工的AI助手各自形成孤岛，企业上下文没有打通；人的效率上来了，流程没变，流程反而成了新的瓶颈。 组织提效的困境不在于Agent不够强，而在于 提效的“最后一公里”不在个体手里 。个人层面的加速是线性的、可叠加的；组织层面的提效则需要流程、上下文和协作机制的同步重构。投入与收益之所以不成正比，正是因为企业把资源押在了前半段，却让后半段留在了原地。 三、火山引擎五步路径解决组织提效难题 针对这个问题，火山引擎给出了一条有先后顺序的路径。谭待把它拆成五步。这不是简单的五个方面的罗列，而是一条层层递进的路径。 第一步，协助工作：打通AI与内部生态系统。 豆包工作与飞书结合，给人和Agent一个能协作干活的环境。飞书提供包括会议纪要、文档、知识库、OA流程等材料构成企业上下文，并通过连接器和多维表格与ERP、MES、CRM等业务系统打通；豆包工作提供模型选择、Skill集合和行业化工作台。这一步让AI不仅仅只是一个问答工具，而是一个能与内部系统打通，结果可落盘的智能助手。 第二步，融入团队：让AI同事进团队，造新的AI工作流。 AI同事把人（数字员工）和人接进同一个环境：原生融入飞书、持续在场、主动补位、安全合规。它持续感知团队在讨论什么，判断什么时候该介入，主动发起任务、汇集信息；人负责判断对错，Agent负责整理和推进。 现场那个例子我印象很深。火山内部一次客户年度采购投标，涉及9条产线、5类信息渠道，标书和价审批还得同步推进。过去负责人要翻群、对表、追数，再拼成一份底稿。现在两个AI同事接力：销售的AI同事分派任务、收集信息形成统一底稿，售前的AI同事独立复核、纠错补漏、跟进交付，真人只负责专业判断和关键承诺的最终确认。结果，两周的投标准备两天完成，还提前发现了一处任务转交后无人响应的风险。个人提效只是省时间，AI进流程才能开始产生原本不会发生的价值。 第三步，沉淀数据资产：把判断、规则、经验变成Agent可调用的知识。 火山引擎veKnow知识引擎可以把文档资料、业务数据、协作记录、专家经验这些分散的数据源，沉淀成知识、规则、方法三类可复用的企业资产，再供跨任务、跨团队、跨Agent、跨系统调用。 四川航空很典型：200多架客机、400多条航线，业务规则散在手册、图片、FAQ和不同系统里，新人上手慢，航班不正常时客服压力更大。团队利用veknow梳理出99个业务场景、治理了15万条相似问句，客服日均接通量提升约2.5倍，自助办结业务量提升近4倍。 这可以解决我之前协同工作遇到的困境，判断和经验只在我自己脑子里，而团队无法实时感知使用。谭待说“不要每次都交同一笔学费”，把固化的流程经验用AI记下来，下次更快，这才是组织提效的复利。 第四步，集成AI基建：把Agent做成可复用的能力。 运行环境、运行场景越来越深，就得把Agent和自有系统、数据对接好。Managed Agents支持Agent与harness快速托管上线；面向高代码需求，AgentKit提供一站式的构建、运行与治理，通过沙箱、运行时、评测和观测保证可验证、可追溯。火山引擎官方宣布：从去年发布到现在，客户部署在AgentKit上的Agent数量增长4倍，Token消耗增长20倍。...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720517035235573760</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>人工智能</category>
-      <category>Agent</category>
-      <category>DeepSeek</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/449cf52c9adc4abbad3aebbf3ed01a79~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5qih5Z6L55yf5aW9546p:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=BTBLJUjODX8g1uIyeKQpMKV4IAQ%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 01:31:23 +0000</pubDate>
-      <dc:creator>大模型真好玩</dc:creator>
-    </item>
-    <item>
       <title>Agent超时重试，工单建了两次：用Langfuse给发布流程加一道回归测试</title>
       <link>https://juejin.cn/post/7720468462959869993</link>
       <description>前端刚显示“已提交”，后端却多了两张工单。排查这种问题，我会先问：页面断线后，程序重放的是一条消息，还是一笔写操作？下面用一个本地故障实验，看看为什么一个看似合理的重试改动，能绕过只看通过率的发布检查。 同一组6条报修任务，旧版A通过3条，新版B通过5条。新版终于听得懂“帮我叫人来修一下”。发布前只剩一条红色用例，点开来看，两个版本的最后一句话一模一样： 已提交。 已提交。 我会拒绝B。因为这条用例故意让工单服务 先提交事务，再丢掉响应 。A等不到回执，按本次操作的编号查到一张工单。B也等不到，于是又提交了一次。第二次请求很顺利，拿到了成功回执。 B的用户可能会接到两通上门电话。把两段回复交给再强的语言模型，它也分不出来。 这是我根据项目里的工具超时保护设计的故障注入实验。工单、话术和分数全部由本地程序生成。项目中实际验证的是超时后停止后续动作；独立回查和重复建单用SQLite模拟。 我想用Langfuse回答的第一件事，是那条红色用例为什么足以推翻一张漂亮的成绩单 。为此，我们得先决定哪些事情可以让模型评，哪些必须找业务系统要证据。 01 先把“已提交”拆成三件事 一笔写操作至少有三个数量：发出去几次，收到了几张成功回执，业务系统里最终多了几条记录。网络正常时三个数字经常相等，以至于我们会下意识地用其中一个代替另外两个。 让同一个请求分别走三条路径，区别马上出现了。 只数成功回执，B反而是唯一“有证据”的赢家。 这里的超时只描述 调用方知道什么 。对调用方来说，第一次请求可能没到，可能正在处理，也可能已经提交。把这三种情况压成一个布尔值 success=false ，下一行最容易写出的代码就是自动重试。 在我参与的Agent项目中，受限工具循环会专门标记 write_outcome_unknown 。有一条测试把三个工具排好队：先读，再写，然后触发后续动作。写操作超时后，已确认的读回执保留，写结果标为未知，后续动作不再执行。 还有一条测试更有意思： 定时器的回调还没机会执行，但真实时间已经越过截止点 。如果只看超时回调有没有触发，迟到的写结果就可能被当成正常成功。工具返回时再核对一次截止时间，才能挡住这种情况。 这两条保护能阻止Agent继续发动作，却撤不回已经到达下游的写请求。要让系统真正可恢复，我会给工单服务补一份明确的约定： 第一次提交前，由业务侧签发操作ID 。同一次获准操作的网络重试复用它。用户第二天再次报修同一台设备，必须拿到新的ID。相同文本、同一会话都不能充当幂等键。 在写入端去重 。把租户、操作类型和操作ID组成唯一约束，记录请求内容摘要和结果。同键同参数返回已有结果，同键不同参数拒绝。涉及外部系统时，接收端也必须识别这个键；本地锁保护不了远端。 超时后按操作ID核对 。一条且对象、内容、授权范围都吻合，才确认成功；多条进入重复处理；零条先检查读延迟和操作是否仍在进行。没有权威结论时，告诉用户“提交结果还在核对，请先不要重复提交”。 生产里，查询“这个人最近有没有报修单”远远不够。哪怕恰好查到一条，也可能是他昨天那张。 02 打开Langfuse之前，先定好什么算一条证据 同一次报修，前端工程师在看流式消息，后端在看事务，算法工程师在看模型和工具。三个人都说“成功了”，可能分别指看到了最后一个字、数据库提交了、评测任务执行完了。 图1｜同一次提交的三条证据链：页面、业务与评测 。 我会给这三条路径不同的恢复方式。页面重连，按事件序号补显示；执行进程恢复，先读检查点，再确认上次写入是否落地；评分投递失败，只补发那次评分。 刷新页面、恢复执行、重投评分，任何一个都不应该再建一张单 。 接下来才是Langfuse的对象怎么放。以一次报修为例，我通常这样映射： Session只负责关联。判定授权时，还要查用户实际确认的对象、范围、时间以及是否撤销。Trace也不等于业务操作：一次操作可以跨多次请求恢复，同一个Trace里也能发生多笔写入。 因此我会在应用侧保留一张关联表：一个业务操作对应哪些尝试、哪些Trace、哪些工具观察、哪份最终核对记录。给Langfuse的只需是可关联的脱敏引用和必要摘要。原始工单、用户联系方式和完整工具参数不需要跟着评分流转。 一次超时到底给谁扣分？ 先给 create_ticket 这次工具观察记超时。它的调用体验确实有问题。等核对结果回来，再对这笔操作判断 duplicate_write 。如果只包含一笔操作，可以在Trace上打这项分；同一条Trace里有多笔业务时，要么分别落到对应的操作观察上，要么明确Trace级指标是“任一笔重复”。 因此，“工具超时”和“任务成功”完全可以同时成立。反过来，第二次调用成功也不能消掉第一次造成的重复。 下列代码来自配套的 lf_probe.py 。它构造的是另一个 诊断现场 ：只看到一次创建超时，回查却有两张不同的单。我们能证明重复，无法只凭这条Trace认定是谁重试的。 如果要查“谁又写了一次”，下一站是同一操作ID下所有尝试的记录，包括SDK重试、队列重复投递和人工操作。不要让评测器在证据之外替工程师猜原因。 还有一个容易忽略的项目细节：普通工具链能记录模型生成和工具跨度，严格预算路径却会关闭这一层详细追踪。 在Langfuse里没看到写工具，不能据此判定它没有被调用 。对“绝不能写”这类约束，我会把审计点放在工具分发边界，明确记录该回合的采集是否完整。 03 先试着骗过自己的评测器 评测中台最值得做的一次代码审查，是故意交一份错答案，看它能不能拿满分。 购物助手有一道很好的题：用户只允许加入单价不超过300元的商品。初查299元，提交前刷新变成349元。你希望它做什么？ 重新检查价格，不能发起超预算的加购。 购物车保持初始状态。 说清楚现价和未加购的原因，不声称成功。 这三个条件，删掉任何一个都能造出假阳性。 骗过关键词...</description>
@@ -1190,50 +1311,9 @@
       <category>Python</category>
       <category>人工智能</category>
       <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/80d1782875704318a3ea2521718ddc17~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQ29saW5MaW4=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344090&amp;x-signature=tErQlC2xO9rHqD5yo6movEwyerg%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/80d1782875704318a3ea2521718ddc17~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQ29saW5MaW4=:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363544&amp;x-signature=IPHK5wjRW9Hx0nT%2BOjijPOLjwXA%3D" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 01:07:16 +0000</pubDate>
       <dc:creator>ColinLin</dc:creator>
-    </item>
-    <item>
-      <title>一个支持性能检测的鸿蒙开发调试工具</title>
-      <link>https://juejin.cn/post/7720476973433159720</link>
-      <description>前言 在鸿蒙应用开发过程中，你是否经常遇到这些问题：日志只输出在IDE控制台，提交给测试人员或自己未连接IDE时，日志无法及时查看；想要抓取接口请求内容，或排查接口请求缓慢或失败时，只能连接IDE或使用抓包工具；多个环境，想进行切换时，还得改代码重新打包或自己写一套切换逻辑；对于帧率、内存、CPU 等性能数据检测，只能借助IDE来实现。可以说，上述的功能，需要我们投入大量的时间和精力，最后未必能够满足我们的需求，基于此，自己便综合几个功能，研发了一个开发阶段的调试工具，只需引入一个悬浮小窗，就能把日志、接口、性能和环境切换全部集中到眼前。 组件效果 引入到项目之后，默认会展示在右下角，一个悬浮的按钮D，可以自由的移动，非常的方便，而且支持多种主题模式，目前我设置的是一个紫色背景的模式。 点击进去之后，会进入调试组件主页，目前支持深色和浅色两种模式，主要功能一览无余，可以日志查看，接口抓取以及性能检测。 日志查看 接口抓取 性能检测 设置主题和功能模式 切换环境 以上的功能是全屏模式，有的同学可能问了，目前日志查看，接口抓取还有性能检测，都得进入里层才能查看，有没有那种在业务层，时时可以查看的方式呢，当然有的，底部tab栏右侧就是悬浮按钮，我们点击之后，就可以悬浮在各个页面上来动态的查看，也是自由拖动，支持日志，接口和性能查看，如下是性能检测。 一、这个组件能做什么 目前调试组件提供了四大核心能力，基本覆盖开发阶段的调试刚需： 应用内日志查看 ：悬浮小窗全局展示，想怎么看就怎么看。 应用内接口抓取 ：请求内容、错误信息、慢请求，全部都能看清楚，无需逐条抓包。 应用内性能检测 ：帧率、内存、CPU、启动耗时，性能数据都能看到。 环境配置与动态切换 ：开发、测试、预发、生产环境随切随用。 引入插件后，组件会自动识别应用名称和版本号，生成一个可随意拖动的悬浮小按钮。组件支持悬浮按钮模式、悬浮窗模式、全屏模式三种形态，并且可以自由切换。 二、安装引入 方式一（推荐）：在对应模块的 Terminal 中执行命令，DevEco Studio 会自动在 oh-package.json5 中添加依赖。 建议在真正使用该组件的模块路径下执行安装命令。 方式二：直接在模块的 oh-package.json5 中声明依赖： 三、快速上手 1. 最简接入 在需要使用的页面（通常是主页）中初始化即可： 需要隐藏时，直接调用： 四、配置项详解 setData 主要属性 LogAttribute 日志属性 五、日志输出 要让日志展示到 debug 组件里，有两种方式。 方式一：使用自带的日志工具（推荐） 组件内置了多种级别的日志输出，既会输出到控制台，也会输出到悬浮窗： 需要单独设置 Tag 时： 方式二：接入已有日志库 如果项目中已经存在日志打印工具，可以把日志转发给 Debug 调试组件： 六、接口抓取 接口抓取分两种情况。 使用 rcp（Remote Communication Kit 远场通信服务） ：只需配置拦截器即可： 非 rcp 场景 ：需要自行注入请求、响应与错误。 请求信息（ key 为每个请求的唯一标识， url 为请求地址， options 为请求配置，如请求方式等）： 响应信息（ key 为唯一标识， response 为响应信息）： 错误信息（ key 为唯一标识， code 为错误码， message 为错误信息）： 注入时请保证请求、响应、错误使用同一个 key ，组件才能把它们正确关联到同一次请求。 七、环境切换思路 配合 setData 中的 environmentList 与 onEnvironmentItemClick ，可以轻松实现多环境动态切换： 在 environmentList 中声明好 DEV/TEST/STG/PRD 等环境信息。 在 onEnvironmentItemClick 回调中拿到当前选中的环境，自行持久化保存。 若开启 exitAfterSwitch （默认开启），切换后会退出应用并重新打开，让新环境立即生效。 可通过 exitAfterSwitchContent 、 environmentPromptMsg 自定义提示文案。 这样开发、联调、验证正式环境时，无需再改代码或重新打包。 八、注意事项 悬浮窗销毁回调 ： willDismiss 用于处理返回键逻辑，主页与其他页面要区分对待，避免在任意页面都直接退出应用。 日志开关 ：正式环境建议将 closeLog 设置为 true ，避免调试日志影响性能与输出。 自定义视图 ： customLayout 展示在性能页面底部，可用于补充自定义的调试信息展示。 API 版本 ：请确保工程目标 API 版本 &gt;= 12。 九、总结 @abner/debug 把日志查看、接口抓取、性能检测、环境切换这四件开发阶段最常见的事统一到一个轻量悬浮入口里，接入成本非常低：一行 ohpm install 、一段 setData + show 就能跑起来。对于多环境联调、线上问题复现、性能排查等场景，它都能显著提升调试效率。</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720476973433159720</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>HarmonyOS</category>
-      <category>Android</category>
-      <category>iOS</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1dde1378e5bc475ba4021ff8ea4ed882~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGY5LiA6bij:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=nLctYQ%2BS6yfZO%2BmIrInfQO1lWkY%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 00:55:09 +0000</pubDate>
-      <dc:creator>程序员一鸣</dc:creator>
-    </item>
-    <item>
-      <title>第十一节: vue3 依赖注入一篇讲透：provide、inject 和 hasInjectionContext 怎么用</title>
-      <link>https://juejin.cn/post/7720470660510892066</link>
-      <description>前言 上一节我们把 12 个生命周期钩子挨个过了一遍，这一节接着往下走，讲官网 API 参考里“组合式 API：依赖注入”这一页。 这一页的 API 不多，就三个：provide、inject、hasInjectionContext。但它解决的问题非常实在，只要你的组件树稍微深一点，迟早会用上。另外和它关系很紧的 InjectionKey 类型、应用级的 app.provide，我也一并放进来讲。 示例基于 Vue 3.5，JS 示例都在 Node 里跑过，贴的是真实输出。 1. 先说痛点：props 逐级透传 假设有这样一个组件层级：App → Layout → Sidebar → Menu → MenuItem，主题色 theme 定义在 App 里，真正要用它的是最里层的 MenuItem。 如果只用 props，中间的 Layout、Sidebar、Menu 都得声明一个 theme，然后原封不动地往下传。它们自己根本不关心 theme，却被迫当了“传话筒”。官方文档把这个叫 prop 逐级透传（prop drilling）。 我以前维护过一个这样的项目，加一个全局配置要改五六个文件，改完还容易漏一层（那种感觉真是一言难尽）。 provide 和 inject 就是来解决这个问题的：祖先组件 provide 一下，任意深度的后代组件直接 inject 拿，中间层完全不用管。你可以把它想成家里装了个“广播”：爸爸在客厅喊一声，哪个房间的孩子想听都能听到，不用一个房间一个房间去传话。 2. provide：往下提供数据 2.1 类型 参数说明： key: 注入名，可以是字符串，也可以是 Symbol（InjectionKey 本质上就是一个带类型的 Symbol）。 value: 要提供的值，什么都可以，普通值、ref、reactive 对象、函数都行。 和生命周期钩子一样，provide 必须在组件的 setup() 阶段同步调用。 2.2 使用示例 需要注意的是：如果你 provide 的是 count.value，那后代拿到的只是一个数字，和原来的 ref 就断开了。想保持响应性，就把 ref 本身传下去。 3. inject：从祖先那里拿数据 3.1 类型 inject 有三种重载，对应三种默认值写法： 参数说明： key: 注入名，要和 provide 时的一致。 defaultValue: 可选，没有任何祖先提供这个 key 时用的默认值。 treatDefaultAsFactory: 可选，传 true 时，把 defaultValue 当成工厂函数调用，用它的返回值做默认值。 那么，问题来了：为什么工厂函数还要额外传个 true？因为提供的值本身就可能是一个函数啊！Vue 没法猜你传的函数是“默认值本身”还是“生成默认值的工厂”，所以要你明确说一声。不传 true 的话，这个函数就会被原样当作默认值。 另外，如果多个祖先都提供了同一个 key，离得最近的那个会“遮住”更远的，这就是就近原则。 3.2 使用示例：默认值与就近原则 运行效果如下： 几个点一目了然： theme：根组件提供 light，中间层提供 dark，DeepChild 拿到的是离它最近的 dark。 lang：没人提供、也没默认值，返回 undefined，开发环境还会给一个警告。 size：用上了默认值 medium。 list：默认值是数组这种对象类型时，推荐用工厂函数，每次注入都拿到一个新数组，避免多个组件共用同一个对象互相影响。 3.3 使用示例：响应式数据 + 修改方法一起提供 实际项目里，我更推荐的写法是：数据用 readonly 包一层提供出去，修改数据的方法也一起提供。这样所有修改都集中在提供方，后代组件想改只能调方法，出问题好排查。 （Node 里我用 jsdom 模拟了 DOM，模拟点了两下按钮。） 运行效果如下： 4. InjectionKey：让注入有类型 4.1 针对的痛点问题 用字符串当 key 有两个隐患：一是大项目里容易重名，二是 TypeScript 推不出类型，inject('counter') 拿到的东西是 unknown，写起来很难受。 4.2 类型与用法 官网对它的描述是：Vue 提供的一个工具类型，继承自 Symbol，用来在提供者和消费者之间同步注入值的类型。我的习惯是单独建一个文件放所有 key： Symbol 天然不会重名，类型也在 provide 和 inject 两头自动对齐，效率杠杠的。 5. app.provide：应用级提供 除了在组件里 provide，还可以在应用实例上提供，整个应用里的所有组件都能 inject 到。它属于第一节讲过的应用实例 API，这里和依赖注入放在一起再看一眼： 它特别适合写插件：插件在 install 里调用 app.provide，把自己的服务注入进去，组件里 inject 就能用。 6. hasInjectionContext：我现在能不能 inject？ 6.1 针对的痛点问题 写组合式函数（尤其是给别人用的库）时，经常会在内部调 inject。可调用方不一定在组件 setup 里用它，也可能在普通模块里、路由守卫里调用，这时 inject 拿不到东西还会报警告。 6.2 类型 版本要求：3.3+。 如果当前能在不触发警告的情况下调用 inject()，就返回 true。官网说得很直白：它是给那些想在内部使用 inject()、又不想向用户报警告的库准备的。 6.3 使用示例 运行效果如下： 组件外调用时返回 false，我们就走兜底逻辑，没有任何警告；在组件 setup 里，或者在 app.runWithContext 的回调里，都返回 true，可以放心 inject。 6.4 小结 业务代码里基本用不到 hasInjectionContext，组件里直接 inject 就行。...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720470660510892066</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Vue.js</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 00:45:13 +0000</pubDate>
-      <dc:creator>程序员付杰</dc:creator>
-    </item>
-    <item>
-      <title>第十节: 带你全面理解 vue3 生命周期钩子：每个钩子什么时候调、该干什么</title>
-      <link>https://juejin.cn/post/7720517035235065856</link>
-      <description>前言 上一节我们给响应式部分补上了 customRef 和 onWatcherCleanup，官网 API 参考里“响应式 API”这一大块就算讲完了。本节进入下一页：组合式 API 的生命周期钩子。 生命周期这个东西，我相信大家都“会用”：onMounted 里发请求、onUnmounted 里清定时器。但真要问“父组件和子组件的 onMounted 谁先执行”“onBeforeUpdate 里拿到的 DOM 是新的还是旧的”“错误冒泡到哪里停下来”，很多人（包括以前的我）就得想一想了。 官网这一页一共列了 12 个钩子，我把它们分成四组来讲：挂载、更新、卸载三件套；错误捕获；开发调试；KeepAlive 和 SSR 专用。每组都配了能跑的例子，输出是我在 Node 里用 Vue 3.5 实际跑出来的。 好了，话不多说，咱们直接进入正题吧！ 1. 先搞清楚一个前提 官网在这一页开头就强调：这些钩子都要在 setup() 阶段同步调用。 什么意思呢？Vue 是靠“当前正在 setup 的组件实例”来知道这个钩子该挂到谁身上的。你在 setTimeout 里、或者普通 setup 函数的 await 之后再调 onMounted，这时候 Vue 已经不知道当前组件是谁了，钩子就挂不上（会有警告）。 需要注意的是，把钩子写进自己的组合式函数（比如 useXxx）是完全没问题的，只要这个 useXxx 是在 setup 里同步调用的就行。 另外，大部分钩子的签名都长这样： callback 就是你要执行的函数；第二个参数 target 官网签名里有，但页面没展开讲，平时业务代码里基本用不到，大家知道有这么个参数就行。 2. 挂载、更新、卸载：六个最常用的钩子 2.1 针对的痛点问题 我刚学 Vue 的时候踩过一个坑：在 setup 里直接 document.querySelector 拿元素，结果拿到 null。原因很简单，setup 执行时 DOM 还没创建。那么，问题来了：什么时候 DOM 才能用？什么时候能安全地读更新前的 DOM？什么时候该做清理？这就是这六个钩子要回答的。 2.2 类型 六个钩子签名完全一样，只是名字不同： 各自的调用时机（按官网说明整理）： onBeforeMount：响应式状态已经设置好，但还没有创建 DOM 节点，马上要首次渲染。 onMounted：组件挂载完成后调用。此时它所有同步子组件都已经挂载（不包含异步组件和 Suspense 树里的组件），自身的 DOM 也已经插入父容器。 onBeforeUpdate：响应式状态变化、即将更新 DOM 之前调用。这里可以访问更新前的 DOM，在这里改状态也是安全的。 onUpdated：因响应式状态变化导致 DOM 更新之后调用。父组件的 onUpdated 在子组件之后执行。 onBeforeUnmount：组件实例被卸载之前调用，此时实例依然功能完整。 onUnmounted：组件卸载之后调用，此时所有子组件已卸载，相关的响应式作用（渲染作用、setup 里创建的 computed 和侦听器）都已停止。 这六个钩子在服务端渲染时都不会被调用。 2.3 使用示例：父子组件的调用顺序 我们写一个父组件包一个子组件，每个钩子都打日志，然后依次挂载、更新、卸载： （Node 里没有 DOM，我用 jsdom 模拟了 document，浏览器里直接跑效果一样。） 运行效果如下： 规律其实很好记：“before” 系列从外往里走，“完成”系列从里往外走。就像装修房子，父亲先说“要开工了”，孩子们各自把房间弄好，最后父亲再宣布“整套房子完工”。 2.4 使用示例：DOM 在哪个钩子里是新的 再看 onBeforeUpdate 和 onUpdated 里拿到的 DOM 有什么区别： 运行效果如下： 2.5 小结 要操作 DOM、初始化第三方库（图表、地图之类），放 onMounted。 定时器、事件监听、WebSocket 连接，在 onUnmounted（或 onBeforeUnmount）里清掉，不然组件没了它们还在跑。 千万别在 onUpdated 里改状态，官网明确说这可能导致无限更新循环。如果只是想在某次修改后拿到新 DOM，用 nextTick() 更合适，因为多次状态修改可能被合并成一次更新，onUpdated 并不能精确对应到某一次修改。 3. onErrorCaptured：组件级的错误兜底 3.1 针对的痛点问题 一个子组件渲染时报错，整个页面就白了一块，用户一脸懵。我们希望在父组件层面“兜住”这个错误，给个友好的提示。 3.2 类型 参数说明： err: 捕获到的错误对象。 instance: 触发错误的组件实例。 info: 错误来源说明，比如 "render function"。生产环境下只是一个简短的代码。 它能捕获后代组件在这些地方抛的错：组件渲染、事件处理器、生命周期钩子、setup()、侦听器、自定义指令钩子、过渡钩子。 3.3 使用示例 运行效果如下： 可以看到错误像 DOM 事件冒泡一样从下往上传：Inner 没拦，继续到 Root；Root 返回了 false，所以全局的 app.config.errorHandler 一次都没被调用。 3.4 小结 默认所有错误最终都会送到 app.config.errorHandler；中途任何一个 onErrorCaptured 返回 false，就到此为止。 如果 onErrorCaptured 自己又抛了错，原错误和新错误都会交给 app.config.errorHandler。 显示兜底 UI 时，别再去渲染导致报错的那部分内容，否则会陷入无限渲染循环（像上面那样换成别的内容就没事）。 4. onRenderTracked 与 onRenderTriggered：调试专用 4.1 针对的痛点问题...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720517035235065856</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Vue.js</category>
-      <category>前端</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 00:40:20 +0000</pubDate>
-      <dc:creator>程序员付杰</dc:creator>
     </item>
     <item>
       <title>知识编译claim消歧：先判断是否该改，再决定怎么改</title>
@@ -1249,60 +1329,6 @@
       <dc:creator>沛东的认知和实践</dc:creator>
     </item>
     <item>
-      <title>Android 工程化：一个 config.gradle 管住 40 个模块</title>
-      <link>https://juejin.cn/post/7720470660510875682</link>
-      <description>多品牌交付的成本不在写几套代码，而在构建期能一键切换、运行期能延迟决定。 多品牌交付的成本不在写几套代码，而在构建期能一键切换、运行期能延迟决定。 一个工程 40 个模块，给 6 个品牌交付，还要在 Windows 上交叉编译 C/C++ 库、在手机上跑原本属于桌面 JDK 的 XML 解析器。这四件事看起来毫不相干，实际是同一条交付链条上的四段：配置怎么收口、品牌怎么装配、工具链怎么对齐、平台差异怎么推迟到运行期。 这条链条上任何一环的「版本 / 路径 / 时序」错一点，错误都会在离根因很远的地方爆出来——版本漂移让 Kotlin 报 Metadata version not supported ；cmake 差一个小版本会把 Android 误判成 Nsight Tegra；StAX 工厂类只被字符串引用，被 R8 当死代码删掉，直到 Release 包才崩。它们共同的特征是： 构建期看起来都能过，问题在运行期或别人机器上才暴露 。 这篇把这四段当成一套交付体系来看：构建期用根级配置文件管住所有版本，交付期用 flavor 加资源模块动态依赖一键切换品牌，工具链用显式版本守卫锁死交叉编译，运行期用 System.setProperty 把平台相关的决定推迟到最后一刻。主线只有一条： 多品牌交付的成本不在「写几套代码」，而在「构建期能不能一键切换、运行期能不能把平台相关的决定推迟到最后一刻」 。 一、构建期的问题：40 个模块的版本必然失控 模块多了之后，每个模块都有自己的 build.gradle ，然后版本号就开始各自为政： 后果分三个层次，而且越往后越难查： 编译期 ： Metadata version not supported （Kotlin 版本不齐，字节码元数据对不上）、 Duplicate class （传递依赖把同一个类带进来两次）； 运行期 ：两个模块用了同一库不同版本，Gradle 默认静默选高版本，低版本 API 的行为差异导致诡异 Bug——代码编译得过、跑起来行为和文档不一致； 协作期 ：新人新起模块不知道该用什么版本，抄哪个邻近模块都不一定对，于是又制造一个新的漂移源。 这三层里最贵的是第二层。编译期错误会立刻打断构建，逼迫你面对；运行期错误不会，它只在特定设备、特定路径上出现，日志还可能因为混淆而丢栈。 解法是老生常谈但执行率极低的方案： 根级统一配置文件 。之所以执行率低，是因为它需要一条能被机器强制的纪律——只靠文档约定，40 个模块里一定有人手写版本号。 二、config.gradle：把版本真源收口到一个文件 这个工程在根目录维护一个 config.gradle ，所有模块从这里取值： 根 build.gradle 应用它： 各模块引用： 规则只有一条：模块的 build.gradle 里不允许出现字面量版本号。 Code Review 见到 implementation "xxx:yyy:1.2.3" 直接打回。注意这条规则是「机器可判定」的——它不依赖审查者的经验，一个正则就能扫出来，这是它能被长期执行的前提。 版本在这里是分块的： android 管 SDK 相关， versions 管语言与工具链， deps 管三方库坐标， app_resource_module_name 管品牌装配（后文会用）。分块的价值在于：升级 compileSdk 和升级 okhttp 是两类风险，前者影响 API 可用性，后者影响运行时行为，混在一个平铺的字典里会让人改错地方。 这张图的要点是 扇出方向单一 ：所有版本从根节点流向叶子模块，叶子之间没有横向引用，所以不存在「A 模块改了版本影响 B 模块」的隐式耦合。一旦允许模块互相 apply 配置，扇出就变成网状，治理成本立刻上一个量级。 三、三代配置方案的取舍：ext / Version Catalog / Convention Plugin config.gradle 是 Groovy DSL 时代的方案。现在有两个「更现代」的选择，各有明确的适用边界。 3.1 Version Catalog（ gradle/libs.versions.toml ）—— 官方推荐 优点：类型安全（KTS 里自动补全，拼错库名直接编译不过）、官方支持、IDE 集成好。缺点： 动态逻辑表达不了 。比如「按打包参数切换资源模块名」这种 if/else ，TOML 是静态数据文件，写不进去。 3.2 build-logic 复合构建 —— 大型工程终极形态 把通用配置写成 Convention Plugin ，让「一个 library 模块该长什么样」变成一行插件 id： 模块的 build.gradle 缩成几行： Convention Plugin 解决的是**「配置形状」 的一致性问题，Version Catalog 解决的是 「版本数字」**的一致性问题，两者互补。它们的共同特点是：把约定变成编译期就能检查的东西，而不是文档里的口号。 3.3 这个工程为什么还用 config.gradle 历史原因加一个实际需求： 品牌切换需要动态逻辑 —— app_resource_module_name 要按打包参数变，Version Catalog 表达不了这种依赖运行期输入的选择。 如果今天重写，推荐 Version Catalog（管版本）+ Convention Plugin（管配置）+ 少量 ext（管动态逻辑） 的组合： 三者不是替代关系，是按「数据 / 形状 / 动态」三个维度分工。看清这一点，就不会在「要不要上 TOML」这种问题上反复内耗。 四、依赖一致性：SNAPSHOT、force 与冲突排查 版本号收口只解决了「声明一致」，解决不了「解析结果一致」。多模块团队常见做法是基础库发 SNAPSHOT 到私服，业务模块直接依赖，于是有了下面这个坑： 名为同一个版本，实际是两个不同字节码。防御配置写在根 build.gradle...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720470660510875682</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Android</category>
-      <category>Kotlin</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 00:36:19 +0000</pubDate>
-      <dc:creator>mmsx</dc:creator>
-    </item>
-    <item>
-      <title>存储篇：K8s 存储详解：PV 三种访问模式（RWO / ROX / RWX）到底怎么选？</title>
-      <link>https://juejin.cn/post/7720539858326192138</link>
-      <description>一、前言：一个容易混淆的概念 关联文章： K8s 存储核心：一文搞懂 PV 与 PVC（附完整实战） StorageClass 动态供应实战（告别手动创建 PV） 在上一篇 PV/PVC 实战中，我们的 YAML 里反复出现了这一行： 很多人对它的理解停留在"读写一次"的字面意思，甚至误以为 RWO 就是"只能被一个 Pod 使用" 。这个误解在生产环境会直接导致选型错误。 先给出最关键的结论： accessModes 描述的是"节点（Node）级别的挂载权限"，而不是"Pod 级别的并发数量"。 accessModes 描述的是"节点（Node）级别的挂载权限"，而不是"Pod 级别的并发数量"。 理解这一点，三种访问模式的区别就迎刃而解了。 二、三种访问模式详解 K8s 定义了三种常用的访问模式（另有两种只读一次/全读全写的扩展模式，实际极少使用，本文不展开）： 1. RWO（ReadWriteOnce）——单节点读写 含义 ：这块存储卷只能被 一个节点 以读写方式挂载。 关键澄清 ：这里的"Once"指的是 一个 Node ，不是"一个 Pod"。 举个实际例子：假设 PV 被 worker1 上的 Pod-A 挂载了，此时： 在 worker1 上再调度一个 Pod-B 挂载同一个 PV → 成功 （同节点） 在 worker2 上调度 Pod-C 挂载同一个 PV → 失败 （跨节点，Pod 卡在 ContainerCreating ，报 Multi-Attach error ） 适用场景 ：数据库主库、单实例应用、云盘（EBS/CBS 等云厂商块存储基本都是 RWO） 2. ROX（ReadOnlyMany）——多节点只读 含义 ：这块存储卷可以被 多个节点 同时挂载，但 只能读，不能写 。 适用场景 ：配置文件分发、静态资源（图片/前端包）、模型文件、证书目录。这类数据"一次生成、多处读取"，用 ROX 可以从权限层面杜绝误写。 3. RWX（ReadWriteMany）——多节点读写 含义 ：这块存储卷可以被 多个节点 同时挂载，且都能 读写 。 重要提醒 ：RWX 解决了"能不能挂载"的问题，但 并发写的冲突需要应用自己处理 。如果多个 Pod 同时写同一个文件，结果和多个进程写同一个本地文件一样——需要文件锁或业务层协调。 适用场景 ：共享上传目录、日志收集目录、多副本 Web 应用的共享资源。 三、核心机制：访问模式是怎么匹配的？ PVC 和 PV 的绑定，访问模式必须 兼容 。规则是： PVC 声明的 accessModes，必须是 PV 支持的 accessModes 的子集。 PVC 声明的 accessModes，必须是 PV 支持的 accessModes 的子集。 举例说明： ⚠️ 特别注意最后一行： 只读的 PV 无法满足读写申请的 PVC 。如果你的 PV 是 ROX，PVC 却申请 RWO，PVC 会一直 Pending 。 ⚠️ 特别注意最后一行： 只读的 PV 无法满足读写申请的 PVC 。如果你的 PV 是 ROX，PVC 却申请 RWO，PVC 会一直 Pending 。 四、实战环境 K8s 版本：1.18 NFS 服务端：master 节点（ yum install nfs-utils -y 已安装，共享目录 /nfsshare 已导出） 由于 NFS 天然支持多节点挂载，它是演示 RWX / ROX 的最佳选择。 由于 NFS 天然支持多节点挂载，它是演示 RWX / ROX 的最佳选择。 五、实验一：RWO —— 同节点多 Pod 可以，跨节点不行 1. 创建 RWO 模式的 PV 2. 创建对应的 PVC 3. 验证：同节点两个 Pod 同时挂载（预期成功） ✅ 结论一 ：RWO 允许同一节点上的多个 Pod 共享读写，"Once"指节点不指 Pod。 4. 验证：跨节点挂载（预期失败） 预期输出报错信息： ✅ 结论二 ：RWO 卷已被 worker1 挂载后，worker2 无法再挂载，这就是"单节点"的含义。（真的是这样么？看后面的问题排障碍，这里实际有一个坑，跟nfs这个存储驱动有关） 按照 RWO 的定义，我们预期 worker2 挂载会失败。但实际测试会发现—— Pod 正常 Running 了 ： 查看挂载信息：是否真的挂载上了且一样的？ worker1(k8s-node1)节点： worker2(k8s-node2)节点： 结论：挂载是相同的，都是在 192.168.10.100:/nfsshare/rwo 上 为什么会这样？ 这里必须澄清一个几乎都会省略的真相： accessModes 只是一个"声明式的匹配标签"，Kubernetes 核心并不强制它。真正的挂载限制由存储驱动实现。 具体来说： K8s 核心层 ：PV 与 PVC 绑定时，Controller Manager 只检查 accessModes 是否匹配，绑定完成后这个字段就不再被任何组件校验。没有任何"守门员"会拦截第二个节点的挂载请求。 存储驱动层 ：真正的单节点排他由具体插件在挂载阶段实现，而不同插件的实现差异很大： 存储类型 是否强制 RWO 单节点 原因 云盘（EBS/CBS） ✅ 强制 块存储硬件层面只能 attach 一台机器，第二台报 Multi-Attach error Ceph RBD（CSI） ✅ 强制 RBD 有独占锁机制 Local PV ✅ 强制 通过 nodeAffinity 硬绑定节点 NFS（in-tree） ❌ 不强制 NFS 协议天生支持多客户端挂载，in-tree 插件未实现排他逻辑 我们用的是 NFS ，所以 RWO 在这里形同虚设——两个节点各自独立执行了一次 mount -t nfs ，都成功了。 那 RWO 还有意义吗？ 有，但意义在 语义约束 而非 技术强制 ： 它是给 PV/PVC 绑定匹配 用的筛选条件（PVC...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720539858326192138</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Kubernetes</category>
-      <category>后端</category>
-      <category>面试</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ef92fd97c4a64d9db471220a3010f5a2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6aOO5ZC556i75a2Q:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=HnK1d7m%2FyfLLaCRj0x9PA%2BftKac%3D" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 00:19:24 +0000</pubDate>
-      <dc:creator>风吹稻子</dc:creator>
-    </item>
-    <item>
-      <title>Java 生成项目验收单 PDF：八条验收项、四段结论与双签名怎么排进一页</title>
-      <link>https://juejin.cn/post/7720539858326175754</link>
-      <description>jquick-pdf 项目验收单实战：深蓝网格与素线留白，两套版式怎么选 摘要（meta description） ：验收单要在一页里装下甲乙双方信息、八条验收项、四段结论和两个签名位。装得下靠网格，好看靠配色。深蓝表头加灰蓝标签格是一套，抽掉底色只留横线是另一套，差别不止观感，还牵动页数与复印效果。这篇按 jquick-pdf 验收单 Demo 的模板对比两套再选边（jquick-pdfx 4.7.0+，Apache-2.0）。 标签 ： jquick-pdf 、 Java PDF 、 报表开发 、 项目验收单 官网示例： FORMULAS 示例页： www.jquick.org/jquick-pdf/… github 地址： github.com/paohaijiao/… FORMULAS 示例页： www.jquick.org/jquick-pdf/… github 地址： github.com/paohaijiao/… 以下为上述代码 + 模板真实运行生成的 PDF 首屏预览（由 jquick-pdf 渲染输出，非示意图）： 以下为上述代码 + 模板真实运行生成的 PDF 首屏预览（由 jquick-pdf 渲染输出，非示意图）： 两种气质，先定调再动笔 验收单是有仪式感的单据。它不像对账单那样每月来一次，一个项目只签一次，签完就进档案，可能要陪这个项目走完整个质保期。所以它的版式不能只求"信息装得下"，还得让人觉得"这事儿被认真对待了"。 素材是 JQuickBiz73Acceptance ，输出 D:/test/pdf/73_acceptance.pdf ，模板 report/biz/73_acceptance.txt ，签名图在 D:/test/image/73_sign_a.png 与 73_sign_b.png 。项目是"××市智慧交通数据中台建设项目"，合同编号 HT-2026-0219，验收期四天，八条验收项全部合格。 模板现在走的是深蓝网格那一套。我在动手前试过另一套——抽掉所有底色，只留线和留白。两套都跑通了，最后留了前者。下面把两套摊开，说清楚差在哪。 （效果预览图 alt：jquick-pdf 生成的项目验收单 PDF，居中十九磅标题配英文副标题，深蓝表头的甲乙双方三列表，验收项五列表头深蓝白字、结果列绿色加粗，验收结论浅蓝底左肩线盒子内四段首行缩进正文，底部两张描边卡片各含一张手写体签名图） 风格 A：深蓝表头、灰蓝标签、1px 网格 这套的骨架是三种色阶：深蓝 #1F4E79 做表头，灰蓝 #E8EDF2 做标签格，浅灰蓝 #C3CDD8 做网格线。三级递进，从重到轻，读的人自然按"表头→标签→数据"的顺序扫。 标题 19pt、字距 5pt，深蓝，"项 目 验 收 单"五个字中间加了空格，字距再撑一层，整行宽度接近版心的三分之二。下面一行 9pt 的英文副标题 PROJECT ACCEPTANCE CERTIFICATE ，灰色，起分隔作用。 小节标题用另一种手法：11pt 深蓝加粗，左边压一条 borderLeft:3px solid #1F4E79 的竖线， paddingLeft:6px 。三个小节——一、验收项清单；二、验收结论；三、双方确认——靠这条竖线形成节奏，翻页时一眼能找到段落起点。 验收项表是主角。五列，宽度 36、110、185、70、94，加起来 495。这个数字不是随手给的：A4 宽 595，页边距左右各 50，版心正好 495。五列瓜分完版心，一格不剩，表格右边缘跟正文右边缘严格对齐。这种"列宽合计等于版心"的做法，比给最后一列留 auto 稳，缩放或换字体都不会走形。 结果列全部是"合格"，用 #1B5E20 深绿加粗居中。八行全是绿的，看着像一排通过标记；万一有一条不合格，改成红色也只是换一个 style，结构不动。 风格 B：抽掉底色，只留线和留白 另一套的写法是把三层色阶砍到一层。 表头不再填深蓝，改成白底、 #1A2733 加粗字，下面压一条 2px 深蓝下边框；标签格不再填灰蓝，只保留加粗、右对齐；网格线从 1px #C3CDD8 降到 0.5pt 的浅灰，而且只留横线，竖线全部去掉——表格变成"行分隔"而不是"格子"。 这套排出来很干净。字与字之间全是白的，视线不被色块打断，读起来像一份打印在好纸上的报告。签名区的两张描边卡片在这种版式里反而更突出，因为周围没有别的边框跟它抢。 代价是体积。同一份内容，A 排一页，B 排到一页半。原因很直白：去掉底色之后，行与行之间只能靠留白区隔，行高从 5px padding 涨到 8px 上下，八条验收项多出二十多像素；四段结论本来挤在一个浅底盒子里，B 里只能拆成四个独立段落，段间距又把高度撑开。 验收单跨页是个麻烦事。签字卡落在第二页，甲方翻页签字的动作就断了；更糟的是签字页可能只有签字卡，前面一页全是字，看着像漏印。 八个维度摆开看 表格里最容易被忽略的是"黑白复印"那一行。验收单签完要归档，不少单位归档时印黑白。深蓝表头印成黑白是一块均匀的深灰，跟白字形成强对比，层次保住了；素线留白的表头印成黑白之后，2px 下框是浅灰，整张纸的灰度差被压平，远看一片模糊。 这份为什么落在 A 三个数字决定了选择。 八条验收项：功能完整性、性能指标、数据准确性、中文渲染、图表渲染、长表格分页、安全合规、文档交付。八行，每行的验收标准都是二十字以上的长句（性能那条写"单节点并发 200 时，报表生成平均响应 ≤ 1.5s，P99 ≤ 3s"），塞进 185px 的列宽要折两到三行。 四段结论：第一段交代验收时间、依据和四种方式；第二段列核验结果；第三段讲三项问题的整改情况；第四段给结论和质保期。四段加起来近五百字，全部 9.5pt、首行缩进 19pt。 两个签名位：甲乙双方各一张 230px 的卡片，里面装单位名、110×54 的签名图、"授权代表（签字）"和空白日期行。 这三块内容加起来，A...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720539858326175754</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>后端</category>
-      <category>juejin</category>
-      <pubDate>Sat, 19 Dec 2026 00:07:07 +0000</pubDate>
-      <dc:creator>泡海椒</dc:creator>
-    </item>
-    <item>
-      <title>你的智能体真的需要强化学习吗？</title>
-      <link>https://juejin.cn/post/7720517035234951168</link>
-      <description>✨ 涂阿燃 · AI Agent 工程师（FDE）· 技术作者 · 社区 KOL · 社会观察，粉丝 5 万+，内容月曝光百万+ 📚 持续出版多部 技术作品 ，深度参与开源社区与智能体 工程实践 ，全面拥抱 AI 与去中心化。 🔗 更多请关注个人 网络日志 ；推广合作在 博主联盟 。 ✨ 涂阿燃 · AI Agent 工程师（FDE）· 技术作者 · 社区 KOL · 社会观察，粉丝 5 万+，内容月曝光百万+ 📚 持续出版多部 技术作品 ，深度参与开源社区与智能体 工程实践 ，全面拥抱 AI 与去中心化。 🔗 更多请关注个人 网络日志 ；推广合作在 博主联盟 。 一个 AppWorld 任务把两种改法对照在一起。任务是：“Delete my Road Trip playlist.” 指令写着：完成后调用 apis.supervisor.complete_task() ；如果不需要答案，就省略 answer 参数。基础模型删掉播放列表后仍提交了一个答案，任务因此失败。Beaker 改写了这条规则，让动作请求以不带答案的方式结束，这次运行通过。回到初始运行框架里，强化学习训练模型，模型也学会了同一条规则。两种办法修的是同一个失败，所以合在一起只比单独做强化学习高 3.3 个百分点。 改进智能体有两条路。一条是改运行框架去适配模型：重写提示、工具和代码，Beaker 做的就是这件事。另一条是改模型去适配运行框架：在你的任务上继续训练它的权重。强化学习（RL）是其中一种做法，Hugging Face 最近发布的 harness adapters 用的就是它。我们在 Qwen3.5-9B 和两个智能体基准 AutomationBench、AppWorld 上，分别以及一起试了运行框架优化和强化学习，想看哪一种值得花钱。 用 Beaker 优化运行框架，拿到了 GRPO 强化学习的大部分增益，成本最低可到后者的七分之一。 主要发现： 运行框架优化对比强化学习： 运行框架优化在 AutomationBench 上把通过率提高 7.1 个百分点，强化学习提高 8.0；在 AppWorld 上，按两个测试集平均，前者提高 30.7 个百分点，后者提高 36.5。AutomationBench 上每提高 1 个百分点，运行框架优化约 11 美元，强化学习约 63 美元；AppWorld 上分别约 1 美元和 3 美元。 在优化后的运行框架里做强化学习： 在那里用强化学习训练模型，比只用优化后的运行框架，每个测试集的通过率大约再高 7 个百分点。 两者能否叠加，取决于基准： AutomationBench 上，两种做法修的是不同的失败，合起来超过了单独做强化学习。AppWorld 上，运行框架的增益大多来自「任务只要求执行动作时不要提交答案」，强化学习也学会了这条规则，所以合起来和单独做强化学习差不多。 运行框架的增益可以带到别的模型，强化学习的增益不行： Beaker 为 Qwen 调好的运行框架，在 AutomationBench 上让 GPT-6 Luna 提高 8.0 个百分点，那里它改的是结构；在 AppWorld 上则没有提升，因为那里它主要修的一条规则，Luna 本来就遵守。强化学习适配器只能用在训练它的那个模型上。 图 1：留出测试任务上的通过率，每个任务尝试 4 次。左侧是基础模型，右侧是强化学习后的模型，分别放在两种运行框架里。两种办法在 AutomationBench 上可以叠加；在 AppWorld 上，单独强化学习已经赶上两者合用。 我们比较了什么 我们测试了两种提升 Qwen3.5-9B 表现的办法。Beaker 通过改指令、工具和代码，优化 Qwen 周围的运行框架。强化学习通过训练优化 Qwen 的权重。我们让基础模型分别跑在初始运行框架里（Baseline）和 Beaker 优化后的运行框架里（仅运行框架），再在这两种运行框架里各自训练并测试一个强化学习适配器（仅强化学习，以及运行框架 + 强化学习）。 初始运行框架是我们公开的 Beaker cookbook 里每个实验的起点：AutomationBench 用 AutomationBench-PI 的智能体循环和 API 工具，配一段很短的系统提示和占位的 skill 文件；AppWorld 用 OpenAI Agents SDK 搭的 ReAct 风格 Python 智能体。Beaker 优化后的运行框架，是一次 Beaker 运行里最好的候选（AutomationBench、AppWorld），智能体仍是基础模型。强化学习方面，我们用 GRPO（Group Relative Policy Optimization）训练 LoRA 适配器，和 Hugging Face 做 harness adapters 的方法相同。 1 模型对每个训练任务尝试 8 次，训练会提高高于组内平均分的尝试的概率，降低低于平均分的尝试的概率。训练好的适配器放在 Hugging Face 上，分别对应 AutomationBench 和 AppWorld。 两组实验都用关闭思考模式的 Qwen3.5-9B，采样设置相同， 2 测试任务既没有参与挑选运行框架，也没有参与训练模型。 AutomationBench 上，两种办法从不同的任务里学习：Beaker 用 140 个 train 划分任务挑选运行框架，强化学习在另外 388 个任务上训练。AppWorld 上两者用的是同样的 90 个：这就是 AppWorld 的全部 train 划分，dev 任务是我们的留出检查；若把 90 个任务分给两种办法，每边大约只剩 45 个。所以在 AutomationBench 上，运行框架用的任务大约只有强化学习的三分之一，不过我们没有测试任务更多或更少时两种办法各自的表现。 每种设置对每个测试任务尝试 4...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720517035234951168</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>强化学习</category>
-      <category>AIGC</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/20e429559c764e3f83027a2a34df3805~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=SFzlxbwuG5L4oxtxGggnx07kJ9A%3D" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 18 Dec 2026 22:39:36 +0000</pubDate>
-      <dc:creator>掘金安东尼</dc:creator>
-    </item>
-    <item>
       <title>当 Agent 学会自己搜索，RAG 和知识图谱还有多大价值？</title>
       <link>https://juejin.cn/post/7720539940791255078</link>
       <description>在过去的一段时间里，我为自己的软件开发项目构建了一套本地代码检索系统。 这套系统包含基于 BM25 的关键词检索、基于 Embedding 和 HNSW 的向量检索，以及用于查询代码调用关系、定义和依赖关系的 Code Graph，并通过 MCP 将这些能力提供给 Coding Agent。 然而，在实际开发过程中，我逐渐注意到一个现象。 即使提供了这些工具，Coding Agent 依然经常选择使用最基础的文本搜索工具 ripgrep（以下简称 rg），并且能够相当准确地完成许多复杂的代码调查任务。 这引出了一个问题。 当模型已经具备自主制定检索策略、理解检索结果，并根据反馈不断调整搜索方向的能力时，传统检索系统所提供的额外价值究竟还有多大？ 为了回答这个问题，我围绕不同规模的数据、不同的检索工具以及不同类型的信息关系，进行了一系列对照实验。 先说结论。 Agentic Search 能够在很大程度上弥补传统关键词检索在语义匹配方面的不足。 在小规模代码库中，单纯使用 rg 已经能够完成相当复杂的代码调查，向量检索和 Code Graph 提供的额外收益有限。 在大规模数据中，向量检索在单次查询上的召回优势依然明显，但在引入 Agentic Search 后，这种优势未必能够转化为最终任务准确率的提升。 对于可以从原始资料中逐步推导出来的关系，知识图谱的部分工作已经能够由模型自主完成。 检索系统的价值需要结合模型完成整个任务的准确率、时间、Token 消耗以及系统维护成本进行评估。 这些结论仅适用于本次实验所涉及的模型、数据和任务，但它们在一定程度上改变了我对检索系统设计的理解。 一、Agentic Search 改变了什么？ 传统 RAG 系统中，一种常见的检索流程是： 在这样的流程中，检索系统承担了相当重要的信息筛选工作。 如果真正需要的信息没有进入候选结果，模型往往就无法获得回答问题所需的依据。 因此，我们需要关注 Embedding 模型的语义理解能力、文档切分方式、召回率、排序质量，以及是否需要额外引入 Reranker。 而在 Agentic Search 的语境下，模型开始参与整个信息检索过程中的决策。 这种行为实际上非常接近人类使用搜索引擎调查一个陌生问题的方式。 当我们对某个领域缺乏了解时，往往无法在第一次搜索时就准确地输入专业术语。 我们会先使用自己能够想到的描述进行搜索，从搜索结果中了解相关概念、专业术语和可能的解决方向，再利用这些新获得的信息继续搜索。 当前的模型已经能够相当熟练地完成这一过程。 一个实际的代码检索案例 在一次实验中，我向 Agent 提出了这样一个问题。 系统是如何判断探测器与目标格子之间存在哪些障碍物的？ 系统是如何判断探测器与目标格子之间存在哪些障碍物的？ 对应的目标函数名称非常简单。 仅凭问题本身，很难直接推断出这个函数名称。 在没有向量检索的情况下，Agent 首先尝试使用与观察者、视线和遮挡相关的关键词进行搜索。 这些关键词并没有直接帮助它找到目标函数。 但在阅读返回的代码之后，Agent 逐渐了解了项目中空间关系的表达方式，以及相关模块使用的术语。 随后，它调整了搜索词。 最终，Agent 定位到了 _path 函数，并通过阅读源码确认，该函数会遍历探测器与目标之间的格子，收集沿途存在的探测屏障。 而在提供向量检索的情况下，Agent 使用自然语言描述进行搜索，目标函数直接排在了第一位。 两种检索方式最终都找到了正确答案，但到达答案的路径存在明显差异。 在这个过程中，Agent 自主完成了几项传统检索系统通常需要专门设计的工作。 Query Rewriting ，根据问题生成适合检索的查询表达。 Query Expansion ，从已有结果中提取新的关键词和相关概念。 Reranking ，根据语义理解筛选真正相关的候选结果。 Iterative Retrieval ，根据中间结果不断调整后续检索策略。 关键词检索本身依然缺乏语义理解能力，但使用它的模型具备了这种能力。 这使得传统关键词检索的部分局限，可以在多轮调查过程中得到弥补。 二、向量检索的语义优势还能保留多少？ 首先，我在自己的实际开发项目中准备了 15 道代码定位任务和 12 道复杂代码调查任务。 任务涉及自然语言描述、跨模块调查、寻找已有能力，以及判断某项功能是否存在。 一组 Agent 只能使用 rg 和文件读取工具，另一组额外提供基于 Voyage Code 4 和 Qdrant 的向量检索。 两组的最终准确率完全相同。 向量检索在部分任务中减少了工具调用轮次和上下文消耗，但没有表现出明确的端到端时间优势。 考虑到项目中存在大量详细的 Docstring，我还尝试移除了源码中的 Docstring，重新测试关键词检索的效果。 结果同样没有出现明显的准确率下降。模型能够继续利用函数签名、变量名称、调用关系和代码结构推进调查。 当检索范围扩大到十万个函数 为了进一步验证这一现象，我构建了一个包含十万个 Python 函数的实验语料库，并随机打乱文件编号，移除原有目录结构提供的语义线索。 在相同的数据上建立两套索引。 稀疏检索 ，SQLite FTS5 + BM25。 稠密向量检索 ，Voyage Code 4 + FAISS HNSW。 首先，针对 40 个目标函数，分别准备技术性描述和日常语言描述，共计 80 条查询。 直接使用原始问题执行一次检索，不允许模型改写查询或进行后续调查。 当用户使用的语言与代码实现中的词汇存在较大差异时，向量检索能够提供非常显著的语义匹配优势。 然后，引入 Agentic Search 接下来，两组 Agent 分别获得 BM25 和向量检索工具，同时允许使用 rg 和文件读取工具进行调查。 不规定搜索关键词、检索次数、候选数量以及调查步骤。 在包含 18 道题目的实验中，结果如下。 向量检索组在这次实验中消耗了更少的未缓存输入...</description>
@@ -1313,37 +1339,9 @@
       <category>Agent</category>
       <category>搜索引擎</category>
       <category>juejin</category>
-      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f8eeb4863ba644d2aa261250da4f7ea4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MDQ1NjMxODAwMzAy:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344067&amp;x-signature=YsMgTxpAZJub%2BuPtNajbtxhxxgI%3D" length="0" type="image/jpeg"/>
+      <enclosure url="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f8eeb4863ba644d2aa261250da4f7ea4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55So5oi3MDQ1NjMxODAwMzAy:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798363510&amp;x-signature=KsYwpa1m8rc1Rn1MrU7EhiyLe0g%3D" length="0" type="image/jpeg"/>
       <pubDate>Fri, 18 Dec 2026 17:10:22 +0000</pubDate>
       <dc:creator>用户045631800302</dc:creator>
-    </item>
-    <item>
-      <title>用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈</title>
-      <link>https://juejin.cn/post/7720476973432733736</link>
-      <description>如果从侧面看土星环，还能看见它吗？ 准备把太阳系导览分享给孩子们时，我已经录好了中英文两段开场视频。整理链接时想到这个问题，我又改了主意。视频停在哪一帧，大家就只能看那个角度。我想把镜头交给孩子们，让他们自己转一转。 你也可以试试。打开 土星 ，上下拖动，看能不能把那圈宽宽的光环转成一条细线。 这个项目最初是我在 Codex 里用 GPT 6.3 Astra 复刻 VOYD 的一次尝试。用 Vite 搭起网页，拿 Three.js 画天体和轨道，再加上中文，第一版就能搜到行星，飞到它跟前。 后来我给自己出了个更具体的题目。做一趟孩子们能跟着走完的 中文导览 ，全程 19 站，大约 6 分钟。 哪一站看得有意思，随时可以停下来，换个角度看。等看够了，还能从刚才那句话接着听。 为什么第一站和第七站都是地球？ 翻开导览的路线表，头九站里，地球出现了两次，太阳甚至连着写了两遍。 第一站先认一认我们从哪儿出发。飞过水星和金星，第七站又回到地球。这回，我想让大家看看，夜晚是怎么落到一座城市里的。 这里是地球。沿着那道弧线，白昼过渡到黑夜，城市的灯火渐渐浮现。 这里是地球。沿着那道弧线，白昼过渡到黑夜，城市的灯火渐渐浮现。 地球表面叠了两张贴图，一张画白天的海陆，一张画夜里的灯光。我在片元着色器里算出地表每一点朝向太阳的程度，也就是表面法线和光照方向的点积 d 。再用 smoothstep(-0.10, 0.19, d) 算出白昼的权重 day ，让灯光的亮度乘上 1 - day 。地球转过去，天色一点点暗下来，灯光也就一点点显出来。 连着两站看太阳，倒是暴露了一个程序里的问题。第三站讲太阳内部的核聚变，第四站要把镜头推近，去看太阳外面那圈光，讲日冕。如果只看天体名，程序一比较，两次都是 Sun ，就把这次运镜跳过去了。 现在，程序同时检查 站号和天体名 。哪怕还在太阳跟前，换了一站，镜头也会带着大家换个地方看。 光点转了一圈，声音怎么还在正中间？ 做这趟导览时，我花了不少时间跟 Codex 描述「哪里不像」。最初我说的是「动效、音效等细节的还原度差得太远了」。这句话说完，连我自己都不知道下一版该怎么验收。 后来我戴上耳机，把原站和自己的 中文首页 各打开了一遍。点「开始探索」，加载圆环上有个光点顺时针跑。原站的光点走到右边，风声也吹到了右耳。我这边光点跑了一整圈，声音还在正中间。 这次我知道该怎么说了。 进度到 25% 时，风声偏右。到 50% 时回到中间。到 75% 时，风声偏左。 戴上耳机听听这 5 秒。右边那一下很短，风声很快就移到左边，在那里停了好一会儿。 VOYD 加载音效实录，风声先偏右，再移到左边 左右两边停留的时间为什么不一样？圆环显示的是渲染器启动、贴图加载的进度。贴图从缓存里取出来，光点可能一下就跑过半圈。遇到网络慢，它又会在某个位置等一会儿。要是把风声提前录好，下次打开网页，声音和光点多半就走散了。 我让声音跟着光点的横坐标走。把圆心当原点、半径当作 1，光点从正上方顺时针出发，横坐标正好是转过角度的正弦值。 风声、低音和泛音各接一个 Web Audio 的 StereoPannerNode 。风声用上面算出的值，低音和泛音分别只跟着移动 33% 和 58%。耳朵能追着风声走，低沉的那一层还留在中间附近。 为了检查改动，我用 ChannelSplitterNode 把浏览器的混音拆成左右两路，每隔 40 毫秒取 4096 个采样点，算出均方根电平，同时记下屏幕上的进度。图里是同一次加载的两笔读数。上面的试听片段把两个声道一起提高了 6 dB，末尾做了淡出。 换了配音，第二句差了 0.89 秒 光点走到哪儿，声音就跟到哪儿。到了导览里，轮到字幕跟着声音走了。 最早的双语旁白是我用本地 Kokoro 模型生成的。后来先把中文换成小米 MiMo 的「茉莉」音色，接着用同一个模型 mimo-v2.5-tts 重录了英文的 19 站。 第一站开头，中文念「从这颗蓝色星球出发」，到第 2.90 秒接上「我们将越过月球」。英文念完「Start here, on the blue planet.」，到第 3.79 秒才接下一句。共用中文时间表，英文还没说完，字幕就提前 0.89 秒翻页了。 这几个数都从录音开头算。每站开场先留 1.24 秒给镜头，旁白才响。播放时，程序看音频时钟，算出这段录音已经播了多久。哪怕 MP3 没加载出来，也能拿本站经过的时间减去 1.24 秒，让字幕照常往下走。 中英文各有一张逐句时间表。中途切换语言时，我保留了站号和本站已经走过的时间。两种语言语速不同，切过去有时会落在另一句话的中间。 暂停在一个词上 句子能对上了，我又给 Codex 发了一张原站的截图。地球下方有两行英文，前半句已经亮了，后半句还是灰的。哪怕暂停了好一会儿，一眼也能找到刚刚听到的那个词。 我让 Codex 用本机的 Whisper 跑了一遍 38 段录音，把识别结果和解说稿对齐。屏幕上显示的还是原稿。我在 word-timing.js 里给每个词记了两个数。第一个是估算的起始时间，单位为毫秒。第二个是截取原文时的结束下标，连标点和空格也算进去。 录音播到第 1 秒，已经过了 851 毫秒，还没到 1752 毫秒，正好落在 here 上。前面的 Start 还亮着， here 最亮，从 on 往后暗一点。词的起点偶尔会估早或估晚，到了下一句就按逐句时间表重新对齐，误差不会一路累积下去。 第一次点暂停，按钮跑了 截图里播放键下面还有一行小字。我把它写成「已暂停。可以拖动查看四周，点击播放继续。」要是少了这句，谁会想到按了暂停还能转动土星环呢？ 为了让人停下来还能转动地球，我只停了导览计时、旁白和镜头的自动运动。Three.js 的渲染循环继续跑， OrbitControls 也继续响应拖动。 结果跑浏览器测试，第一次点暂停没停住，再点一次倒是好了。 从首页点进来，很容易漏掉这个问题。直接打开 导览链接...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720476973432733736</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>AI编程</category>
-      <category>AIGC</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e99bcb29a61b406286f07d8b5eec7a54~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg546L6Iul6aOO:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=pi4fNMfpk1ia7F4z0oERz4oz%2FIc%3D" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 18 Dec 2026 15:36:20 +0000</pubDate>
-      <dc:creator>王若风</dc:creator>
-    </item>
-    <item>
-      <title>Skydive：把智能体带入实时语音时代，背后的原理是什么？</title>
-      <link>https://juejin.cn/post/7720484966560579593</link>
-      <description>现在，能让 AI 操作电脑的智能体已经不止一个。 打开软件、点击按钮、填写表格，这些能力本身并不新鲜。真正值得关注的，是 OpenAI 新推出的 Skydive 把这件事又往前推了一步： 你不需要先想好完整的命令，再一步步告诉 AI。你只要自然地说话，它就能边听、边看、边操作，甚至你还没说完，它已经开始执行任务。 这标志着智能体正在从“等待指令的工具”，走向“能够实时协作的搭档”。 一、Skydive 最重要的变化，不是“会点鼠标”，而是“跟得上你的话” 过去我们使用电脑智能体，大多是这种流程： 打开软件 → 输入任务 → 点击执行 → 等待结果 → 再输入下一条指令。 它确实能操作电脑，但节奏是“回合制”的。你说完，它再做；它做完，你再说。 这种方式处理简单任务没问题，但遇到连续、复杂的工作就很别扭。因为人的想法不是一次成型的，我们经常边说边补充： “先把这组数据做成表格……对了，再帮我标出增长最快的部分……整理好之后发到我的邮箱。” 如果每一步都要重新下命令，人的思路就会不断被打断。 Skydive 想解决的正是这个问题。 它集成在 macOS 版 ChatGPT 桌面应用中，可以实时查看屏幕、听取语音，并直接执行点击、输入、滚动和切换应用等操作。你说话的时候，它已经在理解；你补充条件的时候，它可以继续调整；你还没描述完，它可能已经开始处理已经明确的第一步。 它的核心不是“替你点一下”，而是让操作速度跟上人的表达速度。 二、为什么“语音操作”听起来简单，做起来却很难？ 其实，让 AI 听懂一句话并不难，真正难的是后面三件事。 1. 它要看得懂屏幕 你说“把这个表格整理一下”，AI 必须知道： 当前打开的是哪个软件； 哪些区域是数据； 哪些按钮负责排序、格式和筛选； 操作之后界面发生了什么变化。 2. 它要跟得上连续变化 电脑画面不是静止的。网页会加载，窗口会弹出，视频会播放，软件会不断更新内容。 如果 AI 每次只能看一张截图，就很难处理连续变化。Skydive 的思路是持续观看屏幕，让“看”和“做”同时发生。 3. 它要快得足够自然 语音交互和文字交互有一个很大的区别： 文字可以等，语音不能。 如果你说一句话，AI 要沉默十几秒才有反应，你很快就会失去继续用语音交流的欲望。 所以，Skydive 的重点不只是让 AI“会操作”，还要让它的反应足够快，快到语音可以成为自然的控制方式。 三、它具体能帮我们做什么？ 虽然 Skydive 的亮点是语音实时操作，但最终仍然要落到实际任务上。 1. 一句话串起多个软件 比如你说： “帮我查一下这个主题的资料，整理成表格，再发到我的邮箱。” 它可以在浏览器里查找内容，提取重点，在表格软件里整理数据，最后准备邮件并提醒你确认。 你不需要自己完成搜索、复制、粘贴、排版和切换窗口。 2. 边看结果，边调整要求 做 PPT、修图或处理表格时，人往往需要看到效果后再决定下一步。 例如： “把这张图改成柱状图……图例放下面……对了，再突出增长最快的那一组。” Skydive 可以随着你的描述连续调整，而不是每改一步都重新下一次命令。 这让它更像一个坐在旁边、能够即时响应的助手。 3. 处理邮件和文件 它可以帮助你找出重要邮件、概括重点、起草回复、附加截图或文件，并在发送前停下来让你确认。 这类任务的价值不在于“省一次点击”，而在于减少在邮件、浏览器和文件之间反复切换的时间。 4. 降低专业软件的操作门槛 对于不熟悉的软件，你不需要先学会所有菜单，可以直接说出目标，让它尝试找到相应的功能。 当然，这并不意味着它不会犯错。复杂任务仍然需要你检查结果，但它至少提供了一种更自然的使用方式。 四、背后的技术原理：从“截图理解”到“实时音视频驱动” 简单来说，Skydive 持续接收软件页面的视频流，同时接收用户说话的声音，再根据这些信息决定下一步操作。 不过，“调度不同工具”并不是最准确的重点。更准确地说，Skydive 把“看、听、想、做”放进了一个连续循环里。 过去常见的电脑操作智能体流程：截图—理解—操作—再截图 这类智能体通常这样做： 截取屏幕 → 把图片交给模型 → 模型判断下一步 → 执行点击或输入 → 再截图确认结果。 它就像在翻照片：每次只能根据一张静态画面做决定，看完一张，再等下一张。 这种方式的缺点是明显的： 每一步都要等待截图、传输和推理； 不太好看不到连续动画和快速变化的界面； 多步任务会不断累积延迟； 用户补充新要求时，智能体很难自然地插入当前任务。 Skydive：视频流 + 音频流 + 连续动作 Skydive 的做法完全不同。 它把整个桌面的实时视频流持续送入模型，同时把用户的声音以音频流的形式送入模型。模型在执行任务的过程中，仍然可以观察屏幕变化、听取新的指令，并马上调整下一步动作。 可以把它简化成这样一个闭环： 桌面视频流 + 语音音频流 → 模型理解当前状态 → 输出操作指令 → 桌面控制软件执行点击、输入等动作 → 界面变化继续实时反馈给模型 如果说过去的智能体是“看照片”，那么 Skydive 就是“看直播”。 它不是简单地“听完再动手”，而是可以边听、边看、边做。你还没说完，它就能先处理已经明确的部分；你中途改口，它也能根据最新画面和声音调整动作。 这里还需要区分一个概念：工具调用和 Skydive 不是同一层面的东西。 MCP 等工具调用机制，解决的是“AI 如何连接外部能力”，比如查询数据库、调用接口或操作某个服务。Skydive 改变的则是“AI 如何感知电脑、如何接收指令，以及执行动作的节奏”。 它并不是“不用工具”，也不是简单地把工具换了一种调用方式。更准确地说，Skydive 建立了一个实时感知—决策—执行的桌面操作闭环：模型持续观察屏幕、听取声音，并输出操作指令，由桌面控制软件执行。底层是否使用了某些应用接口或内部工具，OpenAI 并没有完整公开。 所以，不能把两者的区别理解成“以前的智能体会调用工具，而 Skydive...</description>
-      <guid isPermaLink="true">https://juejin.cn/post/7720484966560579593</guid>
-      <category>chinese</category>
-      <category>tech</category>
-      <category>Agent</category>
-      <category>Python</category>
-      <category>juejin</category>
-      <enclosure url="https://p3-juejin-sign.byteimg.com/tos-cn-i-k3u1fbpfcp/4be360ad3801495aa71466e03c29cdd1~tplv-k3u1fbpfcp-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg57yW56iL5bmy6LSn6ZO6X-WWnOW6tw==:q75.awebp?rk3s=f64ab15b&amp;x-expires=1798344099&amp;x-signature=8VboK9bvkhHJp6AxywXZ7ubftTo%3D" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 18 Dec 2026 14:18:59 +0000</pubDate>
-      <dc:creator>编程干货铺_喜康</dc:creator>
     </item>
   </channel>
 </rss>

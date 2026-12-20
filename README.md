@@ -19,7 +19,7 @@ Subscribe to the master feed or a category. Tables below are rewritten on every 
 | [categories/happiness.xml][feed-cat-happiness] | 60 |
 | [categories/health.xml][feed-cat-health] | 380 |
 | [categories/lifestyle.xml][feed-cat-lifestyle] | 100 |
-| [categories/news.xml][feed-cat-news] | 200 |
+| [categories/news.xml][feed-cat-news] | 230 |
 | [categories/tech.xml][feed-cat-tech] | 300 |
 | [categories/telegram.xml][feed-cat-telegram] | 100 |
 | [categories/video.xml][feed-cat-video] | 30 |
