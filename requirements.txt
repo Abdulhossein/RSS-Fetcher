@@ -1,10 +1,12 @@
-feedgen
-requests
-beautifulsoup4
-lxml
-python-dateutil
-yt-dlp
-youtube-transcript-api
-curl_cffi
-cloudscraper
-playwright
+# Pinned 2026-12-20 to the then-current PyPI releases (Python 3.12).
+# Bump deliberately -- especially yt-dlp and playwright, which age fast.
+feedgen==1.0.0
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+python-dateutil==4.0.0
+yt-dlp==2026.12.12
+youtube-transcript-api==1.2.6
+curl_cffi==0.17.1
+cloudscraper==1.2.71
+playwright==1.66.1
