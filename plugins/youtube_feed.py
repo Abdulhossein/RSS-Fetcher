@@ -1062,6 +1062,9 @@ def _build_item(meta: Dict[str, Any], content: str, summary: str,
         "author": meta.get("uploader"),
         "guid": meta["url"],
         "categories": cats,
+        # Route into the youtube.txt block's category feed(s)
+        # (e.g. ai, war), not just tag the item with them.
+        "feed_categories": [c for c in cats if c != "youtube"],
         "image": meta.get("thumbnail"),
         "enclosures": (
             [{"url": meta["thumbnail"], "type": "image/jpeg",
@@ -1126,7 +1129,26 @@ class YouTubePlugin(BasePlugin):
     description = "YouTube videos turned into RSS, with AI-cleaned transcripts"
     language = "auto"
     categories = ["youtube", "video"]
-    max_items = 30
+    # Total cap across ALL sources in youtube.txt; each source is
+    # fetched up to PER_SOURCE_MAX_ITEMS. (Previously both were 30,
+    # so the first source filled the feed and later blocks such as
+    # "war" never appeared -- same bug as the Telegram plugin.)
+    max_items = 60
+    PER_SOURCE_MAX_ITEMS = 30
+
+    @property
+    def aggregate_categories(self) -> List[str]:
+        """Block names from youtube.txt (e.g. ["ai", "war"]), so
+        rss_fetcher lists those category feeds in the README and
+        routes items into them via "feed_categories"."""
+        if self.source_categories:
+            return list(self.source_categories)
+        cats: List[str] = []
+        for _src, block_cats in _parse_youtube_txt():
+            for cat in block_cats:
+                if cat not in cats:
+                    cats.append(cat)
+        return cats
 
     # Transcript language preference, in order. Persian first since this
     # plugin was built for a Persian-language channel; add/reorder as needed.
@@ -1174,10 +1196,12 @@ class YouTubePlugin(BasePlugin):
             for src, cats in sources:
                 print(f"[youtube_feed] -> {src}  "
                       f"[category: {', '.join(cats)}]")
-                sub = self.__class__(src,
-                                     max_items=self.max_items,
-                                     use_ai=self.use_ai,
-                                     categories=cats)
+                sub = self.__class__(
+                    src,
+                    max_items=min(self.PER_SOURCE_MAX_ITEMS,
+                                  self.max_items),
+                    use_ai=self.use_ai,
+                    categories=cats)
                 try:
                     all_items.extend(sub.get_items() or [])
                 except Exception as e:
@@ -1185,7 +1209,14 @@ class YouTubePlugin(BasePlugin):
                     continue
             if not all_items:
                 print("[youtube_feed] batch mode produced no items")
-            return all_items
+            # Newest first across sources, then the total cap, so no
+            # single source can crowd the others out of the feed.
+            all_items.sort(
+                key=lambda it: it.get("pubDate")
+                or datetime.min.replace(tzinfo=timezone.utc),
+                reverse=True,
+            )
+            return all_items[: self.max_items]
 
         # Fast path: the channel RSS feed returns the latest ~15 videos
         # with title/date/author/description in ONE request, so the
