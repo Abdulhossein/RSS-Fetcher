@@ -68,15 +68,13 @@ except ImportError:
 
 
 # ---------------------------------------------------------------------------
-# HTTP backend selection: curl_cffi > antibot_bypass > requests
+# HTTP backend: shared antibot_bypass layer (per-host sessions/cookies,
+# winning-method memory, circuit breaker, 429 backoff). Plain requests
+# only if antibot_bypass.py is missing.
 # ---------------------------------------------------------------------------
 import requests as _requests
 
-try:
-    from curl_cffi import requests as _curl_requests
-    _HAS_CURL_CFFI = True
-except ImportError:
-    _HAS_CURL_CFFI = False
+_HAS_CURL_CFFI = False  # kept for the standalone banner below
 
 try:
     import antibot_bypass as _antibot
@@ -84,64 +82,23 @@ try:
 except ImportError:
     _HAS_ANTIBOT = False
 
-_IMPERSONATE = "chrome124"
 
-
-def _http_get(url: str, headers: Dict[str, str], timeout: int = 25) -> str:
-    """Fetch HTML using the best available anti-bot backend.
-
-    Retries with exponential backoff on HTTP 429 (rate limited) so a
-    burst of concurrent article fetches doesn't trip the site's limiter
-    and leave articles without a body.
-    """
-    last_status: Optional[int] = None
-    for attempt in range(4):
-        # 1. curl_cffi — real Chrome TLS fingerprint (fast, usually enough for Shopify)
-        if _HAS_CURL_CFFI:
-            try:
-                resp = _curl_requests.get(
-                    url,
-                    headers=headers,
-                    timeout=timeout,
-                    impersonate=_IMPERSONATE,
-                )
-                if resp.status_code == 200 and len(resp.text) > 500:
-                    return resp.text
-                last_status = resp.status_code
-                print(f"[drhyman_content] curl_cffi status={resp.status_code}")
-            except Exception as e:
-                print(f"[drhyman_content] curl_cffi failed: {e}")
-
-        # 2. antibot_bypass — multi-method fallback (Playwright/Selenium/etc.)
-        if _HAS_ANTIBOT:
-            try:
-                html = _antibot.get_html(url)
-                if html and len(html) > 500:
-                    return html
-            except Exception as e:
-                print(f"[drhyman_content] antibot_bypass failed: {e}")
-
-        # 3. Plain requests
-        try:
-            resp = _requests.get(url, headers=headers, timeout=timeout)
-            if resp.status_code == 200 and len(resp.text) > 500:
-                return resp.text
-            last_status = resp.status_code
-            print(f"[drhyman_content] requests status={resp.status_code}")
-        except Exception as e:
-            print(f"[drhyman_content] requests failed: {e}")
-
-        # Rate limited — back off and retry the whole chain.
-        if last_status == 429 and attempt < 3:
-            delay = 2.0 * (2 ** attempt)
-            print(f"[drhyman_content] rate limited (429), retrying "
-                  f"{attempt + 1}/3 in {delay:.0f}s")
-            time.sleep(delay)
-            continue
-        break
-
-    raise RuntimeError(f"all fetch methods failed for {url} (last status {last_status})")
-
+def _http_get(url: str, headers: Dict[str, str], timeout: int = 25,
+              referer: Optional[str] = None) -> str:
+    if _HAS_ANTIBOT:
+        html = _antibot.get_html(
+            url,
+            referer=referer or headers.get("Referer"),
+            headers=headers,
+        )
+        if html and len(html) > 500:
+            return html
+        status = _antibot.last_status(url)
+        raise RuntimeError(
+            f"all fetch methods failed for {url} (last status {status})")
+    resp = _requests.get(url, headers=headers, timeout=timeout)
+    resp.raise_for_status()
+    return resp.text
 
 # ===========================================================================
 # Plugin

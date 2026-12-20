@@ -81,15 +81,13 @@ except ImportError:
 
 
 # ---------------------------------------------------------------------------
-# HTTP backend: curl_cffi > antibot_bypass > requests (same as aibase_news)
+# HTTP backend: shared antibot_bypass layer (per-host sessions/cookies,
+# winning-method memory, circuit breaker, 429 backoff). Plain requests
+# only if antibot_bypass.py is missing.
 # ---------------------------------------------------------------------------
 import requests as _requests
 
-try:
-    from curl_cffi import requests as _curl_requests
-    _HAS_CURL_CFFI = True
-except ImportError:
-    _HAS_CURL_CFFI = False
+_HAS_CURL_CFFI = False  # kept for the standalone banner below
 
 try:
     import antibot_bypass as _antibot
@@ -97,7 +95,26 @@ try:
 except ImportError:
     _HAS_ANTIBOT = False
 
-_IMPERSONATE = "chrome124"
+
+def _http_get(url: str, headers: Dict[str, str], timeout: int = 25,
+              referer: Optional[str] = None) -> str:
+    if _HAS_ANTIBOT:
+        html = _antibot.get_html(
+            url,
+            referer=referer or headers.get("Referer"),
+            headers=headers,
+        )
+        if html and _looks_like_challenge(html):
+            raise RuntimeError(f"Cloudflare challenge page for {url}")
+        if html and len(html) > 500:
+            return html
+        status = _antibot.last_status(url)
+        raise RuntimeError(
+            f"all fetch methods failed for {url} (last status {status})")
+    resp = _requests.get(url, headers=headers, timeout=timeout)
+    resp.raise_for_status()
+    return resp.text
+
 
 _CHALLENGE_MARKERS = (
     "challenges.cloudflare.com",
@@ -117,39 +134,6 @@ def _looks_like_challenge(html: str) -> bool:
         arabic = sum(1 for ch in html if "\u0600" <= ch <= "\u06ff")
         return arabic < 500
     return False
-
-
-def _http_get(url: str, headers: Dict[str, str], timeout: int = 25) -> str:
-    if _HAS_CURL_CFFI:
-        try:
-            resp = _curl_requests.get(
-                url, headers=headers, timeout=timeout,
-                impersonate=_IMPERSONATE,
-            )
-            if (resp.status_code == 200 and len(resp.text) > 500
-                    and not _looks_like_challenge(resp.text)):
-                return resp.text
-            print(f"[alhadath] curl_cffi status={resp.status_code} "
-                  f"challenge={_looks_like_challenge(resp.text)}")
-        except Exception as e:
-            print(f"[alhadath] curl_cffi failed: {e}")
-
-    if _HAS_ANTIBOT:
-        try:
-            html = _antibot.get_html(url)
-            if html and len(html) > 500 and not _looks_like_challenge(html):
-                return html
-            if html:
-                print("[alhadath] antibot_bypass returned a challenge page")
-        except Exception as e:
-            print(f"[alhadath] antibot_bypass failed: {e}")
-
-    resp = _requests.get(url, headers=headers, timeout=timeout)
-    resp.raise_for_status()
-    if _looks_like_challenge(resp.text):
-        raise RuntimeError(f"Cloudflare challenge page for {url}")
-    return resp.text
-
 
 # ---------------------------------------------------------------------------
 # Arabic date parsing: نشر في: 20 ديسمبر ,2026: 11:02 ص GST  (GST = UTC+4)
@@ -524,7 +508,9 @@ class AlHadathPlugin(BasePlugin):
         if time.monotonic() - started < self._time_budget:
             try:
                 time.sleep(self._delay)
-                html = _http_get(link, self.headers)
+                # Referer = archive listing; the shared fetch layer
+                # reuses the session/cookies earned fetching it.
+                html = _http_get(link, self.headers, referer=ARCHIVE_URL)
                 art = parse_article(html, link)
                 title = art["title"] or title
                 lead = art["lead"] or lead
