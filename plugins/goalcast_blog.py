@@ -89,15 +89,13 @@ except ImportError:
 
 
 # ---------------------------------------------------------------------------
-# HTTP backend: curl_cffi > antibot_bypass > requests
+# HTTP backend: shared antibot_bypass layer (per-host sessions/cookies,
+# winning-method memory, circuit breaker, 429 backoff). Plain requests
+# only if antibot_bypass.py is missing.
 # ---------------------------------------------------------------------------
 import requests as _requests
 
-try:
-    from curl_cffi import requests as _curl_requests
-    _HAS_CURL_CFFI = True
-except ImportError:
-    _HAS_CURL_CFFI = False
+_HAS_CURL_CFFI = False  # kept for the standalone banner below
 
 try:
     import antibot_bypass as _antibot
@@ -105,36 +103,23 @@ try:
 except ImportError:
     _HAS_ANTIBOT = False
 
-_IMPERSONATE = "chrome124"
 
-
-def _http_get(url: str, headers: Dict[str, str], timeout: int = 25) -> str:
-    if _HAS_CURL_CFFI:
-        try:
-            resp = _curl_requests.get(
-                url,
-                headers=headers,
-                timeout=timeout,
-                impersonate=_IMPERSONATE,
-            )
-            if resp.status_code == 200 and len(resp.text) > 500:
-                return resp.text
-            print(f"[goalcast_blog] curl_cffi status={resp.status_code}")
-        except Exception as e:
-            print(f"[goalcast_blog] curl_cffi failed: {e}")
-
+def _http_get(url: str, headers: Dict[str, str], timeout: int = 25,
+              referer: Optional[str] = None) -> str:
     if _HAS_ANTIBOT:
-        try:
-            html = _antibot.get_html(url)
-            if html and len(html) > 500:
-                return html
-        except Exception as e:
-            print(f"[goalcast_blog] antibot_bypass failed: {e}")
-
+        html = _antibot.get_html(
+            url,
+            referer=referer or headers.get("Referer"),
+            headers=headers,
+        )
+        if html and len(html) > 500:
+            return html
+        status = _antibot.last_status(url)
+        raise RuntimeError(
+            f"all fetch methods failed for {url} (last status {status})")
     resp = _requests.get(url, headers=headers, timeout=timeout)
     resp.raise_for_status()
     return resp.text
-
 
 def _http_get_with_retry(
     url: str,
@@ -155,6 +140,13 @@ def _http_get_with_retry(
         except _requests.exceptions.HTTPError as e:
             status = getattr(e.response, "status_code", None)
             if status in (404, 410):
+                return None
+            last_exc = e
+        except RuntimeError as e:
+            # Shared fetch layer exhausted its methods; don't retry a
+            # definitively-missing page or a circuit-broken host.
+            if _HAS_ANTIBOT and _antibot.last_status(url) in (403, 404, 410, 429):
+                print(f"[goalcast_blog] giving up on {url}: {e}")
                 return None
             last_exc = e
         except Exception as e:

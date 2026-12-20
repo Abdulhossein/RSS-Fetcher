@@ -78,7 +78,9 @@ except ImportError:
 
 
 # ---------------------------------------------------------------------------
-# HTTP backend: curl_cffi > antibot_bypass > requests
+# HTTP backend: shared antibot_bypass layer (per-host sessions/cookies,
+# winning-method memory, circuit breaker, 429 backoff). Plain requests
+# only if antibot_bypass.py is missing.
 # ---------------------------------------------------------------------------
 import requests as _requests
 
@@ -88,42 +90,31 @@ try:
 except ImportError:
     _HAS_CURL_CFFI = False
 
+_IMPERSONATE = "chrome124"
+
 try:
     import antibot_bypass as _antibot
     _HAS_ANTIBOT = True
 except ImportError:
     _HAS_ANTIBOT = False
 
-_IMPERSONATE = "chrome124"
 
-
-def _http_get(url: str, headers: Dict[str, str], timeout: int = 25) -> str:
-    if _HAS_CURL_CFFI:
-        try:
-            resp = _curl_requests.get(
-                url,
-                headers=headers,
-                timeout=timeout,
-                impersonate=_IMPERSONATE,
-            )
-            if resp.status_code == 200 and len(resp.text) > 500:
-                return resp.text
-            print(f"[aibase_news] curl_cffi status={resp.status_code}")
-        except Exception as e:
-            print(f"[aibase_news] curl_cffi failed: {e}")
-
+def _http_get(url: str, headers: Dict[str, str], timeout: int = 25,
+              referer: Optional[str] = None) -> str:
     if _HAS_ANTIBOT:
-        try:
-            html = _antibot.get_html(url)
-            if html and len(html) > 500:
-                return html
-        except Exception as e:
-            print(f"[aibase_news] antibot_bypass failed: {e}")
-
+        html = _antibot.get_html(
+            url,
+            referer=referer or headers.get("Referer"),
+            headers=headers,
+        )
+        if html and len(html) > 500:
+            return html
+        status = _antibot.last_status(url)
+        raise RuntimeError(
+            f"all fetch methods failed for {url} (last status {status})")
     resp = _requests.get(url, headers=headers, timeout=timeout)
     resp.raise_for_status()
     return resp.text
-
 
 # ===========================================================================
 # Plugin
