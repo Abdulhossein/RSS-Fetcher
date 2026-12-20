@@ -130,6 +130,13 @@ class BasePlugin(ABC):
     description: str = ""
     language: str = "en"
     categories: List[str] = []
+    # Extra aggregate category feeds this plugin's items may be routed
+    # into per-item via the internal "feed_categories" item key (e.g.
+    # the block names in telegram.txt / youtube.txt). Declaring them
+    # here (or via a property) makes them appear in the README table
+    # even before the first item lands in them. Plain RSS category
+    # tags do NOT create aggregate feeds.
+    aggregate_categories: List[str] = []
     max_items: int = DEFAULT_MAX_ITEMS
     headers: Dict[str, str] = {
         "User-Agent": (
@@ -276,6 +283,40 @@ def _dedupe_by_link(items: Iterable[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return unique
 
 
+def _sort_newest_first(
+    items: Iterable[Dict[str, Any]],
+) -> List[Dict[str, Any]]:
+    """Newest pubDate first; undated items last; stable for equal dates."""
+    epoch = datetime.min.replace(tzinfo=timezone.utc)
+    return sorted(
+        items,
+        key=lambda it: _aware_datetime(it.get("pubDate")) or epoch,
+        reverse=True,
+    )
+
+
+def _aggregate_items(
+    items: Iterable[Dict[str, Any]], cap: int
+) -> List[Dict[str, Any]]:
+    """Sort newest-first BEFORE dedupe/cap so the cap keeps the newest
+    items instead of whichever plugin happened to run first."""
+    return _dedupe_by_link(_sort_newest_first(items))[:cap]
+
+
+def _item_feed_categories(item: Dict[str, Any]) -> List[str]:
+    """Safe aggregate-feed names from the internal "feed_categories" key.
+
+    This is routing metadata only: it is never written to the RSS
+    output as-is (the same names normally also appear in the item's
+    regular "categories" tags)."""
+    out: List[str] = []
+    for cat in _as_str_list(item.get("feed_categories")):
+        safe = safe_feed_name(cat)
+        if safe and safe not in out:
+            out.append(safe)
+    return out
+
+
 def _normalize_item(item: Any) -> Optional[Dict[str, Any]]:
     if not isinstance(item, dict):
         return None
@@ -288,6 +329,7 @@ def _normalize_item(item: Any) -> Optional[Dict[str, Any]]:
     normalized["link"] = link
     if normalized.get("guid"):
         normalized["guid"] = str(normalized["guid"]).strip()
+    normalized["feed_categories"] = _item_feed_categories(normalized)
     return normalized
 
 
@@ -405,7 +447,10 @@ def build_rss(
     except Exception:
         pass
 
-    for item in items:
+    # Newest first in the XML. _add_entry uses order="append" because
+    # feedgen prepends by default, which silently reversed every feed
+    # to oldest-first (verified live in categories/telegram.xml).
+    for item in _sort_newest_first(items):
         try:
             _add_entry(fg, item, dc_ok=dc_ok)
         except Exception as exc:
@@ -435,7 +480,7 @@ def _guess_mime(url: str) -> str:
 
 
 def _add_entry(fg: FeedGenerator, item: Dict[str, Any], dc_ok: bool) -> None:
-    fe = fg.add_entry()
+    fe = fg.add_entry(order="append")
     fe.title(item["title"])
     fe.link(href=item["link"])
 
@@ -655,10 +700,28 @@ def _xml_item_count(path: Path) -> int:
         return 0
 
 
+def _plugin_aggregate_categories(plugin: Any) -> List[str]:
+    """Safe names of the aggregate feeds a plugin may route items into
+    per-item (its declared `aggregate_categories`, which may be a
+    property reading a config file such as telegram.txt)."""
+    out: List[str] = []
+    try:
+        declared = getattr(plugin, "aggregate_categories", None)
+    except Exception:
+        declared = None
+    for cat in _as_str_list(declared):
+        safe = safe_feed_name(cat)
+        if safe and safe not in out:
+            out.append(safe)
+    return out
+
+
 def _category_sources(plugins: List[Any]) -> Dict[str, List[str]]:
     sources: Dict[str, List[str]] = defaultdict(list)
     for plugin in plugins:
-        for cat in _as_str_list(getattr(plugin, "categories", None)):
+        cats = _as_str_list(getattr(plugin, "categories", None))
+        cats.extend(_plugin_aggregate_categories(plugin))
+        for cat in cats:
             safe = safe_feed_name(cat)
             if safe and plugin.name not in sources[safe]:
                 sources[safe].append(plugin.name)
@@ -700,20 +763,11 @@ def run() -> None:
     skipped_plugins: List[str] = []
 
     for plugin in plugins:
-        elapsed = time.monotonic() - run_started
-        if elapsed > TIME_BUDGET_SECONDS:
-            print(f"→ Skipping: {plugin.name} "
-                  f"(time budget {TIME_BUDGET_SECONDS // 60}m exceeded after "
-                  f"{elapsed / 60:.1f}m)")
-            skipped_plugins.append(plugin.name)
-            continue
-
-        print(f"→ Processing: {plugin.name}")
-
         out_path = _safe_feed_path(SITES_DIR, plugin.name)
         plugin_cats = [
             c for c in (_as_str_list(plugin.categories)) if safe_feed_name(c)
         ]
+        plugin_agg_cats = _plugin_aggregate_categories(plugin)
 
         def _merge_into_aggregates(merged_items: List[Dict[str, Any]]) -> None:
             all_items.extend(merged_items)
@@ -721,6 +775,12 @@ def run() -> None:
                 safe = safe_feed_name(cat)
                 if safe:
                     category_map[safe].extend(merged_items)
+            # Per-item routing: an item's internal "feed_categories"
+            # additionally place it in those aggregate feeds. Regular
+            # RSS tags (usernames, topics, ...) never create feeds.
+            for item in merged_items:
+                for safe in _item_feed_categories(item):
+                    category_map[safe].append(item)
 
         def _fall_back_to_previous(reason: str) -> None:
             prev_items = _load_previous_items(out_path)
@@ -728,6 +788,15 @@ def run() -> None:
                 return
             for item in prev_items:
                 cats = _as_str_list(item.get("categories"))
+                # The internal feed_categories routing is not stored
+                # in the XML, but the same names were written as
+                # regular category tags, so recover the routing by
+                # intersecting the saved tags with the aggregate
+                # categories this plugin declares.
+                item["feed_categories"] = [
+                    c for c in plugin_agg_cats
+                    if c in {safe_feed_name(t) for t in cats}
+                ]
                 cats.extend(plugin_cats)
                 cats.append(plugin.name)
                 seen = set()
@@ -737,6 +806,20 @@ def run() -> None:
                   f"the previous sites/{plugin.name}.xml for category/master "
                   f"feeds (site feed itself left unchanged)")
             _merge_into_aggregates(prev_items)
+
+        elapsed = time.monotonic() - run_started
+        if elapsed > TIME_BUDGET_SECONDS:
+            print(f"→ Skipping: {plugin.name} "
+                  f"(time budget {TIME_BUDGET_SECONDS // 60}m exceeded after "
+                  f"{elapsed / 60:.1f}m)")
+            skipped_plugins.append(plugin.name)
+            # Same previous-items fallback as errored/timed-out
+            # plugins: being late in the queue must not wipe this
+            # plugin's items out of the category/master feeds.
+            _fall_back_to_previous("Skipped (time budget)")
+            continue
+
+        print(f"→ Processing: {plugin.name}")
 
         remaining_budget = TIME_BUDGET_SECONDS - \
             (time.monotonic() - run_started)
@@ -773,6 +856,10 @@ def run() -> None:
 
             for item in items:
                 cats = _as_str_list(item.get("categories"))
+                # Keep routing names as visible tags too, so the
+                # previous-items fallback can recover feed_categories
+                # from the saved site feed (see _fall_back_to_previous).
+                cats.extend(_item_feed_categories(item))
                 cats.extend(plugin_cats)
                 cats.append(plugin.name)
                 seen = set()
@@ -815,7 +902,7 @@ def run() -> None:
     print("\nBuilding category feeds...")
     category_counts: Dict[str, int] = {}
     for cat, items in category_map.items():
-        unique_items = _dedupe_by_link(items)[:CATEGORY_ITEM_CAP]
+        unique_items = _aggregate_items(items, CATEGORY_ITEM_CAP)
 
         rss_content = build_rss(
             title=f"Category: {cat}",
@@ -835,7 +922,7 @@ def run() -> None:
     # Master feed
     # ------------------------------------------------------------------
     print("\nBuilding master feed...")
-    unique_all = _dedupe_by_link(all_items)[:MASTER_ITEM_CAP]
+    unique_all = _aggregate_items(all_items, MASTER_ITEM_CAP)
 
     rss_all = build_rss(
         title="All Feeds",
@@ -845,6 +932,14 @@ def run() -> None:
     )
     _write_text(FEEDS_DIR / "all.xml", rss_all)
     print(f"  ✓ all.xml  ({len(unique_all)} items)")
+
+    # Declared categories that got no items this run (e.g. a new
+    # telegram.txt block) still get a README row; count whatever feed
+    # file already exists for them instead of reporting 0.
+    for cat in category_sources:
+        if cat not in category_counts:
+            category_counts[cat] = _xml_item_count(
+                CATEGORIES_DIR / f"{cat}.xml")
 
     print("\nUpdating README feed tables...")
     try:
