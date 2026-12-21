@@ -7,7 +7,86 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:36:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:43:32 +0000</lastBuildDate>
+    <item>
+      <title>با کلاد یک مجتمع ساختمانی طراحی کردم و رندر گرفتم</title>
+      <link>https://www.youtube.com/watch?v=Q_p1hzvkufM</link>
+      <description>🔥 Try Seedance 2.6 for free 👉 https://higgsfield.ai/ab/vgbjax
+
+این ساختمون وجود نداره! یه ایجنت هوش مصنوعی (Claude) کل این مجتمع مسکونی رو توی نرم‌افزار CAD طراحی کرد، دوربین رو از وسطش رد کرد و بعد با Seedance 2.6 اون مدل خاکستری ساده رو تبدیل کرد به یه فیلم تبلیغاتی که انگار با پهپاد گرفته شده. توی این ویدیو قدم به قدم نشون می‌دم چطور با Claude Code، نرم‌افزار رایگان SolidCraft و Higgsfield MCP این کار رو کردم، با همه‌ی پرامپت‌ها. ⏱️ فصل‌های ویدیو:
+00:00 ساختمونی که وجود نداره
+00:42 Seedance 2.6 چه فرقی کرده؟ 01:53 آفر ویژه‌ی لانچ
+02:28 ابزارها: Claude Code و SolidCraft
+03:10 CAD چیه و چرا لازمه؟ و نظر من
+15:17 جمع‌بندی و آفر
+
+🛠 دستورهای ترمینال:
+نصب Claude Code (مک و لینوکس):
+curl -fsSL https://claude.ai/install.sh | bash
+نصب Claude Code (ویندوز PowerShell):
+irm https://claude.ai/install.ps1 | iex
+وصل کردن SolidCraft به Claude Code:
+claude mcp add solidcraft -- solidcraft-cli mcp --allow-path ~/sea-towers
+
+📺 منابع و لینک‌ها:
+Seedance 2.6: https://higgsfield.ai/ab/vgbjax
+Higgsfield MCP: https://higgsfield.ai/mcp
+SolidCraft: https://solidcraft.io/download
+Claude Code: https://code.claude.com/docs/en/overview
+
+
+#Seedance #Seedance2_6 #HiggsfieldMCP #ClaudeCode #هوش_مصنوعی #معماری #املاک #ساخت_ویدیو_با_هوش_مصنوعی</description>
+      <content:encoded><![CDATA[🔥 Try Seedance 2.6 for free 👉 https://higgsfield.ai/ab/vgbjax
+
+این ساختمون وجود نداره! یه ایجنت هوش مصنوعی (Claude) کل این مجتمع مسکونی رو توی نرم‌افزار CAD طراحی کرد، دوربین رو از وسطش رد کرد و بعد با Seedance 2.6 اون مدل خاکستری ساده رو تبدیل کرد به یه فیلم تبلیغاتی که انگار با پهپاد گرفته شده.
+
+توی این ویدیو قدم به قدم نشون می‌دم چطور با Claude Code، نرم‌افزار رایگان SolidCraft و Higgsfield MCP این کار رو کردم، با همه‌ی پرامپت‌ها.
+
+این ویدیو با حمایت Higgsfield ساخته شده است.
+
+🎁 آفر لانچ: مشترک‌های جدید پلن Plus Annual و Ultra تا ۲۱ روز Seedance 2.6 و Seedance 2.6 Flash رو نامحدود دارن (ویدیو تا ۳۰ ثانیه). تا [تاریخ پایان آفر].
+
+⏱️ فصل‌های ویدیو:
+00:00 ساختمونی که وجود نداره
+00:42 Seedance 2.6 چه فرقی کرده؟
+01:53 آفر ویژه‌ی لانچ
+02:28 ابزارها: Claude Code و SolidCraft
+03:10 CAD چیه و چرا لازمه؟
+03:57 نصب Claude Code
+05:17 نصب SolidCraft و وصل کردنش به Claude
+06:04 Claude ساختمون رو طراحی می‌کنه
+07:40 فلای‌بای دوربین توی CAD
+09:20 تبدیل به فیلم واقعی با Seedance 2.6
+11:25 اضافه کردن صدای راوی
+12:23 نتیجه‌ی نهایی
+12:59 بونوس: آپارتمان قبل از ساخت
+14:19 کی چه کار کرد؟ و نظر من
+15:17 جمع‌بندی و آفر
+
+🛠 دستورهای ترمینال:
+نصب Claude Code (مک و لینوکس):
+curl -fsSL https://claude.ai/install.sh | bash
+نصب Claude Code (ویندوز PowerShell):
+irm https://claude.ai/install.ps1 | iex
+وصل کردن SolidCraft به Claude Code:
+claude mcp add solidcraft -- solidcraft-cli mcp --allow-path ~/sea-towers
+
+📺 منابع و لینک‌ها:
+Seedance 2.6: https://higgsfield.ai/ab/vgbjax
+Higgsfield MCP: https://higgsfield.ai/mcp
+SolidCraft: https://solidcraft.io/download
+Claude Code: https://code.claude.com/docs/en/overview
+
+
+#Seedance #Seedance2_6 #HiggsfieldMCP #ClaudeCode #هوش_مصنوعی #معماری #املاک #ساخت_ویدیو_با_هوش_مصنوعی]]></content:encoded>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Q_p1hzvkufM</guid>
+      <category>youtube</category>
+      <category>ai</category>
+      <category>video</category>
+      <enclosure url="https://i2.ytimg.com/vi/Q_p1hzvkufM/hqdefault.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Maryam Sadeghi</dc:creator>
+    </item>
     <item>
       <title>با اسکیل‌های کلاد یه ادیتور ویدیو ساختم</title>
       <link>https://www.youtube.com/watch?v=HvBVe88J34k</link>
@@ -1004,84 +1083,6 @@ https://higgsfield.ai/contests/community-contest
       <category>video</category>
       <enclosure url="https://i4.ytimg.com/vi/GBivaBBKHYs/hqdefault.jpg" length="0" type="image/jpeg"/>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Maryam Sadeghi</dc:creator>
-    </item>
-    <item>
-      <title>این ویدئو رو چطور ساختم Claude+MCP</title>
-      <link>https://www.youtube.com/watch?v=8UoASJ7V2xE</link>
-      <description>لینک: https://higgsfield.ai/s/higgsfield-mcp-general-yt-maryamsadeghi-ai-BVvLcM
-
-این ویدئو رو من نساختم! با Higgsfield MCP به Claude «دست» دادم و ازش خواستم کل همین ویدئو رو بسازه: اسکریپت فارسی، b-rollها با Seedance 2.0، تامبنیل با GPT Image 2، و حتی تحلیل hook با Virality Predictor. 🔌 اتصال در ۳۰ ثانیه:
-Claude → Settings → Connectors → + → Name: Higgsfield → URL: https://mcp.higgsfield.ai/mcp → Add
-
-همین connector توی Claude Code، OpenClaw، Hermes Agent، Manus و Cursor هم کار می‌کنه. ⏱ فصل‌ها:
-00:00 این ویدئو رو من نساختم! 00:21 Higgsfield MCP چیه؟ Claude مغز، Higgsfield دست‌ها
-01:03 آزمایش: کل ویدئو رو سپردم به Claude
-01:23 اتصال Higgsfield به Claude
-02:37 یک prompt برای کل ویدئو
-03:20 Claude با Higgsfield MCP دست به کار می‌شه
-04:16 b-rollها و تامبنیل
-04:54 اسکریپتی که Claude نوشت
-05:17 Virality Predictor روی ۱۵ ثانیهٔ اول
-06:00 امتیاز و پیشنهادهای Claude
-06:26 عنوان و توضیحات
-06:43 کار Claude در برابر کار من
-07:34 خودتون امتحان کنید
-
-==============================================
-لینک دریافت مشاوره با من
-https://maryam-sadeghi.com
-صفحه ی من در لینکداین
-https://www.linkedin.com/in/maryam-sadeghi88
-لینک کانال تلگرام:
-https://t.me/codingforai
-==============================================
-
-📢 این ویدئو با حمایت Higgsfield ساخته شده.</description>
-      <content:encoded><![CDATA[لینک: https://higgsfield.ai/s/higgsfield-mcp-general-yt-maryamsadeghi-ai-BVvLcM
-
-این ویدئو رو من نساختم! با Higgsfield MCP به Claude «دست» دادم و ازش خواستم کل همین ویدئو رو بسازه: اسکریپت فارسی، b-rollها با Seedance 2.0، تامبنیل با GPT Image 2، و حتی تحلیل hook با Virality Predictor. همه از یک prompt، مستقیم توی پوشهٔ کاری.
-
-🔌 اتصال در ۳۰ ثانیه:
-Claude → Settings → Connectors → + → Name: Higgsfield → URL: https://mcp.higgsfield.ai/mcp → Add
-
-همین connector توی Claude Code، OpenClaw، Hermes Agent، Manus و Cursor هم کار می‌کنه.
-
-⏱ فصل‌ها:
-00:00 این ویدئو رو من نساختم!
-00:21 Higgsfield MCP چیه؟ Claude مغز، Higgsfield دست‌ها
-01:03 آزمایش: کل ویدئو رو سپردم به Claude
-01:23 اتصال Higgsfield به Claude
-02:37 یک prompt برای کل ویدئو
-03:20 Claude با Higgsfield MCP دست به کار می‌شه
-04:16 b-rollها و تامبنیل
-04:54 اسکریپتی که Claude نوشت
-05:17 Virality Predictor روی ۱۵ ثانیهٔ اول
-06:00 امتیاز و پیشنهادهای Claude
-06:26 عنوان و توضیحات
-06:43 کار Claude در برابر کار من
-07:34 خودتون امتحان کنید
-
-==============================================
-لینک دریافت مشاوره با من
-https://maryam-sadeghi.com
-صفحه ی من در لینکداین
-https://www.linkedin.com/in/maryam-sadeghi88
-لینک کانال تلگرام:
-https://t.me/codingforai
-==============================================
-
-📢 این ویدئو با حمایت Higgsfield ساخته شده.
-
-#HiggsfieldMCP #ClaudeMCP #AgenticAI
-
-Higgsfield MCP, Claude MCP, OpenClaw, Hermes, AI video generator, agentic AI, AI content creation, AI marketing automation, vibe marketing, faceless channel]]></content:encoded>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=8UoASJ7V2xE</guid>
-      <category>youtube</category>
-      <category>ai</category>
-      <category>video</category>
-      <enclosure url="https://i1.ytimg.com/vi/8UoASJ7V2xE/hqdefault.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
       <dc:creator>Maryam Sadeghi</dc:creator>
     </item>
   </channel>
