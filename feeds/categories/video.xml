@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:43:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:30:43 +0000</lastBuildDate>
     <item>
       <title>با کلاد یک مجتمع ساختمانی طراحی کردم و رندر گرفتم</title>
       <link>https://www.youtube.com/watch?v=Q_p1hzvkufM</link>
@@ -88,9 +88,10 @@ Claude Code: https://code.claude.com/docs/en/overview
       <dc:creator>Maryam Sadeghi</dc:creator>
     </item>
     <item>
-      <title>یک سال دیگر ایرا.ن کجاست/مهم ترین پیش بینی های دکتر مطهرنیا</title>
+      <title>یک سال دیگر ایرا.ن کجاست؛ مهم ترین پیش بینی های دکتر مطهرنیا برای سال ۲۰۲۷</title>
       <link>https://www.youtube.com/watch?v=Pl3rLAEKpeE</link>
-      <description>(no transcript available)</description>
+      <description>#سیمرغ_طلایی #مهدی_مطهرنیا #دونالد_ترامپ</description>
+      <content:encoded><![CDATA[#سیمرغ_طلایی #مهدی_مطهرنیا #دونالد_ترامپ]]></content:encoded>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=Pl3rLAEKpeE</guid>
       <category>youtube</category>
       <category>war</category>
