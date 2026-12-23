@@ -13,14 +13,14 @@ Subscribe to the master feed or a category. Tables below are rewritten on every 
 |------|-------|
 | [all.xml][feed-all] | 800 |
 | [categories/ai.xml][feed-cat-ai] | 15 |
-| [categories/chinese.xml][feed-cat-chinese] | 300 |
+| [categories/chinese.xml][feed-cat-chinese] | 280 |
 | [categories/english.xml][feed-cat-english] | 400 |
 | [categories/fitness.xml][feed-cat-fitness] | 321 |
 | [categories/happiness.xml][feed-cat-happiness] | 60 |
 | [categories/health.xml][feed-cat-health] | 380 |
 | [categories/lifestyle.xml][feed-cat-lifestyle] | 100 |
 | [categories/news.xml][feed-cat-news] | 230 |
-| [categories/tech.xml][feed-cat-tech] | 300 |
+| [categories/tech.xml][feed-cat-tech] | 280 |
 | [categories/telegram.xml][feed-cat-telegram] | 100 |
 | [categories/video.xml][feed-cat-video] | 30 |
 | [categories/war.xml][feed-cat-war] | 15 |

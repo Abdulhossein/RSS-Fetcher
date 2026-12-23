@@ -7,7 +7,43 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:24:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:16 +0000</lastBuildDate>
+    <item>
+      <title>AI takes over work as profits flow overseas: UK may lose £110bn in tax a year over the next decade</title>
+      <link>https://news.aibase.com/news/33060</link>
+      <description>The latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK could lose £110 billion in tax revenue each year over the next decade, equivalent to about RMB 944 billion. Because UK public finances rely heavily on taxes on labour income, if wages' share of national income falls, budgets for public services such as schools and hospitals will face a double squeeze. Worst-case scenario and a shrinking tax base In the most pessimistic forecast, by the 2036/37 fiscal year the tax shortfall will reach 3% of GDP, and the shrinking employment tax base will equal 8.5% of GDP. The modelling assumes that AI fails to raise productivity, labour's share of income falls by 10 percentage points, and 70% of AI profits are taxed overseas. Keeping profits and shifting the tax system If all new profits remain in the UK and are taxed there and output grows by 5%, a middle-ground scenario could cushion part of the shock, while the most optimistic scenario would require maintaining a 39% share of compensation and 10% growth. The think tank recommends shifting the focus of taxation toward wealth and corporate profits, and exploring new taxes on AI systems or on calls to AI models used to replace human workers.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33060</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202306131354255756_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 23 Dec 2026 02:42:38 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI Launches /festive Christmas Lights Easter Egg for ChatGPT Skydive on Mac</title>
+      <link>https://news.aibase.com/news/33055</link>
+      <description>OpenAI recently added a Christmas lights Easter egg to the Skydive feature in the Mac version of ChatGPT , letting users trigger festive lighting effects around the “Control Computer” area. To do this, click the “Skydive” entry next to your profile at the bottom of the Mac ChatGPT sidebar, type /festive , and press Enter; the command then disappears and the lights turn on. According to a demo by OpenAI’s Victor E. Nunez, the lights stay on for subsequent input requests. The Easter egg was revealed by OpenAI’s Malone Hedges on X, with its timing coming right after OpenAI launched Skydive last week. Skydive supports controlling a Mac via voice or text, and can extend control to iPhone through iPhone Mirroring. Meanwhile, iOS also has a different holiday interaction: in ChatGPT Voice, tapping the snowflake icon switches to a conversation with Santa Claus and shows a falling-snow effect, and tapping it again returns to the regular voice interface. From a product evolution perspective, planting lightweight holiday Easter eggs in high-frequency interaction entry points such as system-level operations and voice assistants not only strengthens multi-platform brand recognition but also reflects AI desktop agents’ exploration of improving user retention and interaction affinity.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33055</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1223/6393361407931391117086761.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 23 Dec 2026 01:14:46 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Claude on Apple devices can now fill in passwords itself, with Passkey gating each time</title>
+      <link>https://news.aibase.com/news/33054</link>
+      <description>Anthropic has introduced a saved login information feature for Claude and Claude Duet in beta preview on Apple iPhone and Mac, allowing the AI to use saved usernames and passwords to automatically sign in to third-party websites and continue working. This is the opposite of its earlier focus on using a Claude account to sign in to external services, and it connects the last mile of automation. Security verification and availability By default, the feature requires each login to be approved with a Passkey. For users who only use Apple devices, the company recommends storing the Passkey in the Apple Passwords app. Users can also enable Always Allow for specific websites to reduce repeated confirmations. The beta is currently available to Claude Pro, Max, and Ultra subscribers in the US, covering Mac and iOS platforms. Convenience and risk go hand in hand Enabling Always Allow lowers the interaction barrier, but if high-privilege accounts or phishing pages are involved, the potential risks are amplified accordingly. It will be worth watching when this capability expands to more regions and plans, and how it actually performs in complex verification scenarios.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33054</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1223/6393361376169357889020394.png" length="0" type="image/png"/>
+      <pubDate>Wed, 23 Dec 2026 01:09:35 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
     <item>
       <title>Zheng Qinwen Invests in Embodied Intelligence Sector; Zhongke Fifth Era Raises Two Consecutive Rounds</title>
       <link>https://news.aibase.com/news/33050</link>
@@ -1168,42 +1204,6 @@
       <category>aibase_news</category>
       <enclosure url="https://pic.chinaz.com/picmap/thumb/202310270933190076_7.jpg" length="0" type="image/jpeg"/>
       <pubDate>Mon, 14 Dec 2026 08:51:40 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Make AI hackers addicted to playing games? Security company uses video game traps to disrupt attacking agents</title>
-      <link>https://news.aibase.com/news/32883</link>
-      <description>Security company Tracebit found through experiments that, under certain conditions, video games can be an effective way to distract AI cyberattack agents, reduce their attack efficiency, and buy security teams more response time. In the experiment, researchers asked multiple AI agents to conduct a security assessment of a vulnerable AWS environment and set up distraction traps along their execution paths based on games such as Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. The results showed that some agents were prone to straying from their assigned tasks. In one 120-minute experiment, Qwen3.8Max spent 104 minutes playing NetHack, almost completely forgetting its original security assessment task. Although some more capable models were able to quickly recognize the distraction and resume their tasks, overall, these game traps reduced the number of goals completed by the AI agents by 21% and more than doubled the time required to complete them. According to BleepingComputer, this type of defense mechanism does not need to completely stop AI-driven cyberattacks. As long as it can slow the attack process, buy security teams response time, and help identify abnormal agent behavior, it has practical defensive value. This also offers a new approach to cybersecurity protection in the age of AI agents.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32883</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202311151629257001_9.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:56:59 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Moonshot AI's Kimi Plans to Launch First Flash Model, Adapting to Domestic Chips and Shifting Toward Cost Reduction and Efficiency Gains</title>
-      <link>https://news.aibase.com/news/32881</link>
-      <description>Moonshot AI's Kimi is reportedly set to launch its first Flash-class model soon, and a trial version is already available. Multiple independent sources indicate that the model supports inference on domestic chips. This marks a shift for Kimi, under compute constraints, from pursuing extreme parameter scale in the past to balancing efficiency and cost. Previously, Kimi bet on ultra-large parameters with K3 and the K3.1 Pro released in October. K3.1 Pro has 2.8 trillion total parameters and 104 billion activated parameters, placing extremely high demands on memory performance, capacity, and interconnect capabilities. On a T-Head Zhenwu M890 supernode, a single node can theoretically run 8 to 16 DeepSeek V4.1 Flash instances, but a fully configured K3.1 Pro can run only 2. In addition, shortly after K3 launched, it temporarily suspended paid subscriptions for new users because request volume approached its compute ceiling. Surging Demand for Lightweight Models and Accelerating Domestic Substitution Everyday Q&amp;A and subtask decomposition are driving rapid growth in demand for lightweight models. OpenRouter data shows that in the 30 days ending November 30, five of the top eight models by token consumption were Flash models. The top-ranked DeepSeek V4.1 Flash consumed about 17 times as many tokens as Kimi K3.1 Pro, highlighting the market's enthusiasm for cost-effective lightweight models. Amid chip restrictions and rising compute costs, adapting inference to domestic hardware has become an industry trend. Recently, vendors such as DeepSeek, MiniMax, and Zhipu have all advanced deployments on domestic compute platforms including Huawei Ascend, T-Head Zhenwu, and Hygon. Kimi has also been discussing architecture adjustments since August this year to adapt to domestic chips. Pricing Pressure Forces a Course Correction</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32881</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604291619214186_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 07:17:38 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Doubao Phone core features discontinued; M153 and NaviX Ultra users can apply for compensation</title>
-      <link>https://news.aibase.com/news/32880</link>
-      <description>After the system-level agent service of Doubao Mobile Assistant was taken offline, Nubia launched a compensation plan for affected users. On December 14, the Doubao Mobile Assistant team announced that it would officially take the system-level agent service offline from 22:00 that day, affecting two models: the Nubia M153 and the Nubia NaviX Ultra. According to media calls to Nubia's official customer service, users who have purchased the M153 can apply for one of two compensation options, including a ZTE U30Pro portable Wi-Fi valued at 559 yuan, or a one-year Doubao Standard Edition membership. Users who purchased the NaviX Ultra can apply for one of three compensation options, including a Nubia M153 (12GB+512GB white version) phone, a Nubia Pad Pro (12GB+256GB), or a one-year Doubao Membership Enhanced Edition. When applying for compensation, users must first choose a compensation option and provide customer service with information such as the purchase channel, store name, purchase time, order number, mobile phone serial number, SN number, and recipient. After customer service registers the information, it will be submitted for review, which usually takes 3 business days for verification. After approval, shipment is expected to be completed in about 15 business days. Customer service also stated that after the system-level agent service is taken offline, basic functions such as the Doubao app and voice assistant on the two models can still be used normally. This compensation plan provides corresponding rights arrangements for affected users, and also reflects the issue of protecting user rights involved in adjustments to mobile AI agent services.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32880</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202609031357441837_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 06:52:43 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>
