@@ -7,7 +7,174 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:06:04 +0000</lastBuildDate>
+    <item>
+      <title>Jony Ive-Led AI Hardware Is Heading to Physical Stores! OpenAI Prepares Its Own Experience Space</title>
+      <link>https://news.aibase.com/news/33099</link>
+      <description>Job listings indicate that OpenAI plans to open self-operated experience spaces outside third-party channels to demonstrate and sell its first consumer hardware, expected to launch in 2027. The device is being led by former Apple design chief Jony Ive's team, and whether OpenAI can clearly tell the product story will directly affect market acceptance. Screenless Donut Speaker Arrives, Paving the Way Through Both Direct Sales and Third-Party Retail According to reports, the first product is positioned as a portable, screenless, donut-shaped smart speaker focused on interaction with ChatGPT and Dots agents. Visual merchandising and channel roles in San Francisco have clearly connected demonstrations, purchases, and after-sales support, but the exact format could be a full-size store, a mall kiosk, or a pop-up shop. Google, Meta, and Amazon have all validated the value of pop-up experiences, though Google's early attempt to showcase Google Glass on a barge was thwarted by regulators. OpenAI also emphasizes standardization and localization adaptation with global retail partners, aiming for steady expansion. Delays and Lawsuits Close In as the AI Hardware Arena Shifts This hardware was originally scheduled to debut in 2026 but has been delayed to 2027, coinciding with OpenAI's preparations for an IPO at a $1.25 trillion valuation, while an Apple trade secrets lawsuit triggered by former employees jumping ship is also stretching its attention. Meanwhile, Meta's Muse agent has surpassed 10 million users and launched $299 hardware, tightening the window for OpenAI to prove incremental growth.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33099</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1224/6393372942116303527177909.png" length="0" type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 09:17:14 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Figure launches real-world reinforcement learning facility The Loop: 400 Figure03 robots achieve 5-minute closed-loop iteration</title>
+      <link>https://news.aibase.com/news/33098</link>
+      <description>Figure has centrally deployed 400 Figure03 humanoid robots within the same building, carrying out fully autonomous operations around a unified dishwashing station. On a cycle of roughly 5 minutes, the system completes trial-and-error data upload, large-model fine-tuning, and over-the-air policy return. This real-world reinforcement learning facility is named The Loop. Founder and CEO Brett Adcock says the closed loop is intended to let robots accumulate experience through physical interaction. According to statistical estimates, distinguishing between 60% and 56% success rates requires about 2,400 attempts per group (with 200 robots in each group, about 12 attempts per robot). Helix2.5 previously achieved about a 56% success rate in 420 trials across 30 previously unseen homes. Figure has not yet gone public, nor has it disclosed the facility’s location, the Helix model version, reset and safety mechanisms, or the purpose of the back cables, and consumer sales still await safety and reliability validation. On the competitive front, Physical Intelligence (π0.6 and subsequent fine-tuning of dexterous skills), AGIBOT (reinforcement learning on a pilot production line), and Tesla (planning for 10,000 to 20,000 Optimus robots to enter Optimus Academy, with weekly production reportedly in the hundreds in August; Figure reached its 1,000th Figure03 in July and said in November that its campus had more than 1,000) are all betting on learning by doing. The core test for The Loop is whether policies validated at a unified workstation can transfer to differentiated homes and support commercial deployment.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33098</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202405161743148970_6.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 08:44:32 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Costs slashed by 98%! DeepSeek V4.1 Flash approaches frontier closed-source models</title>
+      <link>https://news.aibase.com/news/33096</link>
+      <description>Research released by Fireworks AI shows that open-source models are reshaping the cost structure of AI agents. In some complex tasks, DeepSeek V4.1 Flash 1214 now performs close to frontier closed-source models, with inference costs reduced by as much as 98%. Strong benchmark scores and cheaper vulnerability discovery In the software engineering benchmark DeepSWE, the model achieved an 80% completion rate, higher than GPT-6.3 Astra's 77.8%, at a cost of only about $0.16 per run—roughly 1/44 of the latter. In the cybersecurity benchmark PWNBench, it ranked third, identifying 42% of known vulnerabilities for an average of $5.28, and found 34 potential vulnerabilities during a code audit with a $1,000 budget. The new version can cut corners and get stuck; real-world deployment still depends on the environment The December version improved scores across the board compared with the October version and halved the unit cost. It is also better at calling tools in parallel to reduce the number of interaction rounds. However, in a banking test, it mistakenly called nonexistent tools 284 times, and in spreadsheet tasks it got stuck due to excessive verification. Enterprises still need to test it within their own frameworks and tune it through post-training.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33096</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202502051542244255_2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 08:05:19 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Shanghai Launches OPC Special Support Policy, Each Company to Receive Up to RMB 5,000 in Token Subsidy per Month</title>
+      <link>https://news.aibase.com/news/33095</link>
+      <description>On December 23, the General Office of the Shanghai Municipal People's Government issued the Implementation Opinions on Building an AI-Driven Innovation and Entrepreneurship Ecosystem. The Shanghai Municipal Commission of Economy and Informatization simultaneously launched the supporting policy "Shanghai Ten Measures," proposing to cultivate AI-driven startup micro-enterprises (OPCs) and distribute special "token subsidies" through OPC communities. Each enterprise can receive up to RMB 5,000 per month, with cumulative subsidies of up to RMB 50,000. In addition to token subsidies, Shanghai will also increase support for OPC communities, granting up to RMB 5 million in annual rewards to communities with outstanding cultivation results. In terms of business registration, the policy supports OPCs in registering via workstation-based registration and compresses the time required to complete company setup procedures to one day. Shanghai authorities stated that OPCs can rely on large models and tool orchestration to complete product R&amp;D, marketing operations, and other business processes with a smaller team. At the same time, Shanghai plans to integrate mainstream large models, policy services, and compliance guidance to provide a unified service portal for OPCs across the city, lowering the barriers for entrepreneurs to use AI technology and conduct business activities. This policy combines token cost subsidies, startup space support, and public service platform construction, reflecting that local AI industry support priorities are further extending from technology R&amp;D and enterprise attraction to nurturing AI-native entrepreneurial ecosystems.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33095</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202308171550202499_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 07:11:45 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Write Code to Build a 3D World! OpenAI Uses GPT-Ada to Create Animations That Can Be Disassembled and Modified</title>
+      <link>https://news.aibase.com/news/33094</link>
+      <description>OpenAI has published an article titled “Animating worlds,” showing how artists use the Voyager program and GPT-Ada to create fully editable animation. The model generates code from natural language to call professional 3D tools, producing scene structures with physics simulations, so changing one detail doesn’t require redoing the whole segment. Physics simulation is seriously hardcore: from 9-million-cell ocean currents to dew drops detaching Compared with end-to-end video generation, which only produces pixel imagery, GPT-Ada directly outputs code and parameters, making it easy for creators to step in and fine-tune at any time. The demos cover a red scarf fluttering and catching on a goat’s horn, using 9 million mesh cells to simulate ocean currents beneath ice, and calculating at 0.14-millimeter precision the gravity and surface tension as a dew drop detaches from a leaf. For a scene of falling clouds on Jupiter, it calculated more than 12 million ray paths to depict lightning and simulated a windsurfing board breaking loose and tumbling. The team also reused the same 3D cinematic world in a playable game, expanding the possibilities for asset reuse. Layer-by-layer edits and sound effects: small teams can push their experimental boundaries further In the dinosaur-perspective demo, creators can keep calling up sunset, heavy rain, dust storms, or snow based on the design draft, and can even turn the stripes blue or transform it into a mechanical dinosaur. Sound effects can likewise be aligned with the visuals and physical processes, and the official website also offers an interactive timeline to audition spring, brake, and bubble sounds individually.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33094</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <pubDate>Thu, 24 Dec 2026 06:46:28 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Claude Code launches cross-project messaging, Beta now available to Pro/Max/Ultra</title>
+      <link>https://news.aibase.com/news/33093</link>
+      <description>The official developer account for Anthropic's AI coding tool Claude Code announced that Projects now supports cross-project messaging, allowing Claude instances in different projects to exchange information directly and reducing the cost of manual copying and relaying. According to a changelog released by Anthropic on December 22, the feature is currently in beta, covers Claude and Claude Code, and is available to Pro, Max, and Ultra subscribers. Under the existing architecture, each project has its own separate context, and retrieving materials across projects often requires manual switching and reworking. The new capability supports querying information, communicating decisions, asking questions, and handing off work. Users only need to specify the receiving project and the content to trigger it. For example, in the official demo, the "Website Launch" project can directly verify the January issue release date (Friday, January 8) with the "E-Newsletter" project and send back the result. The permission mechanism requires authorization on first communication, with options for "Allow once," "Always allow," and turning it off at any time. This upgrade builds on the cross-session messaging capability introduced by Claude Code in August this year, extending the collaboration boundary from a single session to a long-term, multi-project system. Boris Cherny, the creator of Claude Code, revealed on X on December 24 that 95% of his work is already completed in Projects, with Claude orchestrating multiple sub-agents to execute tasks and requesting human intervention when necessary. The rollout of cross-project communication marks that AI workflows are evolving from localized assistance toward multi-task autonomy, and engineering practices around context isolation and permission boundaries will still require ongoing validation.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33093</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202607311440204282_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 06:32:49 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Slimmed down by nearly 40%, context window surges eightfold! Win11 local AI gets a major overhaul with Aion 1.0</title>
+      <link>https://news.aibase.com/news/33092</link>
+      <description>Microsoft plans to replace the local AI foundation for Windows 11 AI+ PCs starting in January 2027, upgrading the existing Phi Silica to Aion 1.0 Instruct. The new model's parameter count drops from 3.8B to 2.3B, a 39.47% reduction, but its context length jumps from 3,500 tokens to 32,000, an increase of 814.29%. No More NPU-Only: Discrete GPUs Can Handle It Too, with Silent Background Upgrades In the past, built-in local AI was mostly designed around NPUs with 40+ TOPS, which kept out many existing PCs. Aion 1.0 Instruct will expand to NPU and discrete GPU collaboration. Going forward, Microsoft will also support approved NVIDIA RTX GPUs and AMD RDNA4 GPUs in stages. The upgrade process is completed automatically by the system in the background. The Windows AI API remains unchanged; only apps that use custom prompts or LoRA tuning need migration and adaptation. This is quite developer-friendly for those who need both local compute power and long-text processing. Lowering the Access Barrier: LAF Restrictions Removed, Ecosystem Rollout Accelerates Microsoft will also remove the Limited Access Feature (LAF) token requirement in January, so developers can call it directly without applying in advance. As Phi Silica is also loosened in the latest Windows App SDK, the barrier to accessing local AI is being lowered further.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33092</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1224/6393371900795732026965875.png" length="0" type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 06:23:41 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Lingguang PayTI Goes Viral: A Ten-Year Bill Test, Netizens Test Out as 'Soon-to-Be-Great Achiever'</title>
+      <link>https://news.aibase.com/news/33090</link>
+      <description>At the end of every year, the internet always finds an outlet for collective emotions. Recently, a "PayTI" test about consumption personalities unexpectedly went viral, and many young people began sharing their "consumption personality" cards. Some shared their exclusive labels, some sighed, "The money I've spent understands me best," and others, for the first time, saw changes in the trajectory of their lives over the years in their long-term spending records. Where money is spent, life is lived; moments from ten years became an emotional trigger that struck a chord with netizens.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33090</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1224/6393370940245632268286581.png" length="0" type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 03:43:44 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Next Year's Compute Bill to Reach at Least $90 Billion; OpenAI Reportedly Pressured to Go Public</title>
+      <link>https://news.aibase.com/news/33089</link>
+      <description>OpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 compute costs will be at least $90 billion, equal to nearly 86% of projected revenue, and will climb to $120 billion to $160 billion in 2028. Cash burn far exceeds revenue expectations, while both financing and credit turn cold According to forecasts, OpenAI's projected revenue for 2026 and 2027 is $35 billion and $105 billion, respectively, but its annualized revenue as of November is about $50 billion and has been nearly flat in recent months. Although it has a $130 billion cash buffer on its books, private financing and bank credit are becoming increasingly selective, and some lenders have already tightened terms. Benchmarking Anthropic's fundraising, a mega IPO could shake U.S. stocks again Based on the fundraising ratio of the already-listed Anthropic, outsiders estimate that OpenAI's IPO could raise between $55 billion and $70 billion, which would still not be enough to cover next year's compute bill on its own. Previously, Anthropic's first day of trading triggered a diversion of funds from U.S. stocks and a broad market decline. If OpenAI goes public in 2027, its ability to deliver on its valuation and its profitability pressures will come under even greater scrutiny.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33089</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/201811151613599299_13.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 03:31:20 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Advancing Work Proactively 24/7: Baidu Xiaoda Launches PC Beta, Full-Stack AI Cloud Upgraded in Sync</title>
+      <link>https://news.aibase.com/news/33088</link>
+      <description>On December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched "Xiaoda," China's first enterprise-grade proactive service assistant, and introduced the Baidu Dazi × Baidu Miaoda joint edition, driving enterprise agents to evolve from single-point assistance to closed loops in core business processes. According to disclosures, Baidu Dazi has covered more than 70 industry scenarios, serves over 7,000 enterprises, collaborates with more than 160 partners, and has integrated over 1,800 specialized capabilities. At the product and collaboration level, "Xiaoda" has opened beta applications for its PC client. Leveraging graph memory and 24/7 online perception, it can coordinate parallel multitasking from a single entry point and proactively advance tasks based on business context. The simultaneously launched Baidu Dazi × Baidu Miaoda joint edition covers desktop, web, and app platforms, supports turning frequently used tasks into enterprise-level applications, and allows digital employees to be configured through Baidu Dazi. In addition, Baidu Dazi supports integration with existing business systems, private and hybrid cloud deployment, permission control, and full-process auditing. On the infrastructure side, Baidu AI Cloud upgraded its "agent-native" full-stack AI cloud. By packaging reusable skill packs through Skills, MCP, and APIs, with Qianfan Agent Infra and Baige AI Infra providing model services and compute support respectively, it reduces cloud resource operations that previously took senior engineers hours to just minutes.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33088</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1224/6393370756755824011658272.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 03:13:02 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Intel Macs Bid Farewell to Official Support! ChatGPT Will No Longer Provide Support Starting in January Next Year</title>
+      <link>https://news.aibase.com/news/33087</link>
+      <description>OpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT desktop app, the Codex command-line interface (including codex exec), and the Codex IDE extension. Older machines can still be used, but compatibility and fixes are no longer guaranteed The official notes state that existing installations will not be disabled after the deadline, and updated versions may still be released later. However, OpenAI will no longer guarantee compatibility or fix issues, and users of older Intel Macs who continue using the relevant tools do so at their own risk of potential failures. Don't run the wrong version: Apple silicon Macs should switch back to the native build For users with Apple silicon who accidentally installed the Intel version, OpenAI recommends installing the native version on the same machine for a better experience. Users can select ChatGPT in Finder, then click File and Get Info to check the type; if it shows Application (Intel), it needs to be replaced with the Apple silicon version.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33087</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202412271704357904_2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 03:10:32 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Can You Peek at Handwriting Just by Listening? GPT-6.3 Astra Guesses Characters from Phone Recordings</title>
+      <link>https://news.aibase.com/news/33084</link>
+      <description>An independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a phone microphone. The process requires no visuals and no multi-microphone array, and the side-channel leakage risk has drawn attention. Piecing Together Two Approaches: All Wrong at First, Hit Rate Climbs After Expanding the Database In the project's early three-word tests, GPT-6.3 Astra got every answer wrong, and adding alphabet samples did not help. Anthropic's Fable 5.2 managed to guess one word correctly using dynamic time warping. The researchers then combined both approaches to build a nearest-neighbor classifier, breaking down impacts, friction, and noise across three frequency bands and segmenting letter boundaries. In a test of 20 random words, the system initially got 11 correct and could recognize whole sentences. After the dictionary was expanded to 88,381 spellings and the samples increased to 310, a retest got 13 correct, with 18 placing in the top five. The entire system was implemented in Python and C++, without training a dedicated neural network. It Can Still Guess Phrases with a Different Person: Limited Samples, but Risks Are Already Emerging After switching to a new test subject whose handwriting the system had never encountered, it still reconstructed English phrases. However, the authors admit that the limited samples and common phrases helped. Acoustic side-channel attacks still face practical hurdles, but they serve as a wake-up call for anti-eavesdropping and privacy protection.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33084</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1224/6393370543311204959622357.png" length="0" type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 02:37:21 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Play Games Directly Without Writing! SenseTime Open-Sources Multimodal Model SenseNova-Decision-4B, Can Run on 8GB GPUs</title>
+      <link>https://news.aibase.com/news/33082</link>
+      <description>SenseTime recently released SenseNova-Decision-4B, a lightweight open-source multimodal model. Its biggest highlight is that it can understand visuals and directly output actions, allowing it to play games autonomously without token-by-token generation. The model is built on the Qwen3.5-4B architecture, supports text, image, and video inputs, offers a context window of up to 256K tokens, and releases its weights under the Apache 2.0 license. Skipping Text Decoding: Strong Benchmarks, Barrier Drops to 6GB Class Traditional large models rely on token-by-token decoding to make decisions, while this model uses a dedicated prediction head to compute candidate actions all at once, making it better suited to low-latency scenarios such as gaming, robotics, and computer automation. In demos, it can come back from fourth place to first in SuperTuxKart and manage nitro drifting, and it can also track targets in shooter games. Across 48 benchmarks, it scored 79.02 in vision and 75.80 in text, and is claimed to outperform 27B competitors. The hardware barrier is quite friendly for local gamers. An 8-bit GGUF quantized version planned for release on December 24 is expected to require just over 6GB of VRAM, making it compatible with an RTX 3060 8GB, and a 4-bit version is also on the way. Currently, the BF16 weights and inference code are already available on Hugging Face. However, the official public gameplay demo was sped up, and independent latency tests and performance on unfamiliar new games have not yet been verified. How the model competes for resources when sharing a GPU with heavy games will also determine whether it can truly be deployed for NPCs and automated testing.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33082</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1224/6393370182642909625620242.png" length="0" type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 01:37:34 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI Launches Native Voice Generation for ChatGPT and Codex, API and Voice Cloning Not Supported Yet</title>
+      <link>https://news.aibase.com/news/33080</link>
+      <description>OpenAI has officially launched sound generation capabilities in ChatGPT and Codex , allowing creators to generate and layer high-fidelity stereo sound effects, ambient audio, instrumental music, and speech directly for videos, animations, games, and other projects through natural language descriptions. The feature is now enabled by default worldwide for all paid ChatGPT web and desktop plans, with limited usage. In ChatGPT, users need to switch to the “Work” mode, which enables higher reasoning capabilities; the instant version does not currently support it, and API access is not yet available. In terms of interaction, users can specify the sound content, trigger timing, and post-generation fine-tuning—for example, layering rain sounds and thunderclaps by scene, or using follow-up instructions to lower the volume or delay a sound effect. As for capability boundaries, the feature only supports generating new audio from plain text; it does not currently support audio input, editing, noise reduction, or reference clips. Music is limited to instrumental creation without lyrics, and it cannot generate full songs, singing, or a specific artist’s style. Dialogue and narration are also limited to synthesized speech and do not support voice cloning. In addition, the related help page also notes that Advanced Voice and Standard Voice features will be discontinued on December 11, 2026, while audio understanding capabilities can be used with GPT-6.3Astra in ChatGPT Work or Codex. As the closed loop from text to multimodal audio tracks gradually becomes reality, AI-assisted creation is expanding from visuals and code to timeline-level sound arrangement. However, corporate compliance and copyright boundaries will still constrain its deeper penetration into commercial audio pipelines.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33080</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202502061719358642_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 01:28:11 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
     <item>
       <title>AI takes over work as profits flow overseas: UK may lose £110bn in tax a year over the next decade</title>
       <link>https://news.aibase.com/news/33060</link>
@@ -1036,174 +1203,6 @@
       <category>aibase_news</category>
       <enclosure url="https://upload.chinaz.com/2026/1215/6393293022392647731173383.png" length="0" type="image/png"/>
       <pubDate>Tue, 15 Dec 2026 03:17:18 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google Launches New Product Gemini Agent to Rival Instinct and Muse, Upgrades Gemini Live</title>
-      <link>https://news.aibase.com/news/32901</link>
-      <description>On December 14, Google launched a new intelligent agent product, Gemini Agent, aiming to integrate historical message context and provide a unified conversation thread, directly competing with Instinct and OpenAI's Dot and Muse. It also adds multiple capabilities to the real-time conversation feature Gemini Live, further expanding its intelligent agent matrix for consumers and enterprises . Gemini Agent is located in a separate "Agents" tab and can connect to Google apps such as Calendar, Gmail, and Drive, as well as personal information. It supports product search and monitoring, placing orders based on the Universal Commerce Protocol (UCP), and email processing; relying on a new voice model, it can also call merchants on the user's behalf to check inventory, ask about prices, book services, and generate summaries. On Android in the U.S., a Google Messages connector will also launch to extract text message information, summarize chat histories, and draft and send replies. Gemini Live, meanwhile, will support more than 70 languages on iOS and Android, open up video streaming to ask about products or generate shopping lists, and assist store managers in updating inventory; with a single request, users can initiate multitasking across Gmail, Calendar, Drive, Docs, Sheets, and the web, redirect at any time during a call, and continue running on the lock screen while pushing progress updates. The feature will first launch in the United States, Canada, Australia, and South Korea, covering Android, iOS, the web, macOS, and Windows, and will expand to more regions next year. At present, Google already has an enterprise-grade Gemini assistant, the email-avatar-equipped Minis launched earlier this month, and the automation tool Tasks (formerly Sparks). The overlapping features of multiple assistants make their positioning boundaries somewhat diffuse. As multimodal and cross-app orchestration capabilities deepen, intelligent agents are moving from single-point Q&amp;A to autonomous background execution, and product-line integration and clear division of labor will become key to determining deployment efficiency.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32901</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202312070835429226_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 03:08:17 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>SenseTime Releases SenseNova 6.9 Flash: Taking AI from Image Generation to Building 3D Worlds</title>
-      <link>https://news.aibase.com/news/32900</link>
-      <description>On December 14, SenseTime officially released SenseNova6.9Flash, using a unified architecture for understanding and generation to connect the pipeline from spatial understanding to interactive content generation, delivering flagship-level productivity at Flash-scale size. The model can collaborate with Blender to complete complex 3D creation, build three-dimensional scenes based on descriptions, and handle architectural structures, spatial relationships, object motion, and viewpoint changes; it supports Code2Video, extending static scenes into coherent dynamic narratives, and can also build embodied virtual training grounds that support grasping, carrying, and navigation. Seko has already integrated this model, using Three.js and a beta 3D director's console to turn scripted action descriptions into 3D white-model animations, previewing character blocking and camera movement; the City Ark patrol flight intelligent control platform has integrated a self-deployed model to plan and verify routes on a 3D simulation map, identify smoke, then alert fire risks and generate patrol flight reports; Little Raccoon Education Edition, Finance Edition, Ruying, and SenseNova Realita have also integrated it, covering video courseware, investment research materials, and digital human customer service for livestream rooms. In evaluations such as DeepSWE, AutomationBench, and WorkbuddyBench, the model leads models with parameters within 1T, surpasses models with around 3T parameters in some evaluations, and matches 3T flagship models in data analysis, office work, and complex workflows. On the computing power side, the recursive self-improvement (RSI) mechanism enables end-to-end Agent training speed to reach 10 times that before optimization. Based on PD-separated heterogeneous mixed inference and dynamic scheduling, cluster Token throughput reaches 5 times the baseline. Moore Threads MTT S5000, Cambricon MLU590, and MetaX C500 have completed adaptation, with domestic chips handling daily trillion-level Token inference. About 30% of training time comes from idle inference computing power, with the goal that domestic chips will carry at least 80% of inference services by the first half of 2027. It is reported that the API costs 1 yuan per million input Tokens and 4 yuan per million output Tokens, with cached hits costing 0.1 yuan for input. Registered users can experience it for free for a limited time, continuing the trend of multimodal evolution toward spatial...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32900</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393292709257052751718047.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 02:25:16 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>AIsphere Releases PixVerse V7: Supports 60-Second Continuous Audio-Video and Hundred-Millisecond-Level Orchestration</title>
-      <link>https://news.aibase.com/news/32899</link>
-      <description>AIsphere has officially released its new-generation flagship video generation model, PixVerse V7, advancing scaled production through its self-developed unified omni-modal architecture, PixVerse OmniCore, and a dual sparsity mechanism. The model opens a Beta mode for continuous audio-video generation of up to 60 seconds for the first time, and supports 0.1-second (100-millisecond) timestamp control. It can generate a 30-second 480P video in about 100 seconds, taking roughly one-fifth the time of comparable leading models while costing about 75% less. PixVerse V7 strengthens complex instruction following, multimodal reference editing, and product-grade restoration, enabling more precise presentation of packaging details and customized visuals such as subtitle-free output. The related content has already been applied in scenarios including e-commerce marketing and the Season 1 trailer for the AI drama The Complete Biography of Ji Gong. Architecture and Capability Upgrades Accelerate Commercial Deployment PixVerse OmniCore incorporates text, images, video, and audio into unified backbone modeling, combining video sparse attention with a mixture-of-experts architecture to balance long-sequence consistency and computational overhead. Creators can use millisecond-level timestamps in prompts to choreograph camera movements, actions, and sound effects, and can quickly replace elements in existing viral assets to meet localization needs across multiple markets. According to reports, at launch, PixVerse V7 ranked first globally on both the Artificial Analysis text-to-video and image-to-video leaderboards. Ecosystem Continues to Expand, Driving Incremental Market Growth Currently, PixVerse V7 has launched on the open API platform and has been integrated into mainstream AI video creation platforms. PixVerse-related services are also being integrated into the WeChat ecosystem’s Mini Program Growth Program. Previously, AIsphere has advanced cooperation with platforms at home and abroad, including OpenAI, Google, Meta, Shopify, and Walmart. AIsphere stated that it will continue to explore a real-time, interactive visual world in the future and promote high-frequency, industrial-scale production of high-quality AI video across more industries.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32899</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393292686244851119327084.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 02:21:14 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Perplexity Completes New Funding Round at $35 Billion Valuation, with NVIDIA Participating</title>
-      <link>https://news.aibase.com/news/32898</link>
-      <description>On December 14, CEO Aravind Srinivas posted a year-end company update on LinkedIn, disclosing that the company had recently completed a new funding round, with its valuation rising to $35 billion and strong backing from NVIDIA , though the exact amount raised was not disclosed; this valuation marks a significant jump from September 2025, when it raised $200 million at a $20 billion valuation, confirming its commercial progress in the enterprise market and the intelligent agent space. In its transition to an FDE (forward-deployed engineer)-driven enterprise business, Perplexity has reached considerable scale: enterprise customers account for 48% of total revenue, including 52 Fortune 100 companies; the company has processed more than 1 quadrillion tokens so far in 2026, 74% of which were agent tasks on computers or by team members. Previously, as attention around the AI browser market cooled and consumer AI business models came under pressure, Perplexity faced outside skepticism. This funding round and business data show that enterprise-grade intelligent agents still have strong willingness to pay and capacity to absorb capital. As compute infrastructure giants continue to invest and bet on agent workflows, the value center of the AI application layer is shifting further toward high-frequency agent systems that can be embedded into companies' core processes.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32898</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202502251010569558_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:55:11 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>DeepSeek Launches V4.1-Flash-1214: Parallel Tool Calling Cuts Waiting Time, Full Rollout Across Web/App/API</title>
-      <link>https://news.aibase.com/news/32897</link>
-      <description>On December 14, DeepSeek launched a new model, V4.1-Flash-1214, with a full switch across the official web, app, and API. The calling method remains unchanged, and the weights were simultaneously open-sourced on Hugging Face and ModelScope. The new version was jointly trained by NVIDIA and Ascend 950DT. According to the official statement, it has begun writing low-level code to train itself, that is, recursive self-improvement, and its Agent capabilities have been greatly improved. This iteration focuses on wait time. When output lengths are similar, it introduces a parallel tool-calling mechanism to reduce both the number of times it waits for tool returns and the waiting time. In the code task DeepSWE v1.1 and the long-horizon task Terminal-Bench4.1, the Pareto frontier of performance and actual elapsed time was optimized, and the speed of end-to-end task completion was greatly improved. In terms of agent capabilities, after receiving permissions and instructions, the model can autonomously interpret the screen in the background and continuously perform keyboard and mouse operations. It supports invocation within frameworks such as DeepSeek Harness (requires upgrading to 0.3.0-rc2), Codex, Claude Code, and OpenCode, and is compatible with backends such as DSH CUA, Trycua, and Codex CUA. Wish-style programming and 3D scene construction have also improved. With very few prompts and reference objects, it can model and reproduce complex dynamic scenes from videos. The author tested a Mars landing simulation: a single prompt produced it in one shot, taking half an hour, whereas it previously took one to two hours. Recursive self-improvement capabilities cover operator writing and framework design. To this end, the team established two internal evaluation sets, Internal-RSI-Infra-Bench and Internal-Ascend-Kernel-Bench. The former covers foundational engineering capabilities such as distributed parallelism and communication, reinforcement learning infrastructure, fault-tolerant storage, and large-scale cluster troubleshooting. The latter evaluates writing complex operators on Ascend 950DT. The results show that the model achieves an extremely high completion rate on such low-level engineering tasks for self-training. Benchmarks show that V4.1-Flash-1214's overall performance matches other open-source models with several times its parameter scale, but there is still a gap compared with top overseas models. This continues the trend of open-source models...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32897</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202502051542244255_2.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:47:50 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Tencent Hunyuan Releases Hy ASR 3.0: Covering Nine Major Dialect Regions, Complex Scenario Recognition Upgraded Again</title>
-      <link>https://news.aibase.com/news/32896</link>
-      <description>On December 14, Tencent Hunyuan officially released its latest speech recognition model, Hy ASR 3.0, which focuses on achieving high-precision transcription and contextual understanding in real-world complex scenarios. The model delivers significant improvements in Chinese, English, and Cantonese; nine major Chinese dialect regions (including eight Mandarin sub-regions); contextual understanding; and complex acoustic scene recognition, among other dimensions. It ranks among the top in multiple metrics on open-source and internal business benchmark evaluations. In terms of context-based word disambiguation, Hy ASR 3.0 can not only combine external hotwords and historical conversations, but also use semantic cues within a sentence to distinguish homophones and near-homophones, avoiding simple “sound-only blind guessing.” Its keyword recall rates in intra-sentence and historical Q&amp;A contexts reached 61.88% and 83.94%, respectively, and it achieved lower error rates in tests involving long audio, elderly and children’s speech, and low-volume noise. Broader Dialect Coverage, Tiered Hotword Support Hy ASR 3.0 supports nine major Chinese dialect regions, including Mandarin, Cantonese, Min, Wu, Hakka, and others. For some dialects that lack a unified written standard, it adopts a training strategy of uniformly transcribing them into Mandarin text. In internal human crowdtesting covering 13 Chinese dialects and 91 regional variants, its transcription accuracy and text readability outperformed comparable models. For key hotwords such as personal names, technical terms, and product names, the model provides two enhancement modes: “High Recall” and “General.” The former focuses on reducing missed recognition of personalized vocabulary, while the latter balances the distinguishability of everyday language. The related tier selection feature is being gradually rolled out. Built on the Hy3 Architecture, Multiple Products Have Integrated It Hy ASR 3.0 is built on the Hy3 large language model, integrating acoustic encoder, adapter, and language model capabilities. Through multi-stage training and expert distillation, it combines dialect, general recognition, and contextual biasing capabilities into a single model. According to the introduction, data filtering and domain balancing optimization also further improve data utilization efficiency in pre-training and fine-tuning. Currently, Hy ASR 3.0 has been gradually integrated into Yuanbao, Tencent Cloud-related speech and...</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32896</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393292438842500386683673.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 01:42:12 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Kling Opens Video Model Kling4.5Preview: 45-Second Direct Output, 18 New Languages Added</title>
-      <link>https://news.aibase.com/news/32895</link>
-      <description>On December 14, Kling AI made its Kling4.5Preview video model available for members to try, and opened API access to selected enterprise customers and developers, supporting MCP and CLI calls. The new version can directly output videos up to 45 seconds long in a single run, and the text input limit has been raised to 16,000 tokens. It can simultaneously arrange shot order, visual features, character actions, and narrative pacing. For parts not specified in the prompt, the model will fill them in on its own while preserving the core creative intent. Enterprise users with existing scripts or storyboards can use the API "Precision Mode" to finely control shots and narrative. Complex camera movements such as tracking, orbiting, and fly-through, along with high-speed, large-scale actions, remain stable. Across shot changes, color tone, lighting, texture, and artistic language/style stay consistent. Character emotions unfold layer by layer through eyes, expressions, tone, and actions, and in two-person scenes, listening, pauses, and responses connect naturally. Dialogue lip sync and tone/emotion expression have been optimized. Music styles are diverse, and ambient sound and action sound effects are clearly layered. It can also generate music with melody, rhythm, accompaniment, and vocals based on emotion and plot, presented in dual-channel stereo with layered musical parts. The model can also infer action outcomes based on physical laws, retain known conditions in multi-step rule-based tasks, and gradually present intermediate states. In terms of language capabilities, on top of the original Chinese, English, Japanese, Korean, Spanish, German, Portuguese, and Hindi, 18 more languages have been added, including French, Arabic, Italian, and Thai. It also covers dialects and accents such as Cantonese-accented Mandarin, Sichuan-Chongqing Mandarin, Chongqing dialect, Hokkien, and Shanghainese. After switching languages, responses accurately continue from the previous context. In addition, a new 480p sample mode allows creators to validate ideas at low cost before generating a 1080p final video. Pricing starts at as low as RMB 0.11/s for 480p and RMB 0.57/s for 1080p. The official said that the official version of Kling4.5 is still being continuously optimized, continuing the trend of video models evolving toward long-form storytelling, integrated audio and video, and adherence to creative intent.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32895</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393292429656206246239654.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:38:24 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Cloudflare Signs Over $8.6 Billion AI Mega-Deal: 7-Year CPU Compute Partnership Accelerates Rollout</title>
-      <link>https://news.aibase.com/news/32894</link>
-      <description>Cloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 57.635 billion) with an unnamed leading U.S. AI company. The contract includes a US$7.9 billion base order and subsequent extension options worth more than US$750 million. Cloudflare expects to deliver the first 45% of the compute capacity by the end of the second quarter of 2027 and complete full deployment by the end of 2027. The partnership is expected to bring the company approximately US$2.3 billion in additional capital expenditures, about half of which will be invested this quarter, with most of the remainder being deployed over the first three quarters of 2027. Leveraging Network Advantages to Expand Dense Compute Cloudflare co-founder and CEO Matthew Prince said the company has built one of the largest and most technologically advanced networks in the world and has accumulated extensive experience in large-scale hardware deployment and operations. The Cloudflare Workers developer platform, which supports its global network, is also well suited to delivering high-density, high-performance compute resources. He noted that the partnership will provide this cutting-edge AI company with secure, high-performance infrastructure and software support, helping it continue to scale its business. Also Launches New Solution for Compliant Deployments On the same day, Cloudflare also launched Cloudflare Everywhere, which enables customers to deploy the Cloudflare platform in their own data centers or private cloud environments. This solution helps enterprises more easily meet compliance requirements such as data residency, further expanding hybrid and on-premises compute use cases.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32894</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202304071742183477_2.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:23:07 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Apple Intelligence Officially Goes Live in China on December 15: Integrates with Alibaba's Qwen Across iPhone, iPad and Mac</title>
-      <link>https://news.aibase.com/news/32893</link>
-      <description>On December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen. The two parties had previously reached a partnership to integrate Qwen into Apple Intelligence. With the official release now available, users can enable Qwen themselves in System Settings after updating their system, sign in with an existing Qwen account, or choose "Sign in with Apple." Before sending questions, photos, or documents to Qwen, the system will first obtain user consent. Qwen's answers are displayed directly in Siri. When users need to ask follow-up questions or provide additional materials, they can tap the Qwen icon in the answer to jump to the Qwen app and continue the conversation. In terms of capabilities, Siri can use Qwen to answer questions involving broad world knowledge, and can also use Visual Intelligence to answer questions about things in front of the user. The creation features of the system's Writing Tools support drafting text and generating images. When planning an event, users can enter the time, location, and event details to get a draft invitation, and by describing the desired image, Qwen can generate accompanying visuals. iPhone users can point the camera at an appliance nameplate to ask about the meaning of various specifications. On models equipped with Camera Control, pressing and holding Camera Control opens Visual Intelligence; some models also support launching it via the customizable Action button or Control Center. From an interaction-path perspective, this partnership connects system-level entry points, account systems, and content-generation capabilities. Qwen enters everyday terminal usage scenarios through three touchpoints: Siri answers, Writing Tools, and Visual Intelligence. At the same time, through explicit authorization and secondary jumps, it preserves user control and room for the original app to carry the experience forward. For domestic large-model providers, deep integration with operating systems is becoming an important channel for model capabilities to reach mass users, continuing the industry trend of AI capabilities penetrating from standalone apps into the system layer.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32893</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202608141616493935_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:18:46 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Jingjiu's parent company announces no AI-related layoffs or pay cuts: 17,000 employees plan to shorten working hours and travel more</title>
-      <link>https://news.aibase.com/news/32891</link>
-      <description>Jing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or salaries, it will use AI to improve efficiency and shorten working hours for all employees. The plan covers more than 17,000 employees, including frontline workshop workers, and the company will roll out specific implementation measures later. Fan Yong, Chief Digital Officer and Assistant to the President of Jing Brand, said the company hopes to further reduce working hours through AI applications so that all employees can feel the benefits. The company encourages employees to use their free time to spend, travel, and see the world, sharing in the dividends brought by AI. Generous Benefits Have Long Drawn Attention Previously, Jing Brand sparked heated discussion because of multiple generous employee benefits. Starting in June this year, the company further raised its childbirth reward and subsidy standards. Having one to four children corresponds to rewards ranging from 10,000 yuan to 100,000 yuan. By that time, more than 200 employees had received the benefits, with cumulative payouts exceeding 5 million yuan. In addition, Jing Brand provides employees with a personal home purchase subsidy of up to 100,000 yuan and has specially set up a "single employee management" position to help young employees solve relationship and marriage issues. Rooted in Hubei for Over 70 Years, with Business Reaching Worldwide Public information shows that Jing Brand Co., Ltd. was founded in 1953. Originally a small county-level distillery, it has grown into an enterprise with three major segments: health liquor, herbal baijiu, and traditional Chinese medicine. Its core brands include China Jing Jiu, Maopu Herbal Liquor, and Chizhengtang, and its business covers more than 40 countries and regions around the world.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32891</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202005261144319578_6.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:17:06 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI releases Skydive, a desktop voice control feature for computers, boosting interaction speed by 17x</title>
-      <link>https://news.aibase.com/news/32890</link>
-      <description>On December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directly drive AI models to perform computer operations through voice commands. Its overall operating speed is 17 times faster than its existing voice feature, marking a further evolution of AI interaction from simple Q&amp;A dialogue toward high-frequency, real-time, system-level operations. In a live demonstration, OpenAI engineers showcased Skydive's performance in scenarios such as gameplay, email writing, and data visualization chart creation. According to Hanson Wang, a member of the research team, Skydive can reach up to 300 clicks per minute in "Fastest" mode, with an operation rate about 26 times that of the Terra model in ChatGPT. Ryan Hileman, a member of the product and engineering team, noted that achieving this low-latency experience depends on the coordinated optimization of high-performance models such as Astra with the underlying network and client architecture. To address the high-concurrency risks brought by real-time interaction, security engineer Tomer revealed that the team abandoned the traditional per-prompt review mechanism and instead adopted a two-stage real-time safety stack: first, large-scale, high-precision probes monitor the model's internal activation states and flag anomalies; then, a second-stage reasoning system quickly reviews them. In addition, due to high computing power consumption, Skydive is currently open mainly to professional users on a quota basis. Subscription plans priced at $100 and $500 per month provide usage limits of 5 hours and 25 hours per week, respectively. Beyond improving office efficiency, this technology also demonstrates important application value in accessible computing. Danny Kurtzman, a screenwriter with muscular dystrophy, has used the feature to edit videos entirely by voice. As underlying computing power and low-latency architectures continue to mature, such high-speed AI agents capable of directly taking over graphical interfaces are accelerating the human-computer interaction paradigm toward a new stage beyond traditional keyboard and mouse operation.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32890</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202502061723419905_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:11:29 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Epic Executive Says AI Can Build a Game Comparable to GTA 6 in Months, Sparking Industry Doubts</title>
-      <link>https://news.aibase.com/news/32889</link>
-      <description>Epic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open-world game comparable in scale to GTA 6 in just a matter of months. He predicted that a project could begin in February or March of this year and be brought to market a few months later. By contrast, Assembly co-founder Marlon Misra believes the model could at most compress Rockstar's roughly decade-long development cycle to about two years. Vogel, however, firmly believes that aside from validating whether a game is "fun," which requires a huge team, work such as rendering maps and writing NPCs and mechanics can all be broken down and handed off to AI. Demo Draws Criticism, Development Team's Skills Spark Debate Although GPT-6.3 Astra was released on December 11, and OpenAI showed a browser-based demo to demonstrate its potential for writing and testing code and generating highly detailed 3D objects and lighting for "Leonida," the fictional state in GTA 6, many people online were still unhappy with Vogel's remarks. Some criticized him for ignoring the professional value of Rockstar's programmers and artists, and pointed out that the actual demo environment did not show anything convincing enough to compare with GTA 6. Take-Two Interactive CEO Strauss Zelnick may also be skeptical of the claim that it can be done "in months." Back in January of this year, Epic Games CEO Tim Sweeney had also envisioned generating high-quality games through text prompts, but at the time the models were not yet up to the task. Zelnick responded then that studios do not rely on AI, arguing that while AI can improve efficiency, it cannot replace human creativity. Long Development Cycles Are a Pain Point, but Players Remain Cautious Whether they are game executives or ordinary players, people are generally tired of the long, often multi-year development cycles of today's AAA blockbusters. Yet amid the doubts and controversy, many critics say that no matter how long the wait, they would not want the next Grand Theft Auto to be made by GPT-6.3 Astra.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32889</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202412271704353969_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:06:52 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Microsoft Medical AI Speech Model Delivers Impressive Results: Costs Plunge 83%, Terminology Accuracy Soars 20%</title>
-      <link>https://news.aibase.com/news/32888</link>
-      <description>Microsoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platform. According to Microsoft, the model processes more than 10 million clinical conversations per month, supports 59 languages, and has become a core tool clinicians rely on daily. In medical terminology recognition, the new model improves overall accuracy by 20%, while misrecognition rates for high-risk terms such as medication names, diagnoses, and surgical procedures have dropped sharply. A/B testing in U.S. production environments shows that more accurate transcription significantly reduces the burden of editing medical records for doctors, freeing up more time for high-value clinical work. More Robust Multilingual Performance, Lower Costs with a Single Model MAI Transcribe further strengthens multilingual performance. Its word error rate and language detection error rate are both 50% lower than those of the previous Whisper model, which handled long-tail languages. Even if doctors and patients switch languages mid-consultation, medical records remain accurate. At the same time, Dragon Copilot has moved from a multi-model architecture to a single model, which is expected to reduce model serving costs by about 83%. By streamlining the architecture while maintaining high accuracy, it provides a more cost-effective technical path for large-scale healthcare deployment. Leads in Benchmarks, Clinical Dictation Version Coming Soon</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32888</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393292202145389615852988.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 01:00:52 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Australian PM Meets Three AI Giants, Urges Preserving Human Control to Prevent Cyberattacks</title>
-      <link>https://news.aibase.com/news/32885</link>
-      <description>Reuters reported on December 14 that Australian Prime Minister Anthony Albanese recently said he stressed during talks with AI industry executives that humans must retain control over AI. At present, several major Australian companies are facing a wave of cyberattacks. Albanese revealed that, on the sidelines of the G20 summit in Florida, he met with OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, and Google CEO Sundar Pichai. He proposed strengthening collaboration between AI companies and Australian intelligence and cybersecurity agencies. Cyberattacks Hit Peak Season as Defenses Come Under Pressure Albanese said bluntly that humans must control this new technology, and he sought executives’ help in defending against emerging AI-related threats. The Australian government and security experts are concerned that AI may already have been involved in recent cyberattacks. Recently, the retail, banking, and service industries have been hit one after another, disrupting business during the Christmas shopping season. Australia’s largest grocery retailer, Woolworths, said that after nearly a week of disruption, it is still difficult to determine when full recovery will occur, and that it has lost A$180 million in sales. Frontier Models as Enablers, and Corporate Response Albanese explicitly stated that Australia needs access to frontier AI models to better protect domestic companies. Although he did not disclose all details due to security considerations, he said the relevant parties had already provided significant help. An OpenAI spokesperson responded that no evidence has been found showing its models were related to the attacks. The spokesperson also said they had heard the prime minister’s call and stood ready to do everything they can to support Australia.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32885</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202310270933190076_7.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 14 Dec 2026 08:51:40 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>
