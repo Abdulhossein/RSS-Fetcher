@@ -7,7 +7,186 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:06:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:56:51 +0000</lastBuildDate>
+    <item>
+      <title>Poster Can Be Split into 20 Layers with One Click: Ideogram Launches New Smart Layer Decomposition Feature</title>
+      <link>https://news.aibase.com/news/33119</link>
+      <description>Ideogram has launched its 4.6 Layerize smart layer-separation feature, which can reverse-split a flattened JPG or PNG poster into about 20 separate transparent layers, and complex illustrations can be split into up to 120 layers. The feature supports editing editable text directly by double-clicking and automatically fills in background gaps after a product is moved away, so editing an image no longer means starting over from scratch. 3x Faster and 38% Cheaper, with Finer and More Stable Layer Separation in Real Tests</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33119</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1225/6393381177073148794733276.png" length="0" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 08:09:42 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Zhipu open-sources GLM-5.4 with 754 billion parameters</title>
+      <link>https://news.aibase.com/news/33118</link>
+      <description>Recently, Zhipu AI officially released the model weights for GLM-5.4, offering MXFP8 and BF16 versions on Hugging Face, with support for deployment, fine-tuning, and commercial use. Against the backdrop of some frontier models tightening access, this move provides the developer community with a new open-source option. Loop Architecture Deepens Compute, Community Quantization Follows at Lightning Speed The model has 754 billion parameters and is Zhipu AI's first flagship to adopt the Loop Transformer architecture. By recurrently reusing the middle 28 layers, it pushes the equivalent depth from 78 layers to 106 layers. Combined with gated progressive updates, hybrid KV Cache, and sparse attention index reuse, the company claims its capabilities can match models with 2 trillion to 3 trillion parameters. One month after release, it fulfilled its open-source promise, and GLM-5.4 has already been integrated into mainstream inference frameworks such as SGLang and vLLM. Third-party team RadixArk quickly released an MXFP4-FP8 quantized version, reducing size by 45.5% while maintaining a 98.78% HumanEval coding score. The comments section has also seen various quantization and modified variants emerge. Overthinking Remains to Be Solved, Larger Scale Is Already on the Way Benchmark feedback shows that GLM-5.4 performs strongly in complex programming and 3D generation, but in some scenarios it suffers from overthinking and high token consumption. Opening the full weights is precisely intended to leverage real-world testing and tuning by global developers to further map out the boundaries of adaptive computation and parameter scaling. Zhipu AI previously revealed in its release blog that it will advance on two fronts: expanding parameters and continuing to build on its loop experience. The next-generation, larger-scale model is expected to debut soon, and the compute competition among the open-source camp is still heating up.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33118</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <pubDate>Fri, 25 Dec 2026 08:06:35 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Over 100 Claudes Team Up to Build a City, Bike Around Manhattan, and There Are 670 Parking Spots</title>
+      <link>https://news.aibase.com/news/33117</link>
+      <description>Anthropic engineer Anmol Tukrel orchestrated more than 100 Claude Opus 5.6 agents to build a 3D web game called Bike Around NYC. Players can first view the entire island from above, then land and ride around Manhattan to explore. The official recommendation is to play on desktop for a smoother experience. Broken into micro-tasks with divided labor, and self-built tests to catch blockers In this demo, the agents were broken down to handle very granular tasks: some focused solely on trees, while others checked all 670 bike docking stations one by one. This divide-and-conquer approach to collaboration makes it easier for multiple agents to each take on their own roles in complex scenarios. The team also had the agents build virtual cyclists to run tests, specifically to identify places where players might get stuck, then hand them off to other agents for fixing. With just a few speed-up instructions, the wait time before entering the ride dropped from 48 seconds to under 20 seconds. Public data assembles the base map, while street-side shops are entirely fictional The game's city base map heavily integrates public geographic and municipal data. Street and building outlines come from OpenStreetMap and Overture Maps. Tree locations are based on New York City's street tree census, while docking stations are sourced from Lyft, the operator of Citi Bike. Although the shop locations correspond to real street-side businesses, all store names have been fictionalized. This set of experiments also reflects new progress in AI's engineering assembly and automated testing.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33117</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1225/6393381046978654752073229.png" length="0" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 07:47:58 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Doing the Work Yourself Gets Your Performance Docked Instead? Japanese Company Issues a Work Prohibition Order to Force Employees to Hand Over Authority</title>
+      <link>https://news.aibase.com/news/33114</link>
+      <description>Japanese translation company MetaReal officially rolled out a “Work Ban” on December 22. Employees at the parent company and its subsidiary Rozetta must apply in advance if they want to write materials, edit articles, or compile data by hand. Those who skip approval and do the work without authorization will lose points in performance reviews. Three Areas Are Reserved for Humans; Drafting and Summarizing Are in Principle Handed to AI The policy began trial operation on December 16. Employees may directly take on three tasks: identifying what problem needs to be solved, judging whether something should be done and whether it has been done well, and communicating directly with people. For reports, for example, choosing the topic and final review remain with humans, while organizing data and writing the draft are in principle handed to AI. If human intervention is truly needed, employees must specify in their application the exact task and the reason it cannot be handed to AI, and the work must be limited to items listed in advance. This forcing mechanism is intended to break employees’ reliance on traditional processes. From Banning Translation to Banning Work: President Draws an Analogy to the “Sword Hunt” President Junichi Goishi candidly said that the company used to first ask whether something could be handed to AI, but now it first asks which step absolutely must be done by a human, and he likened the tough measure to Toyotomi Hideyoshi’s “Sword Hunt.” In his view, verbal encouragement alone makes it difficult for the team to break free from old habits. As early as March 2021, the company—then still named Rozetta—issued an “English Ban,” requiring its main translation team to hand foreign-language translation over to AI. Five years later, the ban was expanded to drafting and data aggregation, and the human-machine division of labor is moving from a selective tool to an institutional mandate.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33114</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202308171550207014_1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 06:46:30 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Apple Bets on HomeView to Break Into the Living Room, but Its Smart Home Is Stuck at the Compatibility Hurdle</title>
+      <link>https://news.aibase.com/news/33112</link>
+      <description>Market research firm CounterPoint Research has released a report stating that Apple is positioning its new HomeView device as a key vehicle for bringing Siri AI into the home, in response to competitive pressure from Google Gemini and Amazon Alexa+. When it comes to cross-device coordination, this product looks more like a move by Apple to prove its ability to put AI into practice. Partnering with Major Companies to Expand Accessories, but Legacy Devices Remain a Pain Point In terms of ecosystem layout, Apple has co-developed seven accessories with LG Electronics, including cameras, doorbells, door locks, and thermostats, and has partnered with Schneider Electric to move into energy management and wall mounts. However, the report believes that compatibility remains the biggest obstacle to expanding the ecosystem: existing home appliances that do not support Matter often struggle to connect directly to HomeKit. Although tech-savvy users can connect devices through Home Assistant with bridge solutions, this requires extra hardware and tinkering costs, which ordinary households are unlikely to accept. For most users, buying a screen is easy, but linking old lights and air conditioners at home is much harder. Revenue Roughly Flat, with the Key Being Its Value as a Home Hub On the financial side, Apple groups HomeView with HomePod and Apple TV under its Wearables, Home and Accessories business. The segment generated $35.58 billion in revenue in fiscal 2026, roughly flat year over year. CounterPoint believes that December financial results will be an early signal for gauging the contribution of the new lineup, while whether HomeView can become a home control hub ultimately depends on integration barriers and the Siri experience.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33112</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1225/6393380306209568613870392.png" length="0" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 05:44:35 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Ant Lingguang Launches AI Wishing, Personal Agent Hosting Service Rolls Out to the Public</title>
+      <link>https://news.aibase.com/news/33110</link>
+      <description>Every New Year’s Eve, New Year’s resolutions in WeChat Moments are livelier than fireworks. Many wishes are made and then quietly put aside. This year, AI apps are helping New Year’s resolutions actually get done. On December 25, Lingguang, the personal AI agent under Ant Group, launched its “AI Wish” campaign: from now until January 3, 2027, users can make a New Year’s wish in the Lingguang App, and the AI will turn it into a plan they can carry with them. It proactively follows up, syncs progress, and lets users review and adjust anytime. Making a wish also enters users into a prize draw, with 2 million “wish gifts” available at the same time. On New Year’s Day, there are even more surprise prizes such as iPads, airline tickets, and annual movie passes. Lingguang AI Wish: More Than a Greeting—Turn Wishes into Managed Plans Update the Lingguang App to the latest version, then tap “Make a Wish” from the home page or chat entry to enter the campaign. Users can choose a wish card template or write down their New Year’s wish manually and submit it to Lingguang. (Lingguang App launches its New Year wish campaign) After a wish is submitted, Lingguang will proactively follow up. Through continuous interaction, it understands your current situation and breaks a wish slogan into specific items that can be managed and moved forward. You can check progress at any time, tell it directly when things change, and the plan can be dynamically updated and continuously followed up.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33110</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1225/6393379326821485247333701.png" length="0" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 03:03:30 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Google resets Gemini quota in Antigravity on Christmas Eve; weekly refresh time remains unchanged</title>
+      <link>https://news.aibase.com/news/33109</link>
+      <description>On the afternoon of Christmas Eve, December 24, 2026, Google reset the Antigravity project's Gemini quota as a holiday gift. Google adjusted the reset mechanism so this extra refresh would not affect the existing weekly reset cycle; if a user's quota was originally scheduled to reset in a few days, it would still happen as planned. When the feature is active, a Christmas hat icon will appear in the upper-left corner of the prompt box; clicking it displays the message "Holiday reset, provided free by us." The day before, the team published its 2026 Year in Review , disclosing that since its launch on November 18, 2025, it had been running for 401 days, shipping 304 products over 44 weeks and maintaining 32 consecutive weeks of delivery. Highlights included the launch of Google Antigravity 2.0 on May 19, the IDE extension on August 20, Gemini Carbon and /swarm on November 10, MCP apps on November 24, and its launch on Android and iOS on December 21. Meanwhile, Google updated its Play Store page , stating that the mobile app is not yet available in the European Economic Area, the United Kingdom, or Switzerland, and that regional expansion is underway. Frequent iterations combined with phased quota releases reflect the practical pace at which AI tools balance retention operations and compliance progress at the year-end.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33109</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1225/6393379177907219445458385.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 02:36:26 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Voice Lets AI Play Fortnite on Your Behalf, Epic's Emergency Ban Sparks Controversy</title>
+      <link>https://news.aibase.com/news/33108</link>
+      <description>Epic Games, the developer of Fortnite, recently issued a statement on social media explicitly warning players not to use AI to compete against other players on public islands, and accounts that violate the rule may face bans. The announcement quickly sparked discussion among players, and many are curious about the boundaries of AI in competitive settings. Streamers Test Voice Control, but AI Still Reacts Slowly The matter stems from OpenAI's previously launched Skydive feature, which can monitor the screen and automatically operate the keyboard and mouse based on voice commands. Two streamers, Lacy and StableRonaldo, then used it to battle in Creative mode, with StableRonaldo ultimately winning 3-0. In practice, however, AI responds somewhat slowly to high-frequency commands such as shooting, and it is still far from being able to handle fast-paced combat. At this stage, this type of gameplay remains more of a stunt and testing exercise. Classified as Cheating but with Exceptions, Raising Double-Standard Questions In its announcement, Epic treats using AI in public matches as cheating, on par with using hacks, but at the same time acknowledges its legitimate use during development, such as helping creators test unreleased islands. Because CEO Tim Sweeney has long supported using AI to speed up development and emphasized that creativity should be led by humans, many netizens joked that the statement has a distinct "only officials are allowed to use AI" flavor.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33108</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202308091546526783_2.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 02:17:57 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Originally Scheduled Grok 4.9 Moved Up and Changed to Grok 4.8; Musk Adjusts Grok Release Plan</title>
+      <link>https://news.aibase.com/news/33107</link>
+      <description>Musk announced on X that he is adjusting the Grok 4.8 release plan, switching to a 1.8 trillion-parameter looped model to replace the originally planned 1.7 trillion-parameter non-looped model. This adjustment comes after the looped version significantly outperformed the original plan in real-world testing, and it has now entered the reinforcement learning stage. From Three Teasers in a Row to Jumping the Queue Early Previously, Musk teased that Grok 4.8 would take the 1.7 trillion-parameter non-looped route and said its performance had already surpassed a 2.5 trillion-parameter version. He also revealed that SpaceXSI was training a 1.8 trillion-parameter looped model, originally scheduled to debut as Grok 4.9 in a few weeks. Now, the official decision is to merge it directly into the Grok 4.8 lineup, and its performance is still steadily climbing. Under the latest plan, at least one test version will be released shortly after Christmas for the public to try. Repeated Reasoning Through the Same Layers: Small Size Approaches Larger Scale The so-called looped model corresponds to a looped Transformer architecture. Its core approach is to make the same set of network layers execute repeatedly for multiple rounds in a single forward pass. It does not add extra parameters, but it can increase the effective computational depth. Ordinary models usually have independent weights for each layer, whereas a looped structure lets data pass repeatedly through the same set of weights to refine the output, similar to thinking carefully before speaking. This reuse mechanism is expected to approach the reasoning performance of much larger systems at a relatively restrained scale.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33107</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202311060852081809_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 01:59:37 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Originally Scheduled Grok 4.9 Becomes Grok 4.8 Ahead of Schedule; Musk Announces New 1.8 Trillion-Parameter Model to Be Tested Soon</title>
+      <link>https://news.aibase.com/news/33106</link>
+      <description>On December 25, Elon Musk announced on X an adjustment to the Grok 4.8 model release plan, changing the originally planned 1.7-trillion-parameter non-looped model to a 1.8-trillion-parameter Looped Model. The new model has now entered the reinforcement learning (RL) stage, and its performance is still improving. It is planned to launch at least one test version shortly after Christmas. According to a previous report on December 18, Musk had teased that Grok would release three models in succession. Among them, Grok 4.8 was originally planned to use a 1.7-trillion-parameter non-looped architecture and was called xAI's most powerful model to date. At the same time, Musk also revealed that SpaceXSI was training a 1.8-trillion-parameter looped version of Grok, which was expected to be released under the name Grok 4.9 within the next 3 to 4 weeks after completing reinforcement learning training. This adjustment means that the looped version will be released earlier under the Grok 4.8 name. From a technical architecture perspective, the Looped Model uses a Loop Transformer design, in which the same set of Transformer layers is executed repeatedly for multiple rounds during a single forward pass. Unlike a standard Transformer, where each layer uses independent weights, this architecture increases the effective computational depth by sharing weights and repeatedly processing data. It improves the model's computational capability without requiring a proportional increase in parameters, potentially enabling stronger reasoning performance with a relatively compact parameter size. This adjustment also reflects that xAI is exploring ways to improve computational efficiency through model architecture innovation, rather than relying solely on scaling parameter size.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33106</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202403290922581712_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 01:43:26 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Dutch court orders Meta to stop selling smart glasses over alleged GDPR privacy violations</title>
+      <link>https://news.aibase.com/news/33105</link>
+      <description>A court in the Netherlands has recently ruled that Meta must immediately stop selling its smart glasses in the Netherlands and stop processing recordings of Dutch residents or using such data to train artificial intelligence models. The court found that Meta had failed to establish adequate privacy protection mechanisms, and that its handling of camera footage violated the European Union’s General Data Protection Regulation (GDPR). Under the ruling, Meta must complete the required changes by January 18. If it fails to comply by then, it will face a fine of 100,000 euros (about $107,000) per day, up to a cumulative maximum of 10 million euros. The penalty applies only to Meta and does not involve its eyewear manufacturing partner Luxottica. The judge noted that Meta’s smart glasses allow wearers to film people around them without those people’s knowledge or consent, and that the recording indicator light (LED) on the device is not enough to constitute an effective privacy protection measure. In addition, the glasses’ relatively discreet design shifts to the public the responsibility of determining whether a device has smart recording capabilities, affecting other people’s privacy and safety in public places. The lawsuit was driven by organizations including the Dutch Consumers’ Association Consumentenbond, the rights organizations Offlimits and The Firewall. Erik Smit, chair of The Firewall, said that private companies should not secretly promote a surveillance society, and called on policymakers to ban wearable devices with covert surveillance capabilities. This ruling highlights the regulatory pressure facing AI smart hardware in privacy protection, data collection, and model training, and may also affect the smart glasses industry’s product design and commercialization process in the European market.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33105</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202605060956253111_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 01:23:02 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Reportedly, Anthropic Aggressively Scanned Over 2.12 Million Books by Dismantling and Scanning Them, Bringing the Data Anxiety Behind Claude to the Surface</title>
+      <link>https://news.aibase.com/news/33104</link>
+      <description>According to media reports citing public court documents and international shipping records, Anthropic, the AI company behind Claude , is making large-scale purchases of physical books through third-party organizations in Japan, South Korea, and other places. The total weight exceeds 850,000 kilograms (about 851 metric tons), which, at an estimated 400 grams per book, equals more than 2.12 million copies. The operation is internally codenamed "Project Panama." Its purchasing scope covers common books, used books, niche professional works, and out-of-print books. After the books arrive in the United States, industrial equipment will cut off their spines, separate the pages, and scan them at high speed into digital corpora for model training; the original physical books will then be destroyed. This strategy reflects both the structural bottleneck in training data for large models and a shift toward compliance. As generative content accounts for a growing share of the internet, physical books published before 2022 have become a high-purity data source in the eyes of organizations because they naturally contain no AI-generated text. Before this, Anthropic had just faced a class-action lawsuit from authors over downloading books from pirate websites and reached a settlement for $1.5 billion. Its pivot to buying books outright and then carrying out "destructive scanning" is related to an earlier ruling by a U.S. federal court in California that scanning legally purchased books and destroying the originals can constitute fair use. While this move eases pressure over copyright and data contamination, it also pushes the cost boundaries and ethical controversies of acquiring training data further into the offline supply chain.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33104</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202605070947057219_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 01:11:14 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Singapore healthcare system suspected of being hit by AI attack, data of about 1.1 million people leaked</title>
+      <link>https://news.aibase.com/news/33102</link>
+      <description>Singapore's National Healthcare Group and Synapxe, the IT service provider for the public healthcare system, issued a joint statement disclosing a data breach affecting about 1.1 million people. Relevant authorities discovered anomalies while investigating cybersecurity threats. The affected accounts have now been disabled, and the related customer experience survey service has been temporarily taken offline. Investigation Uncovers Earlier Intrusions; Medical Records and Financial Data Unaffected The attackers initially gained access through a feedback survey application used to manage patient and resident interactions. Retrospective logs show they breached the customer relationship management (CRM) system three times in August and September this year. The leaked information includes names, contact details, national registration identity card (NRIC) numbers, ages, and administrative codes related to chronic diseases. Officials stressed that the CRM system involved is hosted on an external cloud and is isolated from the systems that store medical records and financial data. Therefore, patients' medical records and financial information were not involved in this incident. Low-Barrier AI Tilts the Attack-Defense Balance; Officials Plan to Use AI for Penetration Testing Singapore's Minister for Health Ong Ye Kung pointed out that investigators believe the attackers may have used AI tools to carry out the attack and combined application vulnerabilities with session key abuse to conceal their tracks. This made anomalous behavior, which was already difficult to distinguish from normal access, even more stealthy. Ong warned that defenses that once took multiple parties months of collaboration to build can now potentially be breached with AI tools that ordinary people can access. To this end, Singapore's Ministry of Health plans to increase the frequency of security updates and introduce AI to conduct penetration testing to strengthen protections.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33102</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202304201630340129_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 00:56:29 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Sources say Wu Yonghui, core head of ByteDance's Seed large model team, will leave</title>
+      <link>https://news.aibase.com/news/33101</link>
+      <description>On December 24, media reports said that Wu Yonghui, head of ByteDance's core large-model team Seed and former vice president of research at Google DeepMind , will leave the company and return to Silicon Valley for personal and family reasons. As of press time, ByteDance had not responded. It is reported that Wu Yonghui worked at Google for nearly 17 years and was involved in neural machine translation, RankBrain, and Gemini R&amp;D. In February 2025, he joined ByteDance as head of foundational research for Seed and reported directly to CEO Liang Rubo. In October of the same year, following the integration of AI Lab and adjustments to reporting lines, he became a core figure regarded by the outside world as the top R&amp;D leader. Earlier, in October, Huang Wenhao, who had served as co-founder and vice president of algorithms at 01.AI and was head of Seed model evaluation, was also reported to have left. On December 8, ByteDance pushed forward organizational restructuring to strengthen its AI business, with Liang Rubo concurrently serving as head of Seed Model. Wu Yonghui, Xiang Liang, Shi Guang, Zhu Wenjia and others reported to him; Volcano Engine President Tan Dai reported to Liang Rubo and dotted-line reported to Zhang Lidong and Shou Zi Chew. This change comes at a window of accelerating commercialization. As of November 2026, ByteDance's large-model ARR exceeded RMB 50 billion; as of December, Doubao's average daily token usage increased sixfold year-on-year to 400 trillion, and AI has been elevated to one of its three core businesses. Over the past year, nearly 70 people left the Seed foundation model team, nearly 30 of them went to other big tech companies, and more than 30 AI companies founded by former employees have also completed fundraising, creating competition. Leading teams are seeking a balance between large-scale monetization and the turnover of top research leaders, which may test big tech companies' future organizational coordination and technology iteration efficiency.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33101</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/202612171540413576_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 00:56:25 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>OpenAI to Build an AI Transformation Academy, Hiring a Principal with Annual Salary Over $400,000</title>
+      <link>https://news.aibase.com/news/33100</link>
+      <description>According to tech outlet Business Insider, OpenAI released a job posting this week, announcing that it is building an AI transformation academy and publicly recruiting a global head for it. This move shows that large-model companies are shifting their focus from merely competing on parameters to helping organizations actually use AI well. High pay, no sales quota, aimed at executives and cross-border research The role is based in San Francisco and sits within the Technical Success team. It offers a maximum annual salary of $405,000, or about 2.709 million yuan, plus equity incentives. Notably, the position does not carry a sales quota and leans more toward academic and strategic coordination. The job requires candidates to have a strong academic background and experience teaching corporate executives and senior leaders. The future head will need to build teaching hubs, bring together internal and external instructors, design courses that can be flexibly tailored by industry and country, and work with academic partners in Europe, the U.S., and Asia-Pacific to advance research. Focus on training “AI adoption enablers,” expanding into the public sector One of the academy’s core tasks is to train AI integrators inside companies—practical bridges who bring AI tools into colleagues’ daily workflows. Rather than stopping at concept demos, these roles are more decisive in whether technology can be turned into productivity. In terms of positioning, OpenAI hopes to extend this transformation experience to governments, school systems, healthcare institutions, and businesses. As AI moves into deeper waters, how to reduce resistance to organizational change is becoming key to the next round of competition.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33100</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://pic.chinaz.com/picmap/thumb/202604171707346148_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 00:55:38 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
     <item>
       <title>Jony Ive-Led AI Hardware Is Heading to Physical Stores! OpenAI Prepares Its Own Experience Space</title>
       <link>https://news.aibase.com/news/33099</link>
@@ -1023,186 +1202,6 @@
       <category>aibase_news</category>
       <enclosure url="https://pic.chinaz.com/picmap/thumb/201912192146022158_1.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 16 Dec 2026 03:25:37 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Liang Rubo: Seedance video generation accounts for only 1.4% of ByteDance's inference tokens, with a single-chip cost of $30</title>
-      <link>https://news.aibase.com/news/32926</link>
-      <description>On the morning of December 16, at the 2026 Volcano Engine FORCE Conference, Liang Rubo, co-founder and CEO of ByteDance, shared the company's latest progress in video generation compute efficiency, research collaboration, and AI safety. Addressing the compute demands of video generation models, Liang noted that because video generation models have a different architecture from language models, Seedance does not need to rely on high-bandwidth memory (HBM) when generating videos. ByteDance repurposed chips that had been designed five years ago for search and recommendation workloads and, after integrating and interconnecting them, used them for video generation, keeping the cost per chip at $30. Currently, ByteDance's high-performance compute remains mainly focused on scaling large language models. On token consumption efficiency, Liang said video generation has the characteristic of "generate once, consume many times," so it does not require repeated generation and therefore has an advantage in overall inference token consumption. Video generation accounts for only 1.4% of all ByteDance inference tokens. In addition, ByteDance launched the Seed STEM Scientist Program this year, inviting 100 scholars in fields such as mathematics, physics, chemistry, materials science, and astronomy to collaborate with the Seed team, with the company providing compute and model support. On AI safety, ByteDance has established a Safety &amp; Alignment team and has productized and externally offered capabilities such as agent safety. As compute costs for large model training and inference continue to draw attention, lowering the barrier to multimodal inference through heterogeneous compute scheduling and the redevelopment of old specialized chips may offer a reference for the industry as it explores cost-effective AI infrastructure.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32926</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201907230908107122_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 03:22:09 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Google Releases Next-Generation Professional Decision Model Gemini Decision2: Skips Token-by-Token Generation to Directly Give Probabilities</title>
-      <link>https://news.aibase.com/news/32925</link>
-      <description>On December 15 local time, Google officially released its new-generation professional decision model, Gemini Decision2 , improving judgment accuracy and response speed while maintaining the original pricing. Its score on the Artificial Intelligence Decision Index (AIDI) rose from 66 in the previous generation to 79, and end-to-end API latency dropped to 120–170 milliseconds. Pricing remains $0.10 per million input tokens, with output tokens free. Since launching the Gemini Decisions API last month, more than 30 billion decisions have been completed across Google internally and externally. It is now available on Google AI Studio (including a free prototype/beta version) and in public preview on Google Cloud , and is integrated with platforms including OpenRouter , LangChain , Vercel , LiteLLM , Pydantic AI, Pipecat, LiveKit, and OpenCode, as well as Python, JavaScript, and REST interfaces. Existing code can be migrated to gemini-decision-2 . Unlike general-purpose models that generate text word by word, Gemini Decision2 is optimized for yes/no judgments, multiple-choice, and scoring tasks, and can directly output option probability scores, with a context window of up to 256K tokens. Developers can ask hundreds of questions about the same input in a single request; shared input is billed only once, and there is no extra charge for thinking tokens. The model improves on long context, visual grounding, video understanding, and benchmarks such as AA-Omniscience-Decision and MMLU-Pro. Official demos show that it can scan 100 PDF contracts in 1 second and locate missing signatures (97 signed, 3 unsigned), complete 2,330 video decisions in 9.7 seconds (identifying 10 red cars), and support directly analyzing call audio to complete department routing and parallel multimodal invocation. Currently, the YouTube recommendation system already uses it to evaluate content quality signals, while the Google Shopping retrieval team consolidates more than 10 preferences into a single judgment to screen for cost-effective offers. Early enterprise customers have used it for document compliance review, customer service quality inspection, and engineering defect grading. As AI deployment extends to high-frequency areas such as classification, filtering, review, and routing, low-latency, cost-predictable specialized decision models are expected to become a foundational component of agent workflows.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32925</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1216/6393301373432705321933825.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 02:29:04 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Microsoft Copilot Weekly Active Business Users Surpass 80 Million, Doubling Year-over-Year</title>
-      <link>https://news.aibase.com/news/32924</link>
-      <description>Bloomberg reported on December 16 that the number of weekly active business users of Microsoft 's AI assistant Copilot has surpassed 80 million, more than doubling from the same period last year. The figure was disclosed by Microsoft Executive Vice President Jacob Andreou at an internal meeting held this Tuesday. He also noted that Copilot's user retention rate and the quality of the assistant's responses have both improved. In terms of how the metric is defined, "weekly active business users" includes both free and paid users; looking at paid scale alone, public information shows that as of June this year, Copilot had more than 30 million paid users. Andreou acknowledged that Copilot had previously faced considerable reputational pressure from customers and the media, but as the product continued to iterate, and based on feedback from this November's Ignite 2026 conference, external assessments have "almost completely reversed," though the team still faces a great deal of improvement work. Microsoft CEO Satya Nadella also said at the meeting that outside perceptions of Copilot have shifted significantly over the past few months. Against the backdrop of accelerating adoption of commercial and enterprise-grade AI assistants, doubling weekly active usage and improved interaction quality reflect Microsoft's progress in commercial scenarios. However, the conversion efficiency between free and paid users, continued refinement of the product experience, and the long-term maintenance of external expectations remain key areas to watch in assessing the depth of its commercialization going forward.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32924</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202602270950033335_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 01:59:41 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Native Client Dual-Architecture Launch, Meta Agent Muse Lands on Windows Platform</title>
-      <link>https://news.aibase.com/news/32923</link>
-      <description>Meta recently launched a native Windows client for its AI agent Muse, and users can now download and use it through the Microsoft Store. This launch fulfills a promise Meta made in October this year and continues the cross-platform pace set by the release of the Mac version in September. Native experience supports both architectures, computer operation permission is optional The new client takes the form of a full native Windows application rather than a progressive web app, and is compatible with both x64 and ARM64 architecture devices. Users can choose whether to grant it permission to operate their computer as needed, and this permission is not mandatory. User scale exceeds 10 million, desktop agent competition heats up Meta disclosed in October that more than 10 million people had created Muse agents, showing strong market interest. As Muse completes its Windows desktop offering, competitors such as OpenAI, Anthropic, and Google have also successively launched Windows desktop applications for their own AI chatbots, further intensifying competition in desktop agents.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32923</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1216/6393301186783996516076843.png" length="0" type="image/png"/>
-      <pubDate>Wed, 16 Dec 2026 01:58:01 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Fifth Outage in Half a Month: DeepSeek Web Chat Service Briefly Interrupted Again</title>
-      <link>https://news.aibase.com/news/32922</link>
-      <description>DeepSeek's web chat service experienced another partial outage on December 15. According to the official status page, the outage lasted 14 minutes. The issue has now been resolved, and service has returned to normal. According to media tallies, this was DeepSeek's fifth service failure in the last 15 days. As of the time of publication, DeepSeek had not yet announced the specific cause of this outage. Previously, from late November to early December, DeepSeek also issued several service anomaly notices involving issues such as web service outages and API performance degradation, but it did not provide detailed explanations for the causes in any of them. Repeated service anomalies in a short period reflect the challenges AI platforms still face in coping with user traffic growth, scheduling model inference resources, and maintaining infrastructure stability. As AI applications scale up, service availability and failure recovery capabilities are also becoming important metrics for measuring the competitiveness of large model platforms.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32922</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/202502051558207045_2.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 01:57:10 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Native Client Dual-Architecture Launches, Meta Agent Muse Lands on Windows Platform</title>
-      <link>https://news.aibase.com/news/32921</link>
-      <description>Meta has recently launched a native Windows client for its AI agent Muse, and users can now download and use it through the Microsoft Store. This launch fulfills a promise Meta made in October this year and continues the cross-platform pace set by the September release of the Mac version. Native experience supports dual architectures, with optional computer control permission The new client takes the form of a full native Windows app rather than a progressive web app, and it is compatible with both x64 and ARM64 devices. Users can choose whether to grant it permission to control their computer; this permission is not mandatory. User base tops 10 million as the desktop agent race heats up Meta disclosed in October that more than 10 million people had created Muse agents, showing strong market interest. As Muse now completes its Windows desktop offering, competitors such as OpenAI, Anthropic, and Google have also successively launched Windows desktop apps for their own AI chatbots, further intensifying competition among desktop agents.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32921</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/202605060956253111_0.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 01:52:10 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Can AI email now send emails on its own to ask about availability? ChatGPT dotmail gets a proactive outreach upgrade</title>
-      <link>https://news.aibase.com/news/32916</link>
-      <description>OpenAI engineers recently announced an upgrade to dotmail, allowing the ChatGPT dot agent to proactively send emails to others based on user needs. Previously, dotmail mainly assigned the agent a dedicated email address, making it easy for users to send tasks, forward messages, or add it to email conversations. Now it can finally take the key step of “sending the first email.” No More Manual Forwarding—Follow-up Communication Fully Managed In the past, if the agent needed to communicate with outside parties, users often had to send the first email themselves and then manually forward the other party’s replies to dot, which made the process somewhat cumbersome. After the upgrade, users only need to state their request in one sentence—for example, asking dot to contact multiple restaurants at once to check whether they have availability for 12 people on Friday night—and the agent can send the first email directly and handle the follow-up back-and-forth communication on its own. Default CC Keeps a Record; First Rollout Covers Pro and Business Users Under the default setup, when dot sends an email, it first introduces itself to the recipient and CCs the user, which keeps communication transparent and makes it easy for users to track progress at any time. According to the official announcement, beyond making reservations and organizing gatherings, this capability can also be used to contact suppliers or coordinate team activities. It is currently being gradually rolled out to ChatGPT Pro and Business users; some accounts may first receive an email address and later get access to proactive email sending.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32916</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1216/6393300868783595025768573.png" length="0" type="image/png"/>
-      <pubDate>Wed, 16 Dec 2026 01:04:58 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Alibaba releases real-time video generation world model HappyOyster 1.5: instruction response in as little as 1 second</title>
-      <link>https://news.aibase.com/news/32912</link>
-      <description>On December 15, Alibaba ATH announced the launch of HappyOyster 1.5, a new-generation real-time video generation world model. Officially positioned as "the world's first proactive, real-time interactive open-world model," its core upgrades focus on three major areas: long-horizon visual quality and dynamic performance, real-time text instruction control, and 3D-enhanced spatiotemporal memory. Compared with the passive process of traditional text-to-video, where users "enter a prompt, wait for rendering, and get a finished video," world models emphasize continuous intervention during generation to change the direction of the world. HappyOyster 1.5 is now available to try on its official website. Supports 720p Generation for Over 3 Minutes, with More Stable Visual Quality HappyOyster 1.5 has been optimized for flickering and texture drift in long-horizon generation, supports resolution up to 720p, and can generate continuously for more than 3 minutes. The model delivers more natural lighting, materials, and motion in realistic scenes, while stylized videos can also maintain the style of the first frame more consistently. Real-Time Text Control, Enhanced Spatial Memory Version 1.5 adds real-time text instruction control. In addition to movement and viewpoint control, users can also use text to guide character actions and edit scenes. The model updates action suggestions as the visuals change, with response from instruction input to on-screen action in as little as 1 second. At the same time, the model introduces "3D-enhanced spatiotemporal memory," which more stably preserves scene layout and subject identity when the camera turns back or a subject re-enters the frame. Version 1.0 of the series was released in April this year and was developed by the Alibaba ATH Innovation Business Unit team, which is the same team behind "HappyHorse."</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32912</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393295403365180487805986.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 09:54:04 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Meituan launches AI browser Tabbit 2.0, named Yewen</title>
-      <link>https://news.aibase.com/news/32909</link>
-      <description>On December 15, Meituan officially launched version 2.0 of its AI browser Tabbit and simultaneously introduced its Chinese name "Yewen." This update extends the AI execution environment from the cloud to local devices, launching "Local Task Mode" and the "Miaoyong" app-building feature, driving AI browsers from simple conversational Q&amp;A toward executing complex local tasks.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32909</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393294681657325307895621.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 07:53:51 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>ByteDance Releases Seed3D3.0: Adds Multi-View Reference and Part-Level Refinement</title>
-      <link>https://news.aibase.com/news/32908</link>
-      <description>ByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as physical simulation and industrial design, it supports up to 4K geometry resolution and 8K texture resolution, adds multi-view reference generation and part-level refinement capabilities, and is now available on Dreamina, with API services to follow on Volcano Engine. For geometry, the model offers five precision levels—Low, Medium, High, XHigh, and Ultra—with processing times ranging from tens of seconds to several minutes. Medium reaches the level of Seed3D2.0, while Ultra supports 4K-level geometry and enhances text and embossed detailing, making it suitable for 3D printing; it supports input of 1–6 multi-view reference images. Textures come in two resolution tiers, 4K and 8K, also support multi-view references, and can output physically plausible PBR materials, including base color, metallic, and roughness maps. At the part level, it adds reference-image semantic part planning during the segmentation stage, improving completion quality in occluded areas; refinement can cover all parts or only selected parts, leaving unselected parts unchanged, and parts retain their original relative coordinates for in-place reassembly. Results from one-by-one comparisons by 120 professional reviewers with 3D modeling experience against five mainstream 3D generation models show that Seed3D3.0 achieved higher preference rates in all three categories: geometry generation, texture and materials, and part segmentation. After configuring physical properties such as mass, friction coefficient, collision bodies, and joints in collaboration with an Agent, the generated content can be converted into simulation-ready assets. In a demo, a dual-arm robot completed operations such as lifting a cloth, opening a door to take a bowl, and unscrewing a cap to pour water. The company said the model is currently better at high-poly models with rich geometric detail, and still needs optimization in low-poly generation and details such as faces, fingers, and extremely small text. Native low-poly generation and geometry editing features are in progress. In the future, it will explore deep collaboration with Agents to provide reusable 3D content infrastructure for physical simulation and embodied intelligence.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32908</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201906242208064335_2.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 06:29:53 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Jimeng AI Launches Kling 4.5 Preview: ByteDance and Kuaishou Further Deepen Model Collaboration</title>
-      <link>https://news.aibase.com/news/32907</link>
-      <description>Jimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its earlier introduction of Alibaba's HappyWan, ByteDance has once again incorporated a competitor's product at the model level, drawing industry attention. Kling 4.5 Preview was released on the evening of December 14, supporting direct output of videos up to 45 seconds in a single generation, with optimizations for complex prompt understanding, high-speed motion scenes, and subtle character expressions. It also introduced a "sample mode," allowing creators to first generate 480P samples at lower cost to validate their ideas before producing 1080P high-definition final videos. Comprehensive Language Expansion, Membership Pricing Shows Advantages The new model further expanded multilingual dialogue generation capabilities, covering dozens of languages including French and Thai, and added multiple domestic and international dialects and accents. Currently, this preview version is available for Kling members to experience, with some enterprise clients and developers having already obtained API access. The official version will be released subsequently. Domestic individual membership limited-time promotional pricing shows that 480P is as low as 0.11 yuan per second, and 1080P is 0.57 yuan per second. Generating a 45-second video costs a minimum of 4.95 yuan and 25.65 yuan respectively. Compared with publicly available pricing, its domestic 1080P membership promotional price is already less than half of Alibaba HappyWan's standard version API pricing. Competition and Cooperation Advance in Parallel, Ecosystem Boundaries Continue to Expand Although various companies are fiercely competing over video generation model performance and pricing, Jimeng AI is continuously aggregating diverse model resources. As cross-platform integrations continue to be implemented, the competition and cooperation among AI video tools are presenting an increasingly complex landscape.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32907</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393294064182208178592328.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 06:10:55 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>OpenAI Launches Skydive: Real-Time Video Streaming Empowers ChatGPT Computer Operation, Boosting Speed by Over 10x</title>
-      <link>https://news.aibase.com/news/32906</link>
-      <description>OpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it makes computer operation more than 10 times faster. On the OSWorld 2.1 benchmark, Skydive reduced average task completion time from 11 minutes to about 2 minutes while maintaining similar accuracy. Unlike traditional approaches that repeatedly take screenshots, Skydive continuously streams live desktop video to the model and simultaneously receives continuous voice and text input. The model can observe screen changes in real time while performing actions. Response speed is 17 times faster in default mode and up to 26 times faster in the fastest mode. Take Over and Interact at Any Time, with Desktop Annotations to Aid Learning While Skydive is running, users can monitor progress, provide feedback, or retake control of the computer at any time, and can also interact with it through voice commands. It can also display text, drawings, and annotations directly on the desktop, making it easier for users to learn how to use unfamiliar apps. Previously, the macOS version of the Codex desktop app already supported controlling multiple agents in parallel in the background, while Windows agents could previously only run in the foreground and tie up the computer. OpenAI says it is working to bring Skydive to Windows. Tiered Rollout by Subscription, with Shared Usage Limits Currently, Skydive is rolling out to ChatGPT Pro subscribers outside the European Economic Area, the UK, and Switzerland, as well as to Business Premium subscribers worldwide. Only Pro 500 subscribers can use the fastest mode. The feature counts toward existing ChatGPT and Codex usage limits. If all usage is spent on Skydive, the weekly durations are: Pro 100 gets 5 hours, Pro 200 gets 10 hours, Pro 500 gets 25 hours in default mode and 2.7 hours in fastest mode, and Business Premium gets 5 hours.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32906</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393294051798482844743766.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 06:08:51 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Nearly 50 Leading AI Creation Tools Launch on WorkBuddy, Fully Connecting Its One-Stop Workspace</title>
-      <link>https://news.aibase.com/news/32905</link>
-      <description>Tencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories such as comic dramas, short videos, and podcasts, and extending into more than 30 vertical sectors including finance and healthcare. The move is intended to change the inefficient workflow in which creators previously had to switch repeatedly among a dozen software programs and manually assemble plug-ins. According to the official introduction, WorkBuddy's core capability lies in pipeline orchestration: users only need to describe a task in natural language, and the system can feed the output of preceding steps—from topic selection and image generation to final video distribution—directly into the next step, without users having to assemble plug-ins themselves. Within the platform, each tool divides work and collaborates according to its specialty: Flova handles overall workflow coordination, LibTV specializes in video rendering and editing, OiiOii focuses on comic drama production, and Ximalaya Audio Editing AI handles audiobook production; Kaipai can batch-edit hundreds of product-selling videos, while Meitu Design Studio can generate posters with one click. On the data side, the integrated tools have already shown scale effects. LibTV's cumulative usage has exceeded 7 million calls, and Meitu Design Studio has had more than 10,000 users make requests in a single day. WorkBuddy said that the platform is not positioned to replace human creative decisions, but to get the "tools that do the work" ready, allowing creators to focus on expressing their needs. It should be noted that the above data and cases all come from Tencent WorkBuddy's official statements and are promotional in nature; actual results still need to be further observed in specific usage scenarios. As more vertical sectors are integrated, whether the one-stop AI creation workbench can reliably connect complex production workflows remains to be tested by the market.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32905</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393294048298586885446943.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 06:08:15 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Kling Launches Kling 4.5 Preview: 45-Second Direct Output and 16,000-Word Prompts Empower Storytelling</title>
-      <link>https://news.aibase.com/news/32904</link>
-      <description>Kling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, with support for both MCP and CLI calls. This preview version supports generating videos up to 45 seconds long in a single run and raises the text input limit to 16,000 tokens. It can coordinate shot order, visual characteristics, character actions, and narrative pacing at the same time, and will automatically fill in unspecified details while staying aligned with the creative intent. In terms of visual performance, Kling 4.5 Preview strengthens stability in high-speed motion, complex camera movements, and multi-shot transitions, while character eye contact, expressions, and scene interactions are also more nuanced. At the same time, the model adds a 480p sample mode, making it easier for creators to validate ideas at low cost before generating 1080p final cuts. Enterprise users can also use "Precision Mode" via API for fine-grained control over storyboards and narrative. Audio-Visual Synergy Upgraded, Languages and Dialects Greatly Expanded Kling 4.5 Preview has been comprehensively enhanced in dialogue, music, and ambient sound effects, supporting more natural tone expression, better lip sync, and music storytelling with a sense of spatial depth. In terms of language capabilities, the model adds 18 languages on top of the original lineup, including French, Arabic, Italian, and Thai, and also covers multiple dialects and accents such as Cantonese-accented Mandarin, Sichuan-Chongqing Mandarin, Chongqing dialect, Hokkien, and Shanghainese. Preview Version Continues to Iterate, Pricing Also Announced Kling AI says the currently launched Kling 4.5 Preview is still being continuously optimized, and the official version will further expand audio-visual styles and creative freedom. According to official information, in the member experience, 480p pricing starts as low as RMB 0.11 per second, and 1080p pricing starts as low as RMB 0.57 per second.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32904</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393293175078742294399496.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 03:42:44 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Bailing Ling-3.2-flash Ranks in the First Tier of AA Open-Source Models, Continuing the "Intelligence-Efficiency Ratio" Approach</title>
-      <link>https://news.aibase.com/news/32902</link>
-      <description>On December 15, Zhou Jun, head of the Bailing large model, said that Ling-3.2-flash scored 33 in Artificial Analysis's open-source model evaluation, placing it in the top tier of open-source models worldwide and first among mainstream Flash models. Ling-3.2-flash uses a MoE architecture, with 560B total parameters, 25B activated parameters, and support for a 1M context. Zhou Jun said that intelligence efficiency is a long-term technical direction for Bailing. This idea was established from the beginning of the model architecture design: through technologies such as hybrid linear attention and highly sparse MoE, it reduces the model's computational overhead while balancing performance and deployment efficiency. At the same time, from day one, the model has been built for real-world scenarios such as Alipay and Ant Afu, measuring capability by task completion rate and final delivery quality rather than just whether a single-turn answer is correct. It is understood that the Bailing series models cover multiple sizes, including 0.5B, 10B, 124B, and 560B. "Only by giving every task 'just the right amount of intelligence' can the system achieve optimal intelligence efficiency," Zhou Jun said. He said that Bailing pursues "system-level Right Sizing," with every model tier seeking the highest delivery for the same investment, moving into real-world scenarios with higher ROI.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32902</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1215/6393293022392647731173383.png" length="0" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 03:17:18 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>

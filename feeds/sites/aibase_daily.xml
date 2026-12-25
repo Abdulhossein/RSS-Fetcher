@@ -7,7 +7,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:04:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:55:26 +0000</lastBuildDate>
+    <item>
+      <title>AI Daily: Zhipu Open-Sources GLM-5.4; Ant Lingguang Launches AI Wishing; OpenAI to Build an AI Transformation Academy</title>
+      <link>https://news.aibase.com/daily/33121</link>
+      <description>Welcome to the 【AI Daily】 section! This is your daily guide to exploring the world of artificial intelligence. Every day, we bring you hot topics in AI, focus on developers, and help you understand technology trends and innovative AI product applications. Fresh AI products Click to learn more : https://app.aibase.com/zh 1. Zhipu AI open-sources GLM-5.4 with 754 billion parameters Zhipu has opened the full weights of GLM-5.4, lowering the barrier to accessing frontier models. Its recurrent architecture and sparse attention design have the potential to rival models with larger parameter counts, but overthinking and relatively high token consumption still require collaborative optimization from the community. 【AiBase Summary:】 🔓 Open full weights, supports deployment, fine-tuning, and commercial use 🔁 Recurrent reuse of 28 layers, equivalent depth of 106 layers, 754 billion parameters ⚡ Already adapted to mainstream frameworks; quantized version reduced by 45.5%; overthinking remains to be solved 【AiBase Summary:】 🔓 Open full weights, supports deployment, fine-tuning, and commercial use 🔁 Recurrent reuse of 28 layers, equivalent depth of 106 layers, 754 billion parameters ⚡ Already adapted to mainstream frameworks; quantized version reduced by 45.5%; overthinking remains to be solved 2. Ant Lingguang launches “AI Wishing”; personal agent hosting service rolls out to the public Ant Lingguang upgrades New Year wishes into hostable long-term plans, leveraging long-term memory and dynamic adjustments to deliver personalized proactive follow-ups. This is a typical case of personal agents evolving from responsive tools to proactive affairs managers, balancing ritual and execution, but it needs to continuously balance proactive service with the boundaries of user decision-making.</description>
+      <guid isPermaLink="true">https://news.aibase.com/daily/33121</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_daily</category>
+      <pubDate>Fri, 25 Dec 2026 08:22:32 +0000</pubDate>
+      <dc:creator>站长之家</dc:creator>
+    </item>
     <item>
       <title>AI Daily: Tencent Hunyuan releases Hy Image3.5; HappyWan launches 4K mode; Meta releases Muse Video 2</title>
       <link>https://news.aibase.com/daily/32965</link>
@@ -1194,18 +1205,6 @@
       <category>aibase_daily</category>
       <enclosure url="https://upload.chinaz.com/2026/0617/6391728452006140479070987.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 17 Jun 2026 08:35:37 +0000</pubDate>
-      <dc:creator>站长之家</dc:creator>
-    </item>
-    <item>
-      <title>AI Daily: ByteDance Launches Seedance 2.0 Mini; Kimi 2.7 Code High-Speed Version Large Model Officially Launched; DeepSeek Completes Over $7 Billion First Round of Funding</title>
-      <link>https://news.aibase.com/daily/28958</link>
-      <description>Welcome to the "AI Daily" section! This is your guide to exploring the world of artificial intelligence every day. Every day, we present you with the latest content in the AI field, focusing on developers, helping you understand technology trends and learn about innovative AI product applications. Fresh AI products Click to learn more : https://app.aibase.com/zh 1. Cost per second cut in half, ByteDance launches Seedance 2.0 Mini video generation model ByteDance's火山引擎 (Volc Engine) launched the Seedance 2.0 Mini video generation model, which is known for its high cost-effectiveness, improving production efficiency and reducing enterprise costs, suitable for scenarios such as e-commerce and marketing content production. 【AiBase Summary:】 🚀 Seedance 2.0 Mini improves video generation speed, twice as fast as the standard fast version. 💰 The cost of generating a second of video is reduced to 0.5 yuan, significantly cutting enterprise costs. 💡 Suitable for high-frequency, large-volume video generation needs, empowering e-commerce and marketing content production. 【AiBase Summary:】 🚀 Seedance 2.0 Mini improves video generation speed, twice as fast as the standard fast version. 💰 The cost of generating a second of video is reduced to 0.5 yuan, significantly cutting enterprise costs. 💡 Suitable for high-frequency, large-volume video generation needs, empowering e-commerce and marketing content production. 2. Output speed increased six times, Moonshot officially launched Kimi 2.7 Code high-speed version of the large model Moonshot released the Kimi 2.7 Code high-speed version, which has an output speed 5 to 6 times faster than the regular version, significantly improving code writing efficiency. In specific scenarios, it can reach up to 260 Token/s, and the price is only twice that of the regular version. 【AiBase Summary:】 🚀 Output speed increased to 5 to 6 times faster than the regular version, significantly improving development efficiency. 💰 The high-speed version API costs only twice that of the regular version, offering high cost-effectiveness. ⚙️ To use the high-speed version, you need to enable the thinking mode; otherwise, it will revert to the K2.6 version. 【AiBase Summary:】 🚀 Output speed increased to 5 to 6 times faster than the regular version, significantly improving development efficiency. 💰 The high-speed version API costs only twice that of the regular version, offering high cost-effectiveness. ⚙️ To use the high-speed version, you need to enable...</description>
-      <guid isPermaLink="true">https://news.aibase.com/daily/28958</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_daily</category>
-      <enclosure url="https://upload.chinaz.com/2026/0616/6391720212618547446569824.png" length="0" type="image/png"/>
-      <pubDate>Tue, 16 Jun 2026 08:42:38 +0000</pubDate>
       <dc:creator>站长之家</dc:creator>
     </item>
   </channel>
