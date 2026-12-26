@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:56:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:26:51 +0000</lastBuildDate>
+    <item>
+      <title>Devin Launches iOS Mobile App, So You Can Code Without Being Tied to a Computer</title>
+      <link>https://news.aibase.com/news/33120</link>
+      <description>According to TechCrunch, AI lab Cognition has officially brought its coding assistant Devin to iPhone and iPad, letting developers start tasks, receive alerts, and review and merge code right on their phones. This is not just another entry point; it also reflects how the division of labor between humans and machines is evolving toward cloud orchestration. Cloud Takes Over Execution, Voice and Android Follow After users start a session on iOS, the actual coding is continuously carried out by cloud-based Devin, and it does not stop even if the app is closed. A push notification is sent when a decision needs to be made. The app also supports real-time voice conversations, making it convenient to discuss tasks while commuting or walking. Meanwhile, the Android version is already in public beta on Google Play and was built by Devin's Bot. Items awaiting confirmation and pull requests are gathered in the Needs section. They can either be reviewed and merged by a person or handed over to Devin to analyze the changes. Compared with Apple's previous tightening of reviews for vibe-coding apps, Devin keeps the heavy lifting in the cloud, avoiding restrictions on local execution. Subscription Prices Higher Than Official Site, Revenue Run Rate Tops $1.4 Billion Mobile downloads are free, but the in-app Pro and Max tiers cost $25.99 and $259.99 per month, respectively, slightly higher than the pricing on the official website, which outsiders speculate is related to channel fees. This month, Cognition revealed that its annualized revenue run rate has risen from nearly $900 million in September to more than $1.4 billion. However, this metric is not the same as actual revenue collected for the full year. As AI takes on more coding work, developers' focus is shifting to whether requirements are clear and whether changes are trustworthy. The phone becomes a console for making decisions at any time, and the pace of software delivery is further accelerated.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33120</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1225/6393381206224131965122157.png" length="0" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 08:14:34 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
     <item>
       <title>Poster Can Be Split into 20 Layers with One Click: Ideogram Launches New Smart Layer Decomposition Feature</title>
       <link>https://news.aibase.com/news/33119</link>
@@ -41,6 +53,18 @@
       <category>aibase_news</category>
       <enclosure url="https://upload.chinaz.com/2026/1225/6393381046978654752073229.png" length="0" type="image/png"/>
       <pubDate>Fri, 25 Dec 2026 07:47:58 +0000</pubDate>
+      <dc:creator>AIBase</dc:creator>
+    </item>
+    <item>
+      <title>Popular to-do app Things public beta adds MCP support for ChatGPT and Claude calls</title>
+      <link>https://news.aibase.com/news/33115</link>
+      <description>Developer Cultured Code announced this week that Things (which won Apple's 2026 Best Mac App award) now officially supports the Model Context Protocol ( MCP ) in its public beta, allowing users to connect AI assistants such as ChatGPT and Claude to their task management workflows. After the update, AI can help create to-dos and lists, organize projects by title and notes, track progress, and read existing content. This release offers two MCP servers: a local server and a cloud server. The local server runs on the Mac, can wake the app, and grants full data access; the cloud server is aimed at mobile and cross-device scenarios and is compatible with ChatGPT, Claude, Grok, and background writing agents (such as ChatGPT's Dot), but it only supports write operations such as creating and editing, and cannot read user data.</description>
+      <guid isPermaLink="true">https://news.aibase.com/news/33115</guid>
+      <category>Chinese</category>
+      <category>tech</category>
+      <category>aibase_news</category>
+      <enclosure url="https://upload.chinaz.com/2026/1225/6393380863609325367179872.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 07:17:23 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
     <item>
@@ -1178,30 +1202,6 @@
       <category>aibase_news</category>
       <enclosure url="https://upload.chinaz.com/2026/1216/6393302520485359536117427.png" length="0" type="image/png"/>
       <pubDate>Wed, 16 Dec 2026 05:40:24 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>iOS 27.4 Beta Debuts: Safari Supports Image Search via Upload, Music and Store May Get AI Chat</title>
-      <link>https://news.aibase.com/news/32928</link>
-      <description>After releasing iOS 27.3, Apple quickly pushed the first beta of iOS 27.4 to developers. Although beta updates launched in December are usually smaller in size and focused mainly on underlying adjustments, this one still brings plenty of useful details and potential major moves. Safari Image Search by Upload Gets Easier, While Voice and Wallpaper Get Fine-Tuning In Safari, users can now directly upload photos or files to Google and other search engines of their choice for image searches. They can tap the plus button next to the address bar to enter the upload interface and take a photo right there, or simply click the camera button in the smart search bar to complete the action. At the same time, Siri voices for English in Ireland, South Africa, and Australia have added speaking rate and expressiveness adjustment options, making voice interaction better match personal habits. iPhone Duo wallpapers also support automatically switching with the system’s light and dark modes, making the visual experience more consistent. Code Reveals New Clues About AI Search, but an Official Launch Still Awaits More notably, developers found clues in the iOS 27.4 code about two conversational search features that have not yet launched: “Ask Music” and “Ask App Store.” According to the description, “Ask Music” is expected to combine listening history, genres, and artist preferences to help users discover new songs, create stations and playlists, or find concerts, and automatically determine whether standard search or conversational search is more suitable. “Ask App Store” is intended to let users discover, explore, and compare apps and games in a similar way. However, neither app currently shows a corresponding conversational toggle, and the related features will most likely be gradually revealed only in later betas.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32928</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://upload.chinaz.com/2026/1216/6393301735795102882157616.png" length="0" type="image/png"/>
-      <pubDate>Wed, 16 Dec 2026 03:29:29 +0000</pubDate>
-      <dc:creator>AIBase</dc:creator>
-    </item>
-    <item>
-      <title>Baidu Wenxin Agent Platform Announces It Will Cease Operations on December 31, with Related Services to Be Taken Fully Offline</title>
-      <link>https://news.aibase.com/news/32927</link>
-      <description>Baidu Wenxin Agent Platform has announced that it will officially cease operations at 00:00 on December 31, 2026. By then, agents, plugins, workflows, knowledge bases, and other related services and features previously created by users will no longer be available. The platform reminds users to back up and migrate their data in advance. Officials also remind users who still have related earnings on the platform to apply for withdrawal as soon as possible. Withdrawals can be completed through the Baidu transaction platform. This shutdown did not come without warning. As early as August 31, 2026, the Baidu Wenxin Agent Platform had already closed the entry points for creating agents, creating similar agents, and creating workflows, gradually stopping new services for related features. The official announcement of the shutdown date means that the platform's related business will enter its final closure stage. The adjustment of the Wenxin Agent Platform also reflects that domestic AI agent development platforms are undergoing business integration and ecosystem adjustments. As competition in the large model application market intensifies, how platforms balance the developer ecosystem, product operating costs, and commercialization capabilities has become an issue of continued industry attention.</description>
-      <guid isPermaLink="true">https://news.aibase.com/news/32927</guid>
-      <category>Chinese</category>
-      <category>tech</category>
-      <category>aibase_news</category>
-      <enclosure url="https://pic.chinaz.com/picmap/thumb/201912192146022158_1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 03:25:37 +0000</pubDate>
       <dc:creator>AIBase</dc:creator>
     </item>
   </channel>

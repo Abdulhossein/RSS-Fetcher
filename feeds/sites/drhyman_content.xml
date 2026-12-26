@@ -7,7 +7,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Custom RSS Fetcher</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:58:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:28:46 +0000</lastBuildDate>
+    <item>
+      <title>Mushroom Tapenade</title>
+      <link>https://drhyman.com/blogs/content/mushroom-tapenade</link>
+      <description>When I'm having people over, I want to spend time with them, not the entire night in the kitchen. This mushroom tapenade is exactly the kind of thing I like to have ready before anyone arrives. Dried porcini and cremini mushrooms give it a deep, savory flavor, while Kalamata olives, fresh thyme, and lemon add brightness and balance. Put it out with crunchy vegetables and your favorite crackers, and you've got an easy appetizer everyone can dig into while you enjoy the evening too.</description>
+      <guid isPermaLink="true">https://drhyman.com/blogs/content/mushroom-tapenade</guid>
+      <category>English</category>
+      <category>health</category>
+      <category>fitness</category>
+      <category>Appetizer</category>
+      <category>Recipes</category>
+      <category>Vegan</category>
+      <category>drhyman_content</category>
+      <enclosure url="https://drhyman.com/cdn/shop/articles/mushroom_tap_MK_2.jpg?v=1797352733&amp;width=533" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 20:30:03 +0000</pubDate>
+      <dc:creator>Mark Hyman, MD</dc:creator>
+    </item>
     <item>
       <title>What We Got Wrong About Weight Loss, GLP-1s, and Cravings: Best of 2026</title>
       <link>https://drhyman.com/blogs/content/podcast-ep1206</link>
@@ -1496,20 +1512,6 @@
       <category>drhyman_content</category>
       <enclosure url="https://drhyman.com/cdn/shop/articles/Frame_1000007126.png?v=1783343508&amp;width=533" length="0" type="image/png"/>
       <pubDate>Mon, 06 Jul 2026 13:11:41 +0000</pubDate>
-      <dc:creator>Mark Hyman, MD</dc:creator>
-    </item>
-    <item>
-      <title>Strawberry Basil Spritz</title>
-      <link>https://drhyman.com/blogs/content/strawberry-basil-spritz</link>
-      <description>Strawberries and basil are one of those combinations that just work, especially in a cold sparkling drink like this. It’s fresh, lightly sweet, and incredibly refreshing with plenty of lime to pull everything together. Whether you serve it as a mocktail or add a splash of something extra, it’s the kind of drink you’ll want to keep making all summer long.</description>
-      <guid isPermaLink="true">https://drhyman.com/blogs/content/strawberry-basil-spritz</guid>
-      <category>English</category>
-      <category>health</category>
-      <category>fitness</category>
-      <category>Recipes</category>
-      <category>drhyman_content</category>
-      <enclosure url="https://drhyman.com/cdn/shop/articles/Spritz_MK_Blog.png?v=1782848231&amp;width=533" length="0" type="image/png"/>
-      <pubDate>Fri, 03 Jul 2026 20:00:06 +0000</pubDate>
       <dc:creator>Mark Hyman, MD</dc:creator>
     </item>
   </channel>
